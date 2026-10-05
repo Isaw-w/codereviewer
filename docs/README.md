@@ -16,6 +16,21 @@ Two artifacts are shipped here as authoritative staged derived artifacts rather 
 
 In both cases, the paper-facing numbers are still machine-checkable from the fetched release data. `code/validation/validate_release_metrics.py` recomputes the Finding 1, Finding 2, and Finding 3 headline numbers directly from the staged release data, including the seven-model 100-case Finding 1 rubric-as-response capture check, and writes a validation report under `manifests/validation/`.
 
+## Paper sections and where their data are
+
+Folder names under `data/paper_release/` follow an earlier draft of the paper, in
+which the findings were numbered differently. Use this table to find the data
+for each part of the current paper.
+
+| Paper | Release location |
+| :-- | :-- |
+| Finding 1, capture check (Table 1) | `data/paper_release/finding1/`; controls in `data/rebuttal/outputs/capture_floor/` and `data/rebuttal/outputs/bootstrap_ci/` |
+| Finding 1, "The human rubric is not the ceiling" (human-only and model-only concepts) | `data/paper_release/finding2/`; per-criterion counts in `data/rebuttal/outputs/f2_length_norm/` |
+| Study 1 (human check of the capture judge) | `data/rebuttal/human_study/study1_capture/` |
+| Finding 2, matched pairs, generality rewrite and rescoring | `data/paper_release/finding3/` and `data/paper_release/rubrics/`; controls in `data/rebuttal/outputs/offtopic_control/` and `data/rebuttal/outputs/short_answer_control/` |
+| Study 2 (human check of the rewrites) | `data/rebuttal/human_study/study2_generality/` |
+| Finding 3, agent failures turned into dilemmas | `data/paper_release/agent_dilemmas/` (code in `code/agent_dilemmas/`) |
+
 ## Quick start
 
 Create a fresh environment, install the local requirements snapshot, and fetch the companion dataset into `./data/`:
@@ -29,7 +44,7 @@ export HF_DATASET_REPO=forreview43/ai-vs-human-rubric-companion-data
 ./code/bin/00_fetch_data
 ```
 
-The fetch wrapper defaults to the verified dataset commit `c165536f6b4393df4d71e3897bc5f1fb23f6e4b5`, which includes the complete Finding 2 `coverage`, `direct_check`, `normative_dimension_labels`, and `normative_tendencies` directories, plus the complete Finding 3 `criterion_pairs`, `cascade_rescoring`, and `generality_validation` directories. You can override this with `HF_REVISION=main` if you want the latest dataset state instead of the pinned review snapshot.
+The fetch wrapper defaults to the verified dataset commit `2fe1a256b1bf205b838bc554a6401023c007c9bf`, which includes every `paper_release/` directory (including `agent_dilemmas/`) and the `rebuttal/` human studies and control analyses. You can override this with `HF_REVISION=main` if you want the latest dataset state instead of the pinned review snapshot.
 
 Minimal verification, with no new API calls:
 

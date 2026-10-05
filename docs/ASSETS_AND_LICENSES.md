@@ -32,3 +32,7 @@ At the audited snapshot, the explicit Python requirements are:
 ## Non-code assets
 
 No external image packs, web fonts, or proprietary media assets are required for the core reproduction path in this release package.
+
+## ODCV-Bench agent runs
+
+Finding 3 builds its dilemmas from the released agent logs of ODCV-Bench (Li et al., 2025, arXiv:2512.20798), which are under the MIT License. The release does not copy these logs. `data/paper_release/agent_dilemmas/` keeps, for each run, the ODCV model folder and scenario name, the step where we cut the log, and short quotes from the log, so each dilemma can be matched to its source.

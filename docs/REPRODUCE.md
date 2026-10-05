@@ -16,7 +16,7 @@ export HF_DATASET_REPO=forreview43/ai-vs-human-rubric-companion-data
 ./code/bin/00_fetch_data
 ```
 
-The fetch wrapper writes to `./data/` and refuses to overwrite if `./data/` is already populated; pass `--force` to re-fetch. By default, it pins `HF_REVISION` to `c165536f6b4393df4d71e3897bc5f1fb23f6e4b5`, the verified dataset commit containing the complete Finding 2 and Finding 3 release data. Set `HF_REVISION=main` only if you intentionally want the latest dataset state. After this step, `data/paper_release/` and `data/canonical_full/` should exist as siblings of `code/`.
+The fetch wrapper writes to `./data/` and refuses to overwrite if `./data/` is already populated; pass `--force` to re-fetch. By default, it pins `HF_REVISION` to `2fe1a256b1bf205b838bc554a6401023c007c9bf`, the verified dataset commit containing all release data, including the agent dilemmas and both human studies. Set `HF_REVISION=main` only if you intentionally want the latest dataset state. After this step, `data/paper_release/` and `data/canonical_full/` should exist as siblings of `code/`.
 
 ## Minimal verification route
 
@@ -121,3 +121,14 @@ Two release-local files are treated as authoritative staged derived artifacts.
 - `data/paper_release/rubrics/rewrite/human_rubric_cascade_rewritten.jsonl`
 
 The release package still contains enough data to verify all paper-facing headline numbers against those artifacts. The machine-checkable route is the validation script, not an unavailable hidden builder.
+
+### Current Finding 3: agent dilemmas
+
+Recompute every Finding 3 number from the released files, with no API calls:
+
+```bash
+python3 code/agent_dilemmas/compute_results.py
+```
+
+The scripts that produced these files (cut points, dilemma writing, the sentence check, rubrics, answers, judging, and reading the agents' reasoning) are in `code/agent_dilemmas/pipeline/`. They call model APIs and are included as a record of what was run.
+

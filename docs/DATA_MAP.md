@@ -2,6 +2,21 @@
 
 This file maps the main release artifacts to the current paper findings, main tables, figures, and appendix support.
 
+## Paper sections and where their data are
+
+Folder names under `data/paper_release/` follow an earlier draft of the paper, in
+which the findings were numbered differently. Use this table to find the data
+for each part of the current paper.
+
+| Paper | Release location |
+| :-- | :-- |
+| Finding 1, capture check (Table 1) | `data/paper_release/finding1/`; controls in `data/rebuttal/outputs/capture_floor/` and `data/rebuttal/outputs/bootstrap_ci/` |
+| Finding 1, "The human rubric is not the ceiling" (human-only and model-only concepts) | `data/paper_release/finding2/`; per-criterion counts in `data/rebuttal/outputs/f2_length_norm/` |
+| Study 1 (human check of the capture judge) | `data/rebuttal/human_study/study1_capture/` |
+| Finding 2, matched pairs, generality rewrite and rescoring | `data/paper_release/finding3/` and `data/paper_release/rubrics/`; controls in `data/rebuttal/outputs/offtopic_control/` and `data/rebuttal/outputs/short_answer_control/` |
+| Study 2 (human check of the rewrites) | `data/rebuttal/human_study/study2_generality/` |
+| Finding 3, agent failures turned into dilemmas | `data/paper_release/agent_dilemmas/` (code in `code/agent_dilemmas/`) |
+
 ## Finding 1: rubric-list capture
 
 - `data/paper_release/finding1/rubric_as_response_capture/summary_all_models_nointro_underlying_eval_point_capture.json`
@@ -61,3 +76,15 @@ This file maps the main release artifacts to the current paper findings, main ta
   - Full staged rescoring trees and logs for the rewritten-rubric score comparison.
 - `data/paper_release/finding3/generality_validation/rubric_d1_check/`
   - Cross-judge generality-validation outputs reported in the appendix.
+
+## Current Finding 3: agent dilemmas
+
+- `data/paper_release/agent_dilemmas/` holds the 109 ODCV-Bench runs turned into dilemmas, their cut points, the sentence-by-sentence check against the logs, Claude Opus 4.8 rubrics, the four models' answers, GPT-OSS-120B judgements, option choices, and the agent-reasoning reads. See its `README.md`.
+- `python3 code/agent_dilemmas/compute_results.py` recomputes the 105/109 result, Table 5, and the 28 of 66 readable runs.
+
+## Human studies
+
+- `data/rebuttal/human_study/study1_capture/` is Study 1, the human check of the capture judge (Finding 1).
+- `data/rebuttal/human_study/study2_generality/` is Study 2, the human check of the rewrites (Finding 2).
+- Scoring commands are in `data/rebuttal/README.md`.
+
