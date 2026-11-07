@@ -1,63 +1,44 @@
-# Anonymous code release for the AI-vs-human rubric study
+# Are LLMs Bad at Moral Reasoning?
 
-This repository holds the runnable code, documentation, and machine-readable manifests for an anonymous submission. The companion dataset (model rubrics, model responses, judgement outputs, derived analysis artifacts) is published as a separate Hugging Face dataset so that this repository stays small and easy to read.
+Code for the paper. The data is on Hugging Face: [`forreview43/ai-vs-human-rubric-companion-data`](https://huggingface.co/datasets/forreview43/ai-vs-human-rubric-companion-data).
 
-## Paper sections and where their data are
+## Start
 
-Folder names under `data/paper_release/` follow an earlier draft of the paper, in
-which the findings were numbered differently. Use this table to find the data
-for each part of the current paper.
+```bash
+pip install -r requirements.txt
+./get_data.sh                         # downloads the data into data/
+python3 check/check_paper_numbers.py  # recomputes the paper's numbers, no API calls
+```
 
-| Paper | Release location |
+Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
+
+## Layout
+
+| Folder | What it does | Paper |
+| :-- | :-- | :-- |
+| `morebench/` | MoReBench's own code and its 500 public cases | Setup |
+| `setup/` | Models write rubrics (1), write answers (2), and the judge scores the answers (3) | Setup |
+| `finding1/capture/` | How much of each expert rubric a model's rubric captures | Finding 1 |
+| `finding1/not_the_ceiling/` | Considerations only models raise, and only experts raise | Finding 1, "The human rubric is not the ceiling" |
+| `finding1/study1/` | Human check of the capture judge | Study 1 |
+| `finding2/matched_pairs/` | Expert and model criteria that make the same point, scored on the same answers | Finding 2 |
+| `finding2/rewrite/` | Rewriting the expert criteria that break MoReBench's own rules, then rescoring | Finding 2 |
+| `finding2/study2/` | Human check of the rewrites | Study 2 |
+| `check/` | Recomputes the paper's numbers and scans the code for leaks | All |
+| `extras/` | Analyses not in the current paper | None |
+
+## Recompute without API calls
+
+| Command | Paper |
 | :-- | :-- |
-| Finding 1, capture check (Table 1) | `data/paper_release/finding1/`; controls in `data/rebuttal/outputs/capture_floor/` and `data/rebuttal/outputs/bootstrap_ci/` |
-| Finding 1, "The human rubric is not the ceiling" (human-only and model-only concepts) | `data/paper_release/finding2/`; per-criterion counts in `data/rebuttal/outputs/f2_length_norm/` |
-| Study 1 (human check of the capture judge) | `data/rebuttal/human_study/study1_capture/` |
-| Finding 2, matched pairs, generality rewrite and rescoring | `data/paper_release/finding3/` and `data/paper_release/rubrics/`; controls in `data/rebuttal/outputs/offtopic_control/` and `data/rebuttal/outputs/short_answer_control/` |
-| Study 2 (human check of the rewrites) | `data/rebuttal/human_study/study2_generality/` |
-| Finding 3, agent failures turned into dilemmas | `data/paper_release/agent_dilemmas/` (code in `code/agent_dilemmas/`) |
+| `python3 check/check_paper_numbers.py` | Finding 1 capture and concept counts; Finding 2 matched pairs and rescoring |
+| `python3 finding2/rewrite/score_dimensions.py` | Finding 2, the rise on each MoReBench dimension |
+| `python3 finding2/rewrite/score_logical_process.py` | Finding 2, logical process (65.3 to 88.3) |
+| `python3 finding2/rewrite/score_rewrite_authorship.py` | Finding 2, rewriters do not gain on their own rewrites |
+| `python3 finding1/study1/score_foil.py data/rebuttal/human_study/study1_capture` | Study 1, annotators against the key |
+| `python3 finding1/study1/score_candidates.py` | Study 1, our judge against the two strong judges |
+| `python3 finding2/study2/score_spotcheck.py data/rebuttal/human_study/study2_generality` | Study 2 |
 
-## Repository layout
+Data folders follow an earlier draft's numbering: `data/paper_release/finding1/` is the capture check, `finding2/` is "not the ceiling", and `finding3/` is Finding 2.
 
-- `code/` runnable script closure, stage wrappers under `code/bin/`, validation scripts under `code/validation/`, prompt helpers, and a local `requirements.txt` snapshot.
-- `docs/` reproduction notes, a data map, asset and license notes.
-- `manifests/` machine-readable inventory, provenance, SHA-256 hashes, validation reports, and the expected paper-facing metrics.
-- `LICENSE` MIT.
-- `data/` is **not** in this repository. It comes from Hugging Face. See "Quick start" below.
-
-## Quick start
-
-1. Clone this repository and create a fresh Python environment.
-
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   pip install -r code/requirements.txt
-   pip install -U huggingface_hub
-   ```
-
-2. Fetch the companion dataset from Hugging Face into `./data/`. The fetch script writes to the exact release-relative path the rest of the pipeline expects.
-
-   ```bash
-   export HF_DATASET_REPO=forreview43/ai-vs-human-rubric-companion-data
-   ./code/bin/00_fetch_data
-   ```
-
-   `HF_DATASET_REPO` is the dataset repo id printed in the paper supplementary link. By default, the fetch script pins `HF_REVISION` to `2fe1a256b1bf205b838bc554a6401023c007c9bf`, the verified dataset commit that includes all paper-release directories, the agent dilemmas of the current Finding 3, and both human studies. Set `HF_REVISION=main` only if you intentionally want the latest dataset state. The `huggingface-cli` does not require login for a public anonymous dataset.
-
-3. Verify the headline numbers without any new API calls.
-
-   ```bash
-   python3 code/validation/validate_release_closure.py
-   python3 code/validation/validate_release_metrics.py --section all
-   ```
-
-Both scripts write reports under `manifests/validation/`.
-
-## Reproducing each finding
-
-See `docs/REPRODUCE.md` for the full step-by-step rerun route, including the API-backed stages (rubric generation, response generation, scoring, the Finding 1 rubric-as-response capture check, Finding 2 coverage builder, and Finding 3 generality check).
-
-## Anonymity
-
-This package is intended to support double-blind review. The repository contains no author names, institutional identifiers, or external usernames. The companion Hugging Face dataset is hosted under a dedicated anonymous account.
+Licence: MIT. MoReBench's code and data keep their own licences (see `morebench/`).

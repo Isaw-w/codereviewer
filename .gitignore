@@ -14,7 +14,7 @@ venv/
 env/
 
 # Data: shipped via the companion Hugging Face dataset, not via GitHub
-data/
+/data/
 
 # Local credentials and env files
 .env
@@ -24,3 +24,9 @@ data/
 *.bak
 *.bak_*
 .DS_Store
+
+# Reports written by the offline checks
+check/reports/
+
+# Other projects' code kept locally, not part of this release
+/external/
