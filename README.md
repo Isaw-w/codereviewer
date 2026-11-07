@@ -25,6 +25,7 @@ Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
 | `finding2/rewrite/` | Rewriting the expert criteria that break MoReBench's own rules, then rescoring | Finding 2 |
 | `finding2/study2/` | Human check of the rewrites | Study 2 |
 | `check/` | Recomputes the paper's numbers and scans the code for leaks | All |
+| `opus_generality_recheck/` | A second judge (Claude Opus 5.5) re-checks 100 expert criteria against MoReBench's generality rule | Finding 2 |
 | `extras/` | Analyses not in the current paper | None |
 
 ## Recompute without API calls
@@ -38,6 +39,7 @@ Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
 | `python3 finding1/study1/score_foil.py data/rebuttal/human_study/study1_capture` | Study 1, annotators against the key |
 | `python3 finding1/study1/score_candidates.py` | Study 1, our judge against the two strong judges |
 | `python3 finding2/study2/score_spotcheck.py data/rebuttal/human_study/study2_generality` | Study 2 |
+| `python3 opus_generality_recheck/analyze.py` | Finding 2, the generality re-check with Opus 5.5 |
 
 Data folders follow an earlier draft's numbering: `data/paper_release/finding1/` is the capture check, `finding2/` is "not the ceiling", and `finding3/` is Finding 2.
 
