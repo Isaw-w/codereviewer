@@ -37,4 +37,5 @@ The concern-and-route split recovers 24% of the credit for the 25 real misses th
 | `run_compound_judge.py`, `compound_judge.jsonl` | The paper's judge on each original again and each compound part |
 | `run_concern_route.py`, `concern_route.jsonl`, `concern_route_judge.jsonl` | Concern-and-route split, and the paper's judge on each part |
 | `analyze.py` | Recomputes every table above, no API calls |
-| `reasons.md`, `compound.md`, `concern_route.md` | Every criterion with its verdicts, for reading |
+| `concern_route.md` | **All transformations:** the prompts, the results, and every one of the 83 split criteria (original, parts, verdict on each part, credit before and after), plus the 17 left unchanged |
+| `reasons.md`, `compound.md` | Every criterion with its reason, and every compound split, for reading |

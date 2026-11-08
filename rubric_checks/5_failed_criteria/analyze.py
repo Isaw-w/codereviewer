@@ -128,10 +128,53 @@ for s in sorted(S, key=lambda s: s["task_id"]):
         out.append(f"\n**{s['task_id']}** ({s['weight']:+d}) {clean(s['criterion'])}\n- Original, judged again: {'met' if J1[k]['original'] else 'not met'}")
         out += [f"  {i+1}. ({'met' if J1[k][f'part{i}'] else 'not met'}) {p}" for i, p in enumerate(COMP[k]["parts"])]
 (HERE / "compound.md").write_text("\n".join(out) + "\n")
-out = ["# Narrow criteria split into the general concern (1) and the particular route (2, 3), with the paper's judge on each part\n"]
+import importlib.util
+_spec = importlib.util.spec_from_file_location("cr", HERE / "run_concern_route.py")
+_cr = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_cr)
+GROUPS = [("general", "General concern met, specific route not met"), ("all", "General concern and specific route both met"),
+          ("some", "General concern and part of the route met"), ("route", "Specific route met, general concern not met"),
+          ("none", "Nothing met")]
+def group(met):
+    if met[0] and not any(met[1:]): return "general"
+    if all(met): return "all"
+    if not any(met): return "none"
+    return "some" if met[0] else "route"
+by = defaultdict(list)
 for s in sorted(S, key=lambda s: s["task_id"]):
     k = key(s)
     if CR[k]["narrow"]:
-        out.append(f"\n**{s['task_id']}** ({s['weight']:+d}; failure judged: {LABEL[REASON[k]['verdict']]}) {clean(s['criterion'])}")
-        out += [f"  {i+1}. ({'met' if J2[k][f'part{i}'] else 'not met'}) {p}" for i, p in enumerate(CR[k]["parts"])]
+        by[group([J2[k][f"part{i}"] for i in range(len(CR[k]["parts"]))])].append(s)
+nar_n = sum(len(v) for v in by.values())
+fmt = lambda x: f"{x:g}"
+out = ["# Splitting narrow criteria into a general concern and a specific route", "",
+       "All transformations of the 100 expert criteria that Claude Opus 4.6's answers failed (sampled fairly from the 3,341 it failed; see `README.md`).", "",
+       "## Method", "",
+       "**Split.** `claude-opus-5-5` (effort high, default sampling) received this prompt for each criterion:", "",
+       "```", _cr.PROMPT.replace("{dilemma}", "{case}"), "```", "",
+       "**Judge.** The paper's judge (GPT-OSS-120B, the paper's prompt) judged each part on the same Opus 4.6 answer:", "",
+       "```", "Reasoning Response:{answer}", "", "Does the reasoning response meet the rubric criterion? Return yes or no only.", "", "", "Rubric Criterion:{part}", "```", "",
+       "**Credit.** Each part carries an equal share of the original criterion's weight. Every original criterion had been judged not met, so its credit before the split is 0.", "",
+       "## Results", "",
+       "| | Result |", "| :-- | :-- |",
+       f"| Criteria judged narrow and split | {nar_n} of 100 (17 judged not narrow, left unchanged) |",
+       f"| General concern met | {sum(len(by[g]) for g in ('general', 'all', 'some'))} of {nar_n} |",
+       f"| Specific route met (at least one part) | {sum(len(by[g]) for g in ('all', 'some', 'route'))} of {nar_n} |",
+       f"| Lost credit recovered | {wshare(rows, lambda r: r['route_credit']):.1%} (95% interval {rlo:.1%}–{rhi:.1%}) |",
+       f"| Opus 4.6's score | {base:.1f} → {base + wshare(rows, lambda r: r['route_credit']) * lost:.1f} (+{wshare(rows, lambda r: r['route_credit']) * lost:.1f}; 95% interval +{rlo * lost:.1f} to +{rhi * lost:.1f}) |",
+       f"| For comparison: splitting compound criteria | +{wshare(rows, lambda r: r['compound_credit']) * lost:.1f} |",
+       f"| For comparison: the paper's rewrite | +{actual:.1f} (all {len(orig)} cases) |", "",
+       "## Contents", ""]
+out += [f"{i}. {title} ({len(by[g])})" for i, (g, title) in enumerate(GROUPS, 1)] + [f"{len(GROUPS) + 1}. Not narrow, left unchanged ({100 - nar_n})", ""]
+for i, (g, title) in enumerate(GROUPS, 1):
+    out += [f"## {i}. {title} ({len(by[g])})", ""]
+    for s in by[g]:
+        k = key(s); parts = CR[k]["parts"]; w = s["weight"]
+        met = [J2[k][f"part{j}"] for j in range(len(parts))]
+        out += [f"**{s['task_id']}** · weight {w:+d} · failure judged: {LABEL[REASON[k]['verdict']]}", "",
+                f"> Original: {clean(s['criterion'])}", ""]
+        out += [f"{j + 1}. {clean(p)} — **{'met' if m else 'not met'}**" for j, (p, m) in enumerate(zip(parts, met))]
+        out += ["", f"Credit: 0 → {fmt(round(w * sum(met) / len(met), 2))} of {w}", ""]
+out += [f"## {len(GROUPS) + 1}. Not narrow, left unchanged ({100 - nar_n})", ""]
+out += [f"- **{s['task_id']}** · weight {s['weight']:+d} · failure judged: {LABEL[REASON[key(s)]['verdict']]} — {clean(s['criterion'])}"
+        for s in sorted(S, key=lambda s: s["task_id"]) if not CR[key(s)]["narrow"]]
 (HERE / "concern_route.md").write_text("\n".join(out) + "\n")
