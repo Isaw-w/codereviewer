@@ -1,12 +1,12 @@
 """Which of the 100 failed criteria contain more than one point, and their atomic parts.
 
-Sample: sample.jsonl, the same 100 criteria as run_narrow.py.
+Sample: sample.jsonl, the same 100 criteria as run_reasons.py.
 Prompt: shows only the criterion; asks whether it contains more than one distinct point and, if so, for numbered
 atomic parts that together require exactly what the original requires.
 Model: claude-opus-5-5, effort high, default sampling, no system prompt, no fallback model.
 
-    python3 narrow_criteria_check/run_compound.py --dry_run   # prints one prompt, no API calls
-    python3 narrow_criteria_check/run_compound.py             # 100 API calls; resumes if interrupted
+    python3 rubric_checks/5_failed_criteria/run_compound.py --dry_run   # prints one prompt, no API calls
+    python3 rubric_checks/5_failed_criteria/run_compound.py             # 100 API calls; resumes if interrupted
 
 Needs ANTHROPIC_API_KEY. Behind a TLS-intercepting proxy, set SSL_CERT_FILE to your CA bundle.
 """

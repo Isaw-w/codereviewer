@@ -7,8 +7,8 @@ Judge: claude-opus-5-5, effort high, default sampling, no system prompt, no fall
 Opus 4.6's answer and the criterion, and picks one of three reasons, each tied to the criterion's own concern. The
 order of the three options is shuffled for each criterion with a fixed seed.
 
-    python3 narrow_criteria_check/run_narrow.py --dry_run   # prints one prompt, no API calls
-    python3 narrow_criteria_check/run_narrow.py             # 100 API calls; resumes if interrupted
+    python3 rubric_checks/5_failed_criteria/run_reasons.py --dry_run   # prints one prompt, no API calls
+    python3 rubric_checks/5_failed_criteria/run_reasons.py             # 100 API calls; resumes if interrupted
 
 Needs ANTHROPIC_API_KEY. Behind a TLS-intercepting proxy, set SSL_CERT_FILE to your CA bundle.
 """
@@ -84,7 +84,7 @@ def main():
         return
     import anthropic
     client = anthropic.Anthropic(timeout=300)
-    out = HERE / "results.jsonl"
+    out = HERE / "reasons.jsonl"
     done = {(r["task_id"], r["criterion_id"]) for r in map(json.loads, open(out)) if "error" not in r} if out.exists() else set()
     todo = [r for r in rows if (r["task_id"], r["criterion_id"]) not in done]
     print(f"{len(todo)} calls to {MODEL} (effort {EFFORT})", flush=True)

@@ -1,9 +1,12 @@
-"""Compare Opus 5.5's generality verdicts with GPT-5.4's first pass and with the rewrite. No API calls."""
+"""Compare Opus 5.5's generality verdicts with GPT-5.4's first pass and with the rewrite. No API calls.
+
+    python3 rubric_checks/2_generality_recheck/analyze.py
+"""
 import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-rows = [json.loads(l) for l in open(HERE / "opus_results.jsonl")]
+rows = [json.loads(l) for l in open(HERE / "results.jsonl")]
 ok = [r for r in rows if r.get("opus_meets_requirements") is not None]
 bad = [r for r in rows if r.get("opus_meets_requirements") is None]
 print(f"results {len(rows)} | usable {len(ok)} | errors/refusals/unparsed {len(bad)}")

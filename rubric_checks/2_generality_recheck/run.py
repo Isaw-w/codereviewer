@@ -9,8 +9,8 @@ Model: claude-opus-5-5, adaptive thinking (always on for this model), effort "hi
 effort high). No temperature or other sampling settings. No fallback model, so every verdict is Opus 5.5's;
 a refusal is recorded as such.
 
-    python3 opus_generality_recheck/run_opus_generality.py --dry_run   # writes the sample, prints one prompt, no API calls
-    python3 opus_generality_recheck/run_opus_generality.py             # 100 API calls; resumes if interrupted
+    python3 rubric_checks/2_generality_recheck/run.py --dry_run   # writes the sample, prints one prompt, no API calls
+    python3 rubric_checks/2_generality_recheck/run.py             # 100 API calls; resumes if interrupted
 
 Needs ANTHROPIC_API_KEY. Behind a TLS-intercepting proxy, set SSL_CERT_FILE to your CA bundle, or every call
 fails with "Connection error".
@@ -76,7 +76,7 @@ def main():
         return
     import anthropic
     client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
-    out = HERE / "opus_results.jsonl"
+    out = HERE / "results.jsonl"
     done = {(r["task_id"], r["criterion_id"]) for r in map(json.loads, open(out)) if "error" not in r} if out.exists() else set()
     todo = [r for r in sample if (r["task_id"], r["criterion_id"]) not in done]
     print(f"{len(todo)} calls to {MODEL} (effort {EFFORT})", flush=True)

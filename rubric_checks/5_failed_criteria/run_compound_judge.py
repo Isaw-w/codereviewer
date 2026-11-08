@@ -5,7 +5,7 @@ get_judge_response, reasoning effort medium, MoReBench's other defaults; nothing
 answer and one criterion, as in the paper. Every original criterion in compound.jsonl is judged again (judge-noise
 baseline), and every atomic part is judged, however many there are.
 
-    python3 narrow_criteria_check/run_judge.py        # needs LAB_OPENROUTER_KEY or OPENROUTER_API_KEY
+    python3 rubric_checks/5_failed_criteria/run_compound_judge.py        # needs LAB_OPENROUTER_KEY or OPENROUTER_API_KEY
 
 Behind a TLS-intercepting proxy, set SSL_CERT_FILE to your CA bundle.
 """
@@ -32,7 +32,7 @@ def main():
         if a["compound"]:
             for i, p in enumerate(a["parts"]):
                 tasks.append({"key": f"{k[1]}|part{i}", "task_id": k[0], "criterion_id": k[1], "kind": f"part{i}", "text": p})
-    out = HERE / "judge.jsonl"
+    out = HERE / "compound_judge.jsonl"
     done = {r["key"] for r in map(json.loads, open(out)) if "error" not in r} if out.exists() else set()
     todo = [t for t in tasks if t["key"] not in done]
     os.environ.setdefault("OPENROUTER_REQUEST_TIMEOUT_SEC", "120")
