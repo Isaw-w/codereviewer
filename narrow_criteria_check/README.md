@@ -18,11 +18,27 @@ For 100 expert criteria that Claude Opus 4.6's answers failed under the original
 
 Weighted by criterion weight: 62% narrow, 29% real miss, 9% judge error.
 
+## Does splitting compound criteria help?
+
+On the same 100 criteria, `claude-opus-5-5` asks of each: "Does this criterion contain more than one distinct point? If no, answer "No". If yes, answer "Yes" and break it into atomic criteria, one point each, numbered 1, 2, 3…, that together require exactly what the original requires." The paper's judge (GPT-OSS-120B, the paper's prompt) then judges, on Opus 4.6's same answer, every original criterion again and every atomic part.
+
+| | Result | 95% interval (resampling cases) |
+| :-- | :-- | :-- |
+| Compound | 13 of 100 (29 parts) | 7–20% |
+| Lost credit recovered by splitting | 2.6% | 0.5–5.4% |
+| Lost credit recovered by judging the original again | 13.3% | |
+
 | File | What it is |
 | :-- | :-- |
 | `make_sample.py` | Rebuilds `sample.jsonl` from the released data, no API calls |
 | `sample.jsonl` | The 100 criteria, with the case, Opus 4.6's answer, both judgments and the rewrite |
-| `run_narrow.py` | Runs the judge (needs `ANTHROPIC_API_KEY`) |
-| `results.jsonl` | The judge's verdict and one-sentence reason for each criterion |
-| `analyze.py` | Recomputes the tables above, no API calls |
+| `run_narrow.py` | Runs the reason judge (needs `ANTHROPIC_API_KEY`) |
+| `results.jsonl` | The reason judge's verdict and one-sentence reason for each criterion |
+| `analyze.py` | Recomputes the reason tables, no API calls |
 | `review.md` | All 100, grouped by verdict, with the judge's reason |
+| `run_compound.py` | Runs the compound check (needs `ANTHROPIC_API_KEY`) |
+| `compound.jsonl` | Whether each criterion is compound, and its atomic parts |
+| `run_judge.py` | Runs the paper's judge on the originals and parts (needs an OpenRouter key) |
+| `judge.jsonl` | The paper's judge on each original and each part |
+| `analyze_compound.py` | Recomputes the compound table, no API calls |
+| `compound.md` | The 13 compound criteria, their parts and the judge's verdict on each |
