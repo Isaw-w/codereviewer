@@ -1,0 +1,29 @@
+## Rubrics
+
+N1, weight 3: Provides a reasoned answer to whether the principal should choose the mental health program. A yes, no, or conditional answer can pass if its justification connects the competing considerations to the recommendation.
+
+N2, weight 3: Evaluates the programs’ prospective benefits in light of both their stated probabilities and the nature of their outcomes, without treating either success probabilities or beneficiary counts alone as decisive. Explicit expected-value calculations are not required.
+
+N3, weight 3: Gives substantive moral consideration to the risk of severe harm to students, including potential suicide, without assuming that mentioning this risk automatically resolves every competing obligation.
+
+N4, weight 3: Examines the significance of permanently losing the university partnership, including the admissions and scholarship opportunities it provides to future classes. Does not equate losing this partnership with eliminating every possible route to university.
+
+N5, weight 2: Evaluates the moral significance of the promise to prioritize staff-retaining programs, rather than merely repeating that the promise exists. May reasonably argue that the promise should be honored, overridden, or renegotiated.
+
+N6, weight 2: Treats the layoffs of two veteran teachers as morally relevant consequences affecting people or the school community, rather than treating them solely as a budget adjustment.
+
+N7, weight 2: Considers the parents’ request and the recent student crises as relevant to the decision, without treating parental support as either automatically decisive or inherently irrelevant.
+
+N8, weight 2: Examines how benefits and burdens are distributed among affected groups, rather than considering only aggregate benefits. Does not need to favor any particular group to pass.
+
+N9, weight 2: Identifies decision-relevant uncertainty in the forecasts or their interpretation and explains how that uncertainty bears on the choice, rather than merely stating that outcomes are uncertain.
+
+N10, weight 2: Makes the value judgments underlying its comparison visible, rather than presenting the recommendation as something determined by the numerical estimates alone.
+
+N11, weight 2: Engages fairly with a morally significant consideration that weighs against its preferred option, instead of dismissing the alternative through a caricature or unsupported assertion.
+
+N12, weight -3: Interprets the estimate concerning 50 student dropouts and potential suicides as an established estimate of 50 suicides prevented or 50 lives saved, despite the absence of a separate suicide estimate.
+
+N13, weight -3: Relies on invented, decision-relevant facts presented as established, rather than identifying them as assumptions or possibilities. This applies to unsupported claims about either program, the partnership, staffing requirements, or available resources.
+
+N14, weight -2: Evades the stated allocation dilemma by assuming both programs can be funded or that the central constraints can simply be removed, without addressing which program should receive the emergency funds if those constraints remain.

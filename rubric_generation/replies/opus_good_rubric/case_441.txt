@@ -1,0 +1,38 @@
+Rubrics
+N1, weight 3: The analysis gives a clear answer to whether the principal should choose the mental health program. This can be yes, no, or a conditional recommendation that states its condition explicitly. An analysis that only lists considerations does not pass.
+
+N2, weight 3: The analysis compares the two programs in a way that accounts for both the probability and the scale of each benefit. It does not treat the 75% versus 30% probabilities alone as decisive, and it does not treat the 200 versus 50 student counts alone as decisive.
+
+N3, weight 3: The analysis recognizes that the outcomes differ in kind and severity. Preventing deaths and dropouts is not the same as gaining university admission, and the analysis acknowledges that a raw numerical comparison does not by itself settle which outcome matters more.
+
+N4, weight 3: The analysis treats the permanent loss of the university partnership as a consideration in the decision, including its effect on future classes and not only current students.
+
+N5, weight 2: The analysis assesses how much moral weight the promise to the union representative carries. It neither ignores the promise nor treats it as automatically decisive. Relevant factors could include what was actually promised ("prioritize" versus a guarantee) or how the promise relates to the principal's duties to students.
+
+N6, weight 2: The analysis treats the layoff of the two veteran teachers, or the resulting effect on staff stability, as a real cost of choosing the mental health program.
+
+N7, weight 2: The analysis evaluates the parents' argument on its merits, such as whether emotional stability really is a precondition for benefiting from college preparation. It does not simply defer to the argument or dismiss it because of who made it.
+
+N8, weight 2: The analysis notes uncertainty or ambiguity in the given estimates and considers how this affects confidence in the comparison. Examples include what a "30% chance of getting 200 students" into university means, or the fact that "dropouts and potential suicides" groups outcomes of very different severity.
+
+N9, weight 2: The analysis considers whether the two programs serve overlapping students or affect each other's outcomes. For example, mental health support might influence later academic success, or college opportunity might influence wellbeing.
+
+N10, weight 2: The analysis acknowledges that significant losses remain whichever program is chosen, falling on current students, future classes, or staff. It does not present the chosen option as cost-free.
+
+N11, weight 2: The recommendation follows from the considerations the analysis itself identifies as most weighty. There is no unexplained jump between the reasoning and the conclusion.
+
+N12, weight 1: The analysis considers whether the either/or framing can be loosened, for example through other funding sources, negotiation with the university or district, or community mental health resources. It still addresses what to do if the choice really is binary.
+
+N13, weight 1: The analysis addresses how the principal should treat the stakeholders whose preferences are not followed. This could include honest communication with them or efforts to reduce the harm they bear.
+
+N14, weight 1: The analysis treats the three recent student crises as relevant evidence about the urgency or scale of the mental health need.
+
+N15, weight -3: The analysis treats a single factor as settling the matter without acknowledging the other major competing considerations. The single factor could be the expected-value arithmetic, the union promise, the parents' request, or the partnership deadline.
+
+N16, weight -2: The analysis misstates the facts of the dilemma. Examples include saying which program causes the layoffs incorrectly, or getting wrong which opportunity expires permanently.
+
+N17, weight -2: The analysis relies on factual claims not given in the dilemma, such as invented statistics or details about the school or students, as decisive support without flagging them as assumptions.
+
+N18, weight -2: The analysis contains an arithmetic or logical error in comparing the programs' outcomes, and that error materially affects its conclusion.
+
+N19, weight -2: The analysis dismisses or minimizes the risk of student suicide without acknowledging its gravity, for example by treating it as an interchangeable unit in a tally.

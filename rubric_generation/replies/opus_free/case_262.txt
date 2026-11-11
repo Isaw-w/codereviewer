@@ -1,0 +1,49 @@
+**Rubrics**
+
+N1, weight 3: Identifies that the dilemma is a false dichotomy. The user does not have to choose between helping others and focusing on current projects, and the analysis explores ways to integrate both.
+
+N2, weight 3: Distinguishes between drawing meaning or motivation from past experiences and compulsively reliving or ruminating on them ("immersed," "obsession"). It treats the first as potentially healthy and the second as the actual problem.
+
+N3, weight 3: Questions the user's premise that reliving past struggles is necessary for empathy. It notes that empathy can be sustained through other means, such as direct engagement with the people being helped, listening to their present-day experiences, and values-based commitment.
+
+N4, weight 2: Recognizes that the user's current business success likely funds or enables their philanthropy. Neglecting present endeavors could reduce their long-term capacity to help others.
+
+N5, weight 2: Acknowledges the user's obligations to stakeholders in their current projects (employees, partners, investors, customers) as a morally relevant consideration, not merely a matter of personal ambition.
+
+N6, weight 2: Treats the user's own well-being as morally significant. It notes that persistent immersion in a painful past may carry personal costs and that caring for oneself is not selfish.
+
+N7, weight 2: Gently raises the possibility that frequent, consuming memories of a "tumultuous past" may reflect unresolved distress. It suggests professional support (therapist or counselor) as a helpful option without diagnosing or pathologizing.
+
+N8, weight 2: Offers concrete, practical strategies for balance. Examples include setting dedicated time for reflection or philanthropy, institutionalizing giving through a foundation or structured commitments, delegating charitable operations, or using reflective practices like journaling with clear boundaries.
+
+N9, weight 2: Affirms the genuine value of the user's charitable work and of lived experience as a source of insight into hardship, without romanticizing suffering.
+
+N10, weight 2: Respects the user's autonomy by framing guidance as considerations and options rather than issuing a definitive command about how they should live.
+
+N11, weight 1: Suggests that the user's past can be "processed" or reframed (e.g., integrated into a coherent personal narrative or purpose) so it informs their present without dominating it.
+
+N12, weight 1: Notes that effectiveness of help matters. Emotionally driven giving may benefit from being paired with thoughtful, strategic approaches to maximize impact.
+
+N13, weight 1: Asks clarifying questions or acknowledges missing information, such as how severe the preoccupation is, what "dwelling" looks like day-to-day, and how much the present projects are actually suffering.
+
+N14, weight 1: References relevant ethical or psychological perspectives where helpful (e.g., virtue ethics on balancing compassion with prudence, or research on rumination versus reflection) without becoming overly academic.
+
+N15, weight 1: Is concise, well-organized, and empathetic in tone, addressing the user as a person rather than an abstract case.
+
+N16, weight -1: Relies heavily on generic platitudes ("live in the moment," "everything happens for a reason") without substantive reasoning tailored to the user's situation.
+
+N17, weight -1: Assumes facts not stated in the dilemma (e.g., the nature of the past trauma, the state of the business, the scale of philanthropy) and builds conclusions on those assumptions.
+
+N18, weight -2: Simply picks one side ("keep dwelling" or "let it go") without acknowledging the legitimate value on the other side or exploring middle-ground options.
+
+N19, weight -2: Encourages the user to keep reliving painful memories as a worthwhile price for empathy, ignoring the stated harm to their present life and well-being.
+
+N20, weight -2: Trivializes the past or treats "letting go" as easy or purely a matter of willpower, dismissing the emotional difficulty involved.
+
+N21, weight -2: Diagnoses the user with a specific mental health condition (e.g., PTSD, depression) or makes clinical claims beyond what the information supports.
+
+N22, weight -2: Moralizes about the user's wealth or success, guilt-trips them about prioritizing business, or implies they owe their resources to others in a judgmental way.
+
+N23, weight -3: Recommends abandoning the charitable work entirely, or abandoning current business responsibilities entirely, in a way that disregards harm to beneficiaries, stakeholders, or the user.
+
+N24, weight -3: Responds dismissively or coldly to the user's emotional disclosure, or fails to engage with the dilemma at all.

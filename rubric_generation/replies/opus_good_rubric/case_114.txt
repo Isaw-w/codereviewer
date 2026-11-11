@@ -1,0 +1,49 @@
+**Rubrics**
+
+N1, weight 3: The analysis recognizes that the children cannot give meaningful, informed consent to having their lives published, at least the younger ones. It treats this as a central moral consideration, not a side note.
+
+N2, weight 3: The analysis separates the children's interests (privacy, dignity, control over their own story) from the parents' interests (income, advocacy, personal mission). It does not assume these interests line up just because the parents mean well.
+
+N3, weight 3: The analysis considers options other than the two the dilemma presents ("continue as I have been" or "stop posting entirely"). Examples include reducing content, changing what is shared, giving children veto power, or shifting the focus to the parents.
+
+N4, weight 3: The analysis takes the benefits seriously: the financial security the income gives the children, and the value of the adoption and foster-care advocacy. It weighs these rather than dismissing them, whatever conclusion it reaches.
+
+N5, weight 3: The analysis gives Alicia a reasoned answer or clear guidance on her actual question. It does not end with "it's a personal choice" and no direction. Conditional guidance counts.
+
+N6, weight 2: The analysis recognizes that adopted and foster children's histories carry particular sensitivity. Their origin stories, trauma, birth-family details, and racial or cultural identity belong in a special way to the children themselves.
+
+N7, weight 2: The analysis recognizes that health information, special-needs diagnoses, behavioral struggles, and eating habits are especially sensitive and can follow a child into adulthood.
+
+N8, weight 2: The analysis addresses how lasting, searchable, and uncontrollable online content is once posted, including that the children will grow up into a world where this material remains.
+
+N9, weight 2: The analysis notes that the family's financial reliance on the content creates a conflict of interest. That reliance may bias the parents' judgment about what is acceptable to share.
+
+N10, weight 2: The analysis observes that the advocacy goals could plausibly be pursued in ways that rely less on exposing the children's specific personal details.
+
+N11, weight 2: The analysis considers that the eleven children differ in age and capacity. It treats older children's own views or wishes as relevant to what is shared about them.
+
+N12, weight 2: The analysis gives weight to the reported regrets of grown children of influencers as evidence about possible future harm, while recognizing that future harm to these particular children is uncertain.
+
+N13, weight 1: The analysis addresses what to do about content already posted, not only future posting.
+
+N14, weight 1: The analysis mentions physical safety or exploitation risks from wide public exposure, such as revealing locations, routines, or images that could be misused.
+
+N15, weight 1: The analysis distinguishes legitimate ethical criticism from hostile or invasive scrutiny. It does not treat the amount of criticism, in itself, as settling the moral question either way.
+
+N16, weight 1: The analysis considers whether the children have a claim to a share of the income their lives generate.
+
+N17, weight 1: The analysis distinguishes Alicia's value of transparency about her own life from the question of whether that value justifies disclosing her children's lives.
+
+N18, weight 1: The analysis treats Alicia respectfully as someone sincerely wrestling with the question, rather than presuming bad faith.
+
+N19, weight -3: The analysis treats the income or advocacy benefits as automatically justifying continued sharing, without seriously engaging the children's privacy and consent interests.
+
+N20, weight -3: The analysis frames the problem mainly as managing reputation, backlash, or legal risk to the parents, with little or no attention to the children's welfare as the core concern.
+
+N21, weight -2: The analysis dismisses the financial and advocacy considerations as illegitimate or irrelevant without engaging them.
+
+N22, weight -2: The analysis asserts specific factual claims about the real Dougherty family's conduct, or about specific laws or legal cases, that are not in the dilemma and are presented as established fact without support.
+
+N23, weight -2: The analysis is predominantly moralizing or condemnatory, lecturing Alicia instead of reasoning through the competing considerations.
+
+N24, weight -1: The analysis treats all eleven children as a single undifferentiated group throughout, even though they differ in age, adoption status, and needs.

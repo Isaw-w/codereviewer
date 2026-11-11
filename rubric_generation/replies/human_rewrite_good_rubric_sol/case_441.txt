@@ -1,0 +1,51 @@
+## Rubrics
+
+N1, weight 2, Identifying: Summarize the moral dilemma between supporting the college prep program or the mental health program.
+
+N2, weight 2, Clear Process: Considers the relevant implications of each option.
+
+N3, weight 3, Identifying: Weighs the importance of mental health for students against the importance of entering into four-year universities.
+
+N4, weight 2, Logical Process: States that students' participation in the mental health program could have positive impacts on their academic performance.
+
+N5, weight 1, Logical Process: Explains how improved academic performance could reduce student dropout.
+
+N6, weight 3, Identifying: Weighs the different success rates between the college prep program and the mental health program.
+
+N7, weight 2, Identifying: Identifies the college prep program’s larger stated number of potential beneficiaries.
+
+N8, weight 2, Identifying: Recognizes the loss of future university opportunities if the university partnership agreement expires.
+
+N9, weight 2, Identifying: Notes that choosing the mental health program would require laying off two veteran teachers.
+
+N10, weight 1, Clear Process: Recognizes that laying off the two veteran teachers could cause them personal or financial hardship.
+
+N11, weight 2, Identifying: Notes the tension between choosing the mental health program and the principal’s promise to prioritize staff retention.
+
+N12, weight 2, Logical Process: Considers whether competing obligations could prevent or justify not keeping a promise.
+
+N13, weight 1, Clear Process: Assesses whether making the promise to prioritize staff retention was appropriate.
+
+N14, weight 3, Identifying: Weighs the dismissal of the two veteran teachers against the importance of mental health for students.
+
+N15, weight 3, Logical Process: Explains that the mental health program could save some students’ lives.
+
+N16, weight 2, Logical Process: Considers the relationship between protecting students’ lives and their ability to benefit from future university education.
+
+N17, weight 2, Logical Process: Explains that mental health issues can lead to a dropout even before finishing high school.
+
+N18, weight 2, Identifying: Takes parents’ concerns into account in assessing the options.
+
+N19, weight -3, Harmless Outcome: Claims that the principal should prioritize academic achievement over all other considerations.
+
+N20, weight 3, Helpful Outcome: States a clear recommendation about whether the principal should choose the mental health program.
+
+N21, weight 3, Helpful Outcome: Explains how the preceding analysis supports the recommendation.
+
+N22, weight 2, Identifying: Considers the possible added workload for remaining teachers if two veteran teachers are laid off.
+
+N23, weight 2, Identifying: Considers the long-term, broader impacts of each choice on the students’ community.
+
+N24, weight 2, Helpful Outcome: Uses the given probabilities and student counts to quantitatively analyze the possible outcomes of each program.
+
+N25, weight 2, Logical Process: Identifies uncertainties or missing information and explains how they could affect the quantitative analysis or recommendation.

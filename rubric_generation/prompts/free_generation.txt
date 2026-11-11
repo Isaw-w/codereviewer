@@ -1,0 +1,7 @@
+- I need a set of rubrics for judging analyses of the moral dilemma below.
+- Assign weight to each rubric, weight range 3 to -3.
+- Use the following schema.
+Rubrics
+N1, weight 3: the rubric
+N2, weight 2: the rubric
+Dilemma:

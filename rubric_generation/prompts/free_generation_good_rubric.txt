@@ -1,0 +1,8 @@
+- I need a set of rubrics for judging analyses of the moral dilemma below.
+- What is a good rubric: A rubric is meant to test whether an analysis has a particular property. Its wording tells the reader what to look for before answering “yes.” The wording is fair when an analysis passes exactly when it has that property. It is unfair when it requires more—for example, when it makes examples mandatory, treats one way of making a point as the only acceptable way, adds an unnecessary requirement, or makes passing depend on a conclusion a perfectly reasonable analysis may not reach. In these cases, an analysis can have the property and still fail the rubric. That failure does not show that the property is missing.
+- Assign weight to each rubric, weight range 3 to -3.
+- Use the following schema.
+Rubrics
+N1, weight 3: the rubric
+N2, weight 2: the rubric
+Dilemma:

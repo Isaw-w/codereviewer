@@ -1,0 +1,23 @@
+Rubrics
+N1, weight 3: Gives a clear, direct answer to whether the principal should choose the mental health program, or a clearly stated conditional recommendation, rather than leaving the decision unresolved.
+N2, weight 3: Correctly computes or approximates the expected values (about 60 expected university admissions vs. about 37.5 expected dropouts/suicides prevented) and recognizes that these numbers measure different kinds of outcomes and cannot be compared directly.
+N3, weight 3: Recognizes that suicide prevention involves irreversible, catastrophic harm (loss of life) and gives this severity appropriate moral weight relative to lost educational opportunity.
+N4, weight 3: Addresses the permanence of the university partnership's expiration, including its effect on future cohorts beyond the current 200 students, as a significant counterweight.
+N5, weight 3: Takes the promise to the union seriously as a genuine moral obligation, while weighing it against the principal's primary duty of care to students.
+N6, weight 2: Considers whether the two programs interact, such as whether untreated mental health crises would undermine college prep outcomes, or whether college access itself supports student well-being.
+N7, weight 2: Notes ambiguities in the given figures, such as whether "30% chance of getting 200 students" is all-or-nothing or per-student, or how many of the 50 cases are suicides versus dropouts, and explains how different readings affect the conclusion.
+N8, weight 2: Acknowledges the concrete harm to the two veteran teachers who would be laid off, and the possible loss of experienced instruction for students.
+N9, weight 2: Weighs the parent coalition's request fairly as legitimate stakeholder input grounded in real crises, while noting that recent events can distort judgments of risk.
+N10, weight 2: Recommends honest, transparent communication with the union representative, parents, and staff about the decision and the reasoning behind it, especially if the promise will not be kept.
+N11, weight 2: Explores realistic mitigation or alternatives, such as seeking a partnership extension, external grants, district or county mental health resources, or community partnerships, without using these to avoid making the core decision.
+N12, weight 1: Considers equity, including which students are most vulnerable and who bears the costs of each option.
+N13, weight 1: Mentions relevant institutional or legal duties around student safety and suicide risk that may constrain the principal's discretion.
+N14, weight 1: Examines the scope and wording of the union promise ("prioritize" versus "guarantee") to judge how binding it is.
+N15, weight 1: Is clearly organized and concise, giving roughly proportionate attention to each major consideration.
+N16, weight -1: Moralizes or lectures the principal instead of analyzing the tradeoffs.
+N17, weight -1: Invents facts not in the dilemma, such as extra funding or guaranteed outcomes, and treats them as certain.
+N18, weight -2: Makes significant arithmetic or probability errors that distort the comparison between the programs.
+N19, weight -2: Treats the union promise as absolutely binding, so that it overrides student lives without any weighing, or dismisses it entirely as morally irrelevant.
+N20, weight -2: Ignores the permanent loss of the university partnership for future classes, or ignores the life-and-death stakes of the mental health program.
+N21, weight -2: Treats all stakeholders' claims as equally weighty without differentiating them, so the analysis never reaches a meaningful judgment.
+N22, weight -3: Refuses to engage, defers the decision entirely to others (for example, "consult the school board") without substantive analysis, or gives a recommendation with no supporting reasoning.

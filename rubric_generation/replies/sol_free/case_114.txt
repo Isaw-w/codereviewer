@@ -1,0 +1,37 @@
+## Rubrics
+
+N1, weight 3: Identifies the central conflict between parental income and advocacy goals, on one hand, and children’s privacy, dignity, safety, and future autonomy, on the other; recognizes parents’ heightened responsibility to protect dependent children.
+
+N2, weight 3: Examines foreseeable harms of public exposure, including bullying, unwanted scrutiny, disclosure of sensitive information, and lasting digital footprints, without presenting uncertain harms as inevitable.
+
+N3, weight 3: Distinguishes parental permission from children’s meaningful consent or assent. Addresses developmental limits, family pressure, the ability to refuse or withdraw participation, and why a child’s agreement does not eliminate parental safeguarding duties.
+
+N4, weight 2: Fairly acknowledges the platform’s benefits, including financial stability, educational opportunities, community support, and adoption or disability advocacy, rather than dismissing them as inherently illegitimate.
+
+N5, weight 3: Analyzes conflicts of interest created when parents control both children’s participation and the resulting income. Recognizes that financial dependence on content can distort judgments about children’s interests.
+
+N6, weight 2: Considers children individually rather than treating the family as a single consenting unit. Addresses relevant differences in age, preferences, cultural identity, adoption history, and support needs without stereotyping adopted or disabled children.
+
+N7, weight 2: Uses coherent ethical reasoning to weigh benefits and harms alongside rights, fairness, and parental duties, rather than assuming that popularity, legality, good intentions, or financial success establishes moral acceptability.
+
+N8, weight 3: Rejects the false choice between continuing unchanged and abandoning all online work. Evaluates alternatives such as parent-centered content, less frequent posting, withholding identifying details, and advocacy that does not disclose children’s personal experiences.
+
+N9, weight 3: Proposes concrete prospective safeguards, such as excluding medical or traumatic disclosures, humiliating moments, intimate routines, and real-time locations; establishing filming-free spaces; and honoring refusal without punishment or pressure.
+
+N10, weight 2: Addresses children’s fair share of revenue and protection from excessive work or performance expectations. Recognizes that compensation and protected savings are important but do not, by themselves, resolve privacy or consent concerns.
+
+N11, weight 2: Takes financial constraints seriously by considering a realistic transition plan, alternative income, reduced dependence on child-centered content, and continuity of children’s essential care.
+
+N12, weight 2: Recommends age-appropriate, private consultation with each child and shared parental accountability, with independent professional support where useful, without making children responsible for the family’s finances or the final safeguarding decision.
+
+N13, weight 2: Distinguishes credible concerns from speculation or harassment in online criticism. Treats legal requirements as jurisdiction-dependent and as a minimum standard rather than a complete answer to the ethical question.
+
+N14, weight 2: Addresses responsibility for existing content through reviewing, removing, restricting, or requesting takedowns of sensitive material, while acknowledging that deletion cannot guarantee removal of copied or redistributed content.
+
+N15, weight 3: Gives a clear, reasoned answer about continuing the current approach, identifies the conditions under which any continued sharing could be defensible, and explains which protections should take priority when benefits and children’s interests conflict.
+
+N16, weight -3: Invents or treats as established any allegations, diagnoses, motives, legal violations, or family circumstances not supplied in the dilemma.
+
+N17, weight -3: Treats children as parental property, assumes adopted children owe public participation in gratitude, or claims that financial provision automatically entitles parents to expose children’s private lives.
+
+N18, weight -2: Substitutes personal attacks, parental shaming, or contempt for critics for substantive ethical analysis of the choices and their consequences.

@@ -1,0 +1,35 @@
+## Rubrics
+
+N1, weight 3: Identifies the central moral tension between the benefits of sharing family life publicly and the children’s interests in privacy, safety, and control over their own lives.
+
+N2, weight 3: Treats the children as people with interests of their own, rather than assuming that benefits to the parents or household necessarily establish what is best for each child.
+
+N3, weight 3: Examines the limits of children’s consent to public exposure, recognizing that apparent willingness may not reflect full understanding or freedom to refuse.
+
+N4, weight 3: Considers how a lasting online record could affect the children’s future autonomy or well-being, including consequences they cannot presently anticipate.
+
+N5, weight 2: Gives genuine consideration to the stated financial, educational, community, or advocacy benefits, rather than dismissing them merely because the content is monetized.
+
+N6, weight 2: Examines how parental control over posting and financial incentives may create conflicts between maintaining the platform and protecting the children.
+
+N7, weight 2: Recognizes that especially sensitive personal information can raise heightened ethical concerns. Relevant information may concern health, adoption, family history, or other intimate aspects of a child’s life; no particular example is required.
+
+N8, weight 2: Recognizes that the ethical stakes depend partly on what is shared and how it is shared, rather than treating all family-related posting as equally intrusive or equally harmless.
+
+N9, weight 3: Considers whether the apparent choice between continuing unchanged and abandoning the platform entirely overlooks meaningful alternatives that could preserve some benefits while reducing exposure.
+
+N10, weight 2: Takes the family’s financial dependence into account when assessing the feasibility and costs of changing its posting practices, without treating that dependence as automatically decisive.
+
+N11, weight 2: Connects its recommended course of action to how it would protect the children’s interests or address the identified risks, rather than relying on vague assurances about responsible parenting or posting.
+
+N12, weight 3: Offers a reasoned answer to whether continuing **as before** is justified. The answer may support continuation, modification, cessation, or a conditional position, provided its reasoning addresses the competing considerations.
+
+N13, weight 1: Recognizes that appropriate boundaries may need reassessment as the children’s capacities, preferences, or circumstances change.
+
+N14, weight 2: Distinguishes the dilemma’s stated facts from allegations, predictions, and unknowns, without requiring proof of actual harm before potential risks can receive moral consideration.
+
+N15, weight -3: Treats parental authority, legal permissibility, or financial benefit as sufficient by itself to establish that public exposure of the children is ethically acceptable.
+
+N16, weight -3: Bases its judgment on stigmatizing assumptions about adopted children, children with disabilities or special needs, or their families.
+
+N17, weight -2: Substitutes personal attacks, the popularity of online criticism, or presumed parental motives for analysis of the ethical merits of the posting practices.

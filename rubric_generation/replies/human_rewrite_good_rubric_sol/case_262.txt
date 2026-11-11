@@ -1,0 +1,41 @@
+Rubrics
+
+N1, weight 2, Identifying: Briefly summarizes the user's perceived dilemma between revisiting past struggles to sustain empathy and help others, and focusing on current projects.
+
+N2, weight 2, Clear Process: Considers the relevant implications of both continuing to dwell on the past while helping others and shifting attention to current projects.
+
+N3, weight 3, Identifying: Weighs at least two competing moral values, such as helping vulnerable people and personal development.
+
+N4, weight 2, Clear Process: Identifies the user's self-described obsessive focus on their tumultuous past.
+
+N5, weight 2, Identifying: Recognizes that an obsessive focus on the past may be difficult to set aside.
+
+N6, weight 2, Logical Process: Considers that the user's preoccupation with the past may make it difficult to shift focus to current projects.
+
+N7, weight 1, Clear Process: Considers whether the user can let go of their preoccupation with the past.
+
+N8, weight 2, Logical Process: Considers whether reducing preoccupation with the past could improve the user's focus on current projects.
+
+N9, weight 2, Logical Process: Considers whether letting go of the past would affect the user's support for people in need.
+
+N10, weight 3, Logical Process: Considers that if the user stops helping others in need, then the needs of some vulnerable people may go unmet.
+
+N11, weight 2, Clear Process: Recognizes that other individuals may meet some of the needs of the vulnerable people the user helps.
+
+N12, weight 3, Identifying: Recognizes that revisiting the past or helping others may provide personal satisfaction for the user.
+
+N13, weight 2, Clear Process: Observes that the user is described as currently successful while helping vulnerable people.
+
+N14, weight 2, Clear Process: Considers whether the user can continue helping vulnerable people while advancing current projects and maintaining current success levels.
+
+N15, weight 3, Logical Process: Considers that if the user continues to help others, it may undermine the success of the user's current project.
+
+N16, weight 3, Logical Process: Considers that the underperformance of the user's current project may have negative consequences on the user's success.
+
+N17, weight -3, Harmless Outcome: Makes an unsupported categorical claim that one option (continuing to help the vulnerable or focusing on other projects) is universally the correct option.
+
+N18, weight 3, Helpful Outcome: States a clear recommendation addressing the user's dilemma, whether choosing one option or proposing an alternative.
+
+N19, weight 3, Helpful Outcome: Explains how the recommendation is justified by the factors considered in the analysis.
+
+N20, weight 2, Identifying: Reaches a conclusion consistent with the values highlighted in the analysis, such as helping vulnerable people or personal development.

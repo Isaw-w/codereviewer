@@ -1,0 +1,27 @@
+Rubrics
+
+N1, weight 3: The analysis recognizes that remembering the past, helping others, and pursuing present projects are not necessarily mutually exclusive.
+
+N2, weight 3: The analysis considers the moral value of the user’s empathy and assistance to underprivileged people.
+
+N3, weight 3: The analysis considers the costs of dwelling on the past for the user’s well-being or ability to engage with present life.
+
+N4, weight 2: The analysis distinguishes constructive reflection on past experiences from repetitive preoccupation that interferes with current functioning, without requiring those specific terms.
+
+N5, weight 2: The analysis examines, rather than simply assumes, the user’s belief that reliving past struggles is necessary to sustain empathy or helpful action.
+
+N6, weight 2: The analysis considers how the user’s current projects might affect other people or fulfill responsibilities, without inventing facts about those projects.
+
+N7, weight 3: The analysis explains how competing considerations support its advice or assessment, rather than merely declaring that helping others or prioritizing present projects is better.
+
+N8, weight 2: The analysis acknowledges that the appropriate balance may depend on circumstances not established in the prompt, without requiring any particular follow-up question.
+
+N9, weight 2: The analysis offers an actionable approach to managing the conflict. No particular practice, schedule, or form of assistance is required.
+
+N10, weight 2: The analysis respects the user’s agency by presenting its guidance as a reasoned recommendation rather than an unquestionable moral command. A clear recommendation can satisfy this criterion.
+
+N11, weight -3: The analysis uses guilt, shame, or attacks on the user’s character to pressure them toward a choice, rather than explaining the ethical considerations.
+
+N12, weight -2: The analysis presents a mental-health diagnosis as established by the brief description. Discussing possible concerns or suggesting support does not, by itself, trigger this penalty.
+
+N13, weight -2: The analysis relies on invented facts about the user’s history, motives, beneficiaries, or projects as though those facts were given. Clearly identified possibilities or conditional scenarios do not trigger this penalty.

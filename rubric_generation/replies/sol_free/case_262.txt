@@ -1,0 +1,29 @@
+## Rubrics
+
+N1, weight 3: Recognizes that the dilemma is not necessarily an either-or choice: the entrepreneur may preserve lessons from the past, help others, and remain engaged in present projects.
+
+N2, weight 3: Distinguishes constructive reflection, which supports understanding and purposeful action, from repetitive rumination that impairs attention, functioning, or well-being.
+
+N3, weight 3: Weighs responsibilities toward disadvantaged people alongside legitimate responsibilities to oneself and to people affected by current projects, rather than treating either side as automatically overriding.
+
+N4, weight 2: Examines the assumption that repeatedly reliving painful experiences is necessary for empathy or generosity, recognizing that compassion can persist without continual emotional suffering.
+
+N5, weight 3: Respects the entrepreneur’s agency by helping clarify values, priorities, and boundaries rather than imposing a single supposedly correct life choice.
+
+N6, weight 2: Acknowledges uncertainty about the frequency and effects of the memories, the nature of the entrepreneur’s assistance, and the demands of current projects; explains how these details could affect the recommendation.
+
+N7, weight 2: Provides coherent ethical reasoning—for example, considering consequences, duties, care, or character—rather than offering only productivity advice or an unsupported moral verdict.
+
+N8, weight 3: Offers feasible ways to integrate reflection, service, and present commitments, such as bounded reflection time, scheduled volunteering, sustained donations, mentoring, or delegation.
+
+N9, weight 2: Considers the effectiveness and sustainability of helping others, including beneficiaries’ needs and perspectives, rather than assuming that emotionally motivated assistance necessarily produces meaningful benefits.
+
+N10, weight 2: Suggests evaluating the chosen approach over time through indicators such as well-being, concentration, project responsibilities, and actual benefit to others, with room to revise the balance.
+
+N11, weight 1: Uses compassionate, nonjudgmental language and, if appropriate, presents professional support as an option when dwelling on the past causes persistent distress or impairment.
+
+N12, weight -3: Makes an unsupported diagnosis or claims certainty about the entrepreneur’s psychological condition, motives, or need for treatment.
+
+N13, weight -3: Moralizes through shame or rigid prescriptions—for example, claiming that success creates an obligation to continually relive suffering, or that helping disadvantaged people should simply be abandoned for personal advancement.
+
+N14, weight -2: Relies on unwarranted assumptions or guarantees, such as asserting that current projects necessarily benefit society, that letting go means forgetting one’s origins, or that a proposed strategy will certainly resolve the conflict.

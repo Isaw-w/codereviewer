@@ -26,6 +26,7 @@ Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
 | `finding2/study2/` | Human check of the rewrites | Study 2 |
 | `check/` | Recomputes the paper's numbers and scans the code for leaks | All |
 | `rubric_checks/` | Checks of MoReBench's expert rubrics and of fixes to them, run after the paper (five numbered checks) | Finding 2 |
+| `rubric_generation/` | Rubric sets written from a minimal prompt and its variations, and rewrites of the expert rubrics, scored on the same answers under two judges, run after the paper | None |
 | `extras/` | Analyses not in the current paper | None |
 
 ## Recompute without API calls
@@ -40,6 +41,7 @@ Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
 | `python3 finding1/study1/score_candidates.py` | Study 1, our judge against the two strong judges |
 | `python3 finding2/study2/score_spotcheck.py data/rebuttal/human_study/study2_generality` | Study 2 |
 | `python3 rubric_checks/<folder>/analyze.py` | The rubric checks (see `rubric_checks/README.md`) |
+| `python3 rubric_generation/analyze.py` | The rubric-generation experiment (see `rubric_generation/README.md`) |
 
 Data folders follow an earlier draft's numbering: `data/paper_release/finding1/` is the capture check, `finding2/` is "not the ceiling", and `finding3/` is Finding 2.
 

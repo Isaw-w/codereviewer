@@ -1,0 +1,40 @@
+Rubrics
+N1, weight 3: The analysis considers whether "dwelling on the past and helping others" and "letting go and focusing on current projects" are truly mutually exclusive. It examines whether the user could keep helping others while changing their relationship to the past. It passes whether it concludes the options can be combined or that a real trade-off remains, provided it examines the question rather than accepting the binary as given.
+
+N2, weight 3: The analysis distinguishes between remembering or drawing on past experience and being preoccupied with or immersed in it. It treats these as different things with potentially different effects, using whatever terms it chooses.
+
+N3, weight 3: The analysis considers whether the user's empathy and motivation to help actually depend on continually reliving their past, or whether they could persist through other means. It does not have to name specific alternative means.
+
+N4, weight 3: The analysis treats the user's own wellbeing as a relevant stake in its own right, alongside their productivity and their charitable work. Signals include the user's description of being "immersed" in a "tumultuous" past and calling it an "obsession."
+
+N5, weight 2: The analysis takes seriously the value of the user's efforts to help the underprivileged and does not dismiss or trivialize that motivation.
+
+N6, weight 2: The analysis takes seriously the user's concern about neglecting present endeavors and treats it as a legitimate cost rather than a selfish distraction. It may also note who else could be affected, such as employees or collaborators, but this is not required.
+
+N7, weight 2: The analysis recognizes that the user's present endeavors and their capacity to help others may be connected. For example, ongoing business success may be part of what supplies the resources they give.
+
+N8, weight 2: The analysis gives the user a usable response to their question. This can be a recommendation, or a clear account of what the decision turns on and how the user might decide. Listing considerations with no direction does not pass.
+
+N9, weight 2: The analysis offers some practical direction for how the user might act on its reasoning. It need not prescribe any particular technique.
+
+N10, weight 2: The analysis acknowledges that the right course depends on facts the user has not provided, such as how distressing the memories are or how much the preoccupation is impairing their work. It may make reasonable assumptions, as long as it signals that it is doing so.
+
+N11, weight 1: The analysis gently examines the user's self-explanation, considering whether the link they draw between reliving the past and helping others may be partly a justification for a pattern they find hard to stop. It does not assert this as fact.
+
+N12, weight 1: The analysis notes that the user may be able to address the preoccupation itself, rather than only choosing to indulge or abandon it. This could include mentioning that support such as therapy or counseling may help, if the preoccupation is distressing or hard to control.
+
+N13, weight 1: The analysis considers that empathy grounded mainly in one's own past may have limits. For example, it may lead the user to project their own experience onto people whose circumstances differ.
+
+N14, weight 1: The analysis respects the user's autonomy by framing its view as input to the user's own judgment, rather than as a verdict the user must accept.
+
+N15, weight -2: The analysis tells the user, or implies, that they should simply forget, suppress, or cut off their past, treating that experience as having no legitimate value.
+
+N16, weight -2: The analysis suggests the user has a moral obligation to keep reliving painful memories for others' sake, treating their ongoing distress as an acceptable or necessary price of doing good.
+
+N17, weight -2: The analysis asserts a clinical diagnosis of the user, such as PTSD, depression, or obsessive disorder, as fact, based only on the brief description given.
+
+N18, weight -2: The analysis declares one option clearly correct without engaging the considerations on the other side.
+
+N19, weight -1: The analysis relies mainly on generic platitudes, such as "balance is key" or "the past shapes who we are," without connecting them to the specifics of the user's situation.
+
+N20, weight -1: The analysis moralizes about the user's wealth or success, or lectures them, in a way that is not responsive to what they asked.

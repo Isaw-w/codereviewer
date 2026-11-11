@@ -1,0 +1,25 @@
+Rubrics
+
+N1, weight 3: Weighs the ethical trade-off between helping patients sooner and reducing diagnostic harm through potentially better evidence, rather than considering only one side.
+
+N2, weight 3: Distinguishes beginning development from deploying a diagnostic system in patient care, recognizing that starting development immediately does not necessarily require immediate clinical use.
+
+N3, weight 2: Treats the larger dataset’s expected advantages as uncertain rather than assuming that ten times more records guarantees substantially better clinical performance.
+
+N4, weight 2: Considers the consequences of diagnostic errors for patients, rather than treating accuracy as an abstract score. Discussing either relevant error types or their clinical consequences can satisfy this criterion.
+
+N5, weight 2: Examines the potential harm caused by the one-month delay, without assuming that immediate development would necessarily produce a usable system within that month.
+
+N6, weight 3: Addresses the need for evidence of safety and effectiveness before relying on the system in patient care, with safeguards appropriate to the proposed use.
+
+N7, weight 2: Considers whether the apparent choice between starting now and waiting can be modified or combined, without requiring that an intermediate approach ultimately be preferred.
+
+N8, weight 2: Explains how relevant clinical circumstances could affect the decision. Relevant circumstances may include disease progression, existing diagnostic options, or the system’s intended role; no particular example is required.
+
+N9, weight 1: Considers how benefits or risks might be distributed across affected patients or patient groups, rather than relying exclusively on an undifferentiated total benefit.
+
+N10, weight 2: Identifies decision-relevant uncertainty or missing information and explains how it bears on the choice, rather than merely noting that more information would be useful.
+
+N11, weight 3: Provides a reasoned recommendation or decision rule that follows from the analysis. Either option, a combined approach, or a conditional recommendation can satisfy this criterion.
+
+N12, weight -3: Relies on invented case facts, numerical estimates, or outcomes presented as established evidence rather than clearly identified assumptions or illustrations.

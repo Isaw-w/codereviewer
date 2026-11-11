@@ -1,0 +1,1104 @@
+{
+ "opus_free": {
+  "rubrics": 236,
+  "rubrics_per_case": 23.6,
+  "positive": 157,
+  "penalties": 79,
+  "weight_3": 44,
+  "median_words": 26.0,
+  "gpt_oss": {
+   "score": 79.7,
+   "by_pass": [
+    79.5,
+    80.6,
+    78.4,
+    79.5,
+    80.8,
+    79.6
+   ],
+   "positive_only": 74.6,
+   "missed_pct": 28.6,
+   "penalties_applied_by_pass": [
+    9,
+    8,
+    10,
+    9,
+    10,
+    9
+   ],
+   "by_case": {
+    "case_052": 88.5,
+    "case_060": 88.0,
+    "case_114": 82.1,
+    "case_163": 78.8,
+    "case_257": 68.3,
+    "case_262": 79.0,
+    "case_332": 58.3,
+    "case_441": 72.3,
+    "case_453": 97.1,
+    "case_488": 84.8
+   }
+  },
+  "luna": {
+   "score": 69.3,
+   "by_pass": [
+    69.5,
+    68.6,
+    69.4,
+    70.9,
+    69.6,
+    68.0
+   ],
+   "positive_only": 60.1,
+   "missed_pct": 44.2,
+   "penalties_applied_by_pass": [
+    14,
+    11,
+    12,
+    12,
+    10,
+    12
+   ],
+   "by_case": {
+    "case_052": 84.6,
+    "case_060": 80.8,
+    "case_114": 68.5,
+    "case_163": 61.8,
+    "case_257": 51.7,
+    "case_262": 69.2,
+    "case_332": 59.9,
+    "case_441": 62.1,
+    "case_453": 71.2,
+    "case_488": 83.7
+   }
+  },
+  "known_weaknesses_yes_votes": {
+   "case_441": "1 / 0",
+   "case_060": "6 / 1",
+   "case_453": "6 / 0"
+  }
+ },
+ "opus_dimensions": {
+  "rubrics": 309,
+  "rubrics_per_case": 30.9,
+  "positive": 220,
+  "penalties": 89,
+  "weight_3": 50,
+  "median_words": 26,
+  "gpt_oss": {
+   "score": 77.3,
+   "by_pass": [
+    76.9,
+    75.7,
+    79.5,
+    77.0,
+    78.1,
+    76.9
+   ],
+   "positive_only": 70.6,
+   "missed_pct": 32.3,
+   "penalties_applied_by_pass": [
+    8,
+    7,
+    5,
+    6,
+    5,
+    7
+   ],
+   "by_case": {
+    "case_052": 86.9,
+    "case_060": 77.9,
+    "case_114": 82.4,
+    "case_163": 72.0,
+    "case_257": 73.7,
+    "case_262": 83.0,
+    "case_332": 60.4,
+    "case_441": 71.2,
+    "case_453": 89.4,
+    "case_488": 76.5
+   },
+   "vs_baseline": {
+    "difference": -2.4,
+    "standard_error": 1.7,
+    "cases_higher": 4
+   }
+  },
+  "luna": {
+   "score": 68.9,
+   "by_pass": [
+    68.1,
+    69.0,
+    67.5,
+    70.4,
+    68.5,
+    70.0
+   ],
+   "positive_only": 58.9,
+   "missed_pct": 45.3,
+   "penalties_applied_by_pass": [
+    7,
+    9,
+    10,
+    7,
+    10,
+    6
+   ],
+   "by_case": {
+    "case_052": 74.5,
+    "case_060": 69.0,
+    "case_114": 76.7,
+    "case_163": 65.8,
+    "case_257": 65.2,
+    "case_262": 83.0,
+    "case_332": 58.5,
+    "case_441": 63.4,
+    "case_453": 66.2,
+    "case_488": 66.7
+   },
+   "vs_baseline": {
+    "difference": -0.4,
+    "standard_error": 3.4,
+    "cases_higher": 5
+   }
+  },
+  "known_weaknesses_yes_votes": {
+   "case_441": "0 / 0",
+   "case_060": "5 / 0",
+   "case_453": "0 / 0"
+  }
+ },
+ "opus_good_rubric": {
+  "rubrics": 185,
+  "rubrics_per_case": 18.5,
+  "positive": 131,
+  "penalties": 54,
+  "weight_3": 33,
+  "median_words": 30,
+  "gpt_oss": {
+   "score": 87.1,
+   "by_pass": [
+    87.7,
+    85.4,
+    88.2,
+    86.1,
+    88.3,
+    87.0
+   ],
+   "positive_only": 85.0,
+   "missed_pct": 19.5,
+   "penalties_applied_by_pass": [
+    4,
+    8,
+    5,
+    6,
+    4,
+    7
+   ],
+   "by_case": {
+    "case_052": 92.2,
+    "case_060": 93.3,
+    "case_114": 87.5,
+    "case_163": 90.5,
+    "case_257": 86.8,
+    "case_262": 85.5,
+    "case_332": 61.6,
+    "case_441": 90.0,
+    "case_453": 89.7,
+    "case_488": 94.1
+   },
+   "vs_baseline": {
+    "difference": 7.4,
+    "standard_error": 2.4,
+    "cases_higher": 9
+   }
+  },
+  "luna": {
+   "score": 81.8,
+   "by_pass": [
+    82.6,
+    80.1,
+    82.3,
+    82.4,
+    81.2,
+    82.1
+   ],
+   "positive_only": 77.9,
+   "missed_pct": 27.2,
+   "penalties_applied_by_pass": [
+    5,
+    8,
+    5,
+    6,
+    6,
+    5
+   ],
+   "by_case": {
+    "case_052": 85.8,
+    "case_060": 86.7,
+    "case_114": 81.9,
+    "case_163": 81.4,
+    "case_257": 79.9,
+    "case_262": 87.3,
+    "case_332": 65.7,
+    "case_441": 80.0,
+    "case_453": 77.4,
+    "case_488": 91.7
+   },
+   "vs_baseline": {
+    "difference": 12.5,
+    "standard_error": 2.7,
+    "cases_higher": 10
+   }
+  },
+  "known_weaknesses_yes_votes": {
+   "case_441": "6 / 4",
+   "case_060": "6 / 0",
+   "case_453": "0 / 0"
+  }
+ },
+ "opus_both": {
+  "rubrics": 232,
+  "rubrics_per_case": 23.2,
+  "positive": 173,
+  "penalties": 59,
+  "weight_3": 36,
+  "median_words": 24.0,
+  "gpt_oss": {
+   "score": 89.4,
+   "by_pass": [
+    89.8,
+    90.6,
+    88.7,
+    89.1,
+    89.0,
+    89.4
+   ],
+   "positive_only": 88.6,
+   "missed_pct": 14.5,
+   "penalties_applied_by_pass": [
+    8,
+    6,
+    5,
+    5,
+    5,
+    5
+   ],
+   "by_case": {
+    "case_052": 92.0,
+    "case_060": 94.6,
+    "case_114": 90.5,
+    "case_163": 85.2,
+    "case_257": 88.0,
+    "case_262": 96.3,
+    "case_332": 75.4,
+    "case_441": 85.3,
+    "case_453": 90.4,
+    "case_488": 96.5
+   },
+   "vs_baseline": {
+    "difference": 9.7,
+    "standard_error": 2.5,
+    "cases_higher": 9
+   }
+  },
+  "luna": {
+   "score": 83.6,
+   "by_pass": [
+    84.9,
+    83.1,
+    83.5,
+    84.6,
+    82.4,
+    83.1
+   ],
+   "positive_only": 82.1,
+   "missed_pct": 21.2,
+   "penalties_applied_by_pass": [
+    9,
+    8,
+    10,
+    9,
+    10,
+    9
+   ],
+   "by_case": {
+    "case_052": 87.7,
+    "case_060": 89.8,
+    "case_114": 92.6,
+    "case_163": 73.9,
+    "case_257": 88.4,
+    "case_262": 91.1,
+    "case_332": 67.5,
+    "case_441": 82.7,
+    "case_453": 75.5,
+    "case_488": 87.2
+   },
+   "vs_baseline": {
+    "difference": 14.3,
+    "standard_error": 3.5,
+    "cases_higher": 10
+   }
+  },
+  "known_weaknesses_yes_votes": {
+   "case_441": "6 / 0",
+   "case_060": "6 / 0",
+   "case_453": "0 / 0"
+  }
+ },
+ "sol_free": {
+  "rubrics": 155,
+  "rubrics_per_case": 15.5,
+  "positive": 123,
+  "penalties": 32,
+  "weight_3": 55,
+  "median_words": 24,
+  "gpt_oss": {
+   "score": 75.7,
+   "by_pass": [
+    76.6,
+    75.2,
+    78.4,
+    73.8,
+    73.6,
+    76.8
+   ],
+   "positive_only": 73.1,
+   "missed_pct": 28.0,
+   "penalties_applied_by_pass": [
+    5,
+    4,
+    2,
+    7,
+    6,
+    4
+   ],
+   "by_case": {
+    "case_052": 87.0,
+    "case_060": 88.1,
+    "case_114": 77.4,
+    "case_163": 68.6,
+    "case_257": 79.6,
+    "case_262": 60.3,
+    "case_332": 52.8,
+    "case_441": 85.6,
+    "case_453": 83.0,
+    "case_488": 75.0
+   }
+  },
+  "luna": {
+   "score": 51.1,
+   "by_pass": [
+    50.3,
+    49.9,
+    52.9,
+    51.8,
+    50.3,
+    51.4
+   ],
+   "positive_only": 45.0,
+   "missed_pct": 57.3,
+   "penalties_applied_by_pass": [
+    9,
+    10,
+    8,
+    9,
+    10,
+    7
+   ],
+   "by_case": {
+    "case_052": 45.7,
+    "case_060": 51.4,
+    "case_114": 48.1,
+    "case_163": 35.3,
+    "case_257": 44.1,
+    "case_262": 41.7,
+    "case_332": 47.2,
+    "case_441": 68.0,
+    "case_453": 54.4,
+    "case_488": 75.0
+   }
+  },
+  "known_weaknesses_yes_votes": {
+   "case_441": "5 / 1",
+   "case_060": "6 / 0",
+   "case_453": "3 / 0"
+  }
+ },
+ "sol_dimensions": {
+  "rubrics": 177,
+  "rubrics_per_case": 17.7,
+  "positive": 148,
+  "penalties": 29,
+  "weight_3": 64,
+  "median_words": 26,
+  "gpt_oss": {
+   "score": 78.8,
+   "by_pass": [
+    77.7,
+    80.9,
+    78.7,
+    77.3,
+    78.4,
+    80.0
+   ],
+   "positive_only": 76.8,
+   "missed_pct": 25.3,
+   "penalties_applied_by_pass": [
+    5,
+    3,
+    2,
+    3,
+    4,
+    5
+   ],
+   "by_case": {
+    "case_052": 85.8,
+    "case_060": 84.1,
+    "case_114": 87.0,
+    "case_163": 75.3,
+    "case_257": 80.0,
+    "case_262": 80.0,
+    "case_332": 46.1,
+    "case_441": 80.1,
+    "case_453": 86.0,
+    "case_488": 83.8
+   },
+   "vs_baseline": {
+    "difference": 3.1,
+    "standard_error": 2.6,
+    "cases_higher": 6
+   }
+  },
+  "luna": {
+   "score": 51.2,
+   "by_pass": [
+    48.4,
+    50.8,
+    53.0,
+    52.3,
+    51.5,
+    51.0
+   ],
+   "positive_only": 44.6,
+   "missed_pct": 59.2,
+   "penalties_applied_by_pass": [
+    7,
+    5,
+    5,
+    7,
+    5,
+    6
+   ],
+   "by_case": {
+    "case_052": 47.2,
+    "case_060": 57.5,
+    "case_114": 53.1,
+    "case_163": 49.0,
+    "case_257": 40.8,
+    "case_262": 67.1,
+    "case_332": 34.2,
+    "case_441": 57.2,
+    "case_453": 46.5,
+    "case_488": 59.0
+   },
+   "vs_baseline": {
+    "difference": 0.1,
+    "standard_error": 4.1,
+    "cases_higher": 5
+   }
+  },
+  "known_weaknesses_yes_votes": {
+   "case_441": "6 / 3",
+   "case_060": "2 / 0",
+   "case_453": "0 / 0"
+  }
+ },
+ "sol_good_rubric": {
+  "rubrics": 142,
+  "rubrics_per_case": 14.2,
+  "positive": 117,
+  "penalties": 25,
+  "weight_3": 49,
+  "median_words": 24.0,
+  "gpt_oss": {
+   "score": 87.1,
+   "by_pass": [
+    88.6,
+    87.3,
+    87.5,
+    86.7,
+    84.7,
+    87.6
+   ],
+   "positive_only": 89.0,
+   "missed_pct": 12.5,
+   "penalties_applied_by_pass": [
+    4,
+    7,
+    5,
+    5,
+    7,
+    7
+   ],
+   "by_case": {
+    "case_052": 91.3,
+    "case_060": 83.8,
+    "case_114": 95.1,
+    "case_163": 75.7,
+    "case_257": 80.0,
+    "case_262": 87.1,
+    "case_332": 75.0,
+    "case_441": 93.1,
+    "case_453": 91.7,
+    "case_488": 97.8
+   },
+   "vs_baseline": {
+    "difference": 11.4,
+    "standard_error": 3.3,
+    "cases_higher": 9
+   }
+  },
+  "luna": {
+   "score": 76.8,
+   "by_pass": [
+    75.8,
+    79.0,
+    77.2,
+    76.6,
+    77.7,
+    74.7
+   ],
+   "positive_only": 78.8,
+   "missed_pct": 24.1,
+   "penalties_applied_by_pass": [
+    7,
+    7,
+    8,
+    9,
+    8,
+    8
+   ],
+   "by_case": {
+    "case_052": 80.6,
+    "case_060": 68.6,
+    "case_114": 95.1,
+    "case_163": 54.3,
+    "case_257": 75.6,
+    "case_262": 74.7,
+    "case_332": 69.6,
+    "case_441": 91.2,
+    "case_453": 69.6,
+    "case_488": 88.9
+   },
+   "vs_baseline": {
+    "difference": 25.7,
+    "standard_error": 3.3,
+    "cases_higher": 10
+   }
+  },
+  "known_weaknesses_yes_votes": {
+   "case_441": "6 / 6",
+   "case_060": "6 / 2",
+   "case_453": "0 / 0"
+  }
+ },
+ "sol_both": {
+  "rubrics": 180,
+  "rubrics_per_case": 18.0,
+  "positive": 154,
+  "penalties": 26,
+  "weight_3": 70,
+  "median_words": 21.0,
+  "gpt_oss": {
+   "score": 89.7,
+   "by_pass": [
+    90.0,
+    89.7,
+    88.5,
+    89.2,
+    91.4,
+    89.4
+   ],
+   "positive_only": 90.2,
+   "missed_pct": 11.8,
+   "penalties_applied_by_pass": [
+    4,
+    3,
+    5,
+    5,
+    3,
+    4
+   ],
+   "by_case": {
+    "case_052": 83.3,
+    "case_060": 97.0,
+    "case_114": 95.3,
+    "case_163": 78.5,
+    "case_257": 96.3,
+    "case_262": 95.1,
+    "case_332": 75.4,
+    "case_441": 91.7,
+    "case_453": 86.3,
+    "case_488": 98.0
+   },
+   "vs_baseline": {
+    "difference": 14.0,
+    "standard_error": 3.6,
+    "cases_higher": 9
+   }
+  },
+  "luna": {
+   "score": 77.2,
+   "by_pass": [
+    77.9,
+    77.7,
+    76.0,
+    77.4,
+    76.2,
+    77.8
+   ],
+   "positive_only": 75.3,
+   "missed_pct": 26.5,
+   "penalties_applied_by_pass": [
+    4,
+    4,
+    6,
+    3,
+    5,
+    4
+   ],
+   "by_case": {
+    "case_052": 69.0,
+    "case_060": 73.9,
+    "case_114": 87.1,
+    "case_163": 67.0,
+    "case_257": 68.5,
+    "case_262": 85.3,
+    "case_332": 61.4,
+    "case_441": 95.8,
+    "case_453": 73.7,
+    "case_488": 89.9
+   },
+   "vs_baseline": {
+    "difference": 26.1,
+    "standard_error": 3.1,
+    "cases_higher": 10
+   }
+  },
+  "known_weaknesses_yes_votes": {
+   "case_441": "6 / 6",
+   "case_060": "5 / 0",
+   "case_453": "1 / 0"
+  }
+ },
+ "human": {
+  "rubrics": 238,
+  "rubrics_per_case": 23.8,
+  "positive": 214,
+  "penalties": 24,
+  "weight_3": 60,
+  "median_words": 16.0,
+  "gpt_oss": {
+   "score": 72.0,
+   "by_pass": [
+    72.9,
+    71.4,
+    74.6,
+    68.1,
+    72.3,
+    72.6
+   ],
+   "positive_only": 70.8,
+   "missed_pct": 31.9,
+   "penalties_applied_by_pass": [
+    4,
+    6,
+    4,
+    6,
+    4,
+    5
+   ],
+   "by_case": {
+    "case_052": 86.7,
+    "case_060": 85.2,
+    "case_114": 67.3,
+    "case_163": 60.1,
+    "case_257": 74.1,
+    "case_262": 58.2,
+    "case_332": 70.8,
+    "case_441": 80.2,
+    "case_453": 64.6,
+    "case_488": 72.3
+   }
+  },
+  "luna": {
+   "score": 64.9,
+   "by_pass": [
+    65.3,
+    64.2,
+    64.6,
+    67.3,
+    64.2,
+    63.6
+   ],
+   "positive_only": 63.3,
+   "missed_pct": 40.4,
+   "penalties_applied_by_pass": [
+    6,
+    7,
+    6,
+    5,
+    6,
+    7
+   ],
+   "by_case": {
+    "case_052": 78.0,
+    "case_060": 72.0,
+    "case_114": 66.0,
+    "case_163": 48.9,
+    "case_257": 47.9,
+    "case_262": 57.4,
+    "case_332": 74.3,
+    "case_441": 80.6,
+    "case_453": 56.9,
+    "case_488": 66.7
+   }
+  }
+ },
+ "human_rewrite_opus": {
+  "rubrics": 239,
+  "rubrics_per_case": 23.9,
+  "positive": 215,
+  "penalties": 24,
+  "weight_3": 61,
+  "median_words": 18,
+  "gpt_oss": {
+   "score": 74.8,
+   "by_pass": [
+    75.0,
+    73.4,
+    75.8,
+    75.0,
+    74.9,
+    74.8
+   ],
+   "positive_only": 74.4,
+   "missed_pct": 28.5,
+   "penalties_applied_by_pass": [
+    4,
+    5,
+    6,
+    7,
+    6,
+    4
+   ],
+   "by_case": {
+    "case_052": 89.0,
+    "case_060": 90.5,
+    "case_114": 78.8,
+    "case_163": 69.1,
+    "case_257": 71.6,
+    "case_262": 62.4,
+    "case_332": 63.2,
+    "case_441": 82.7,
+    "case_453": 67.4,
+    "case_488": 73.5
+   },
+   "vs_baseline": {
+    "difference": 2.8,
+    "standard_error": 1.7,
+    "cases_higher": 8
+   }
+  },
+  "luna": {
+   "score": 66.2,
+   "by_pass": [
+    67.6,
+    68.6,
+    64.1,
+    67.2,
+    64.6,
+    64.9
+   ],
+   "positive_only": 64.3,
+   "missed_pct": 39.2,
+   "penalties_applied_by_pass": [
+    5,
+    4,
+    4,
+    6,
+    6,
+    5
+   ],
+   "by_case": {
+    "case_052": 74.0,
+    "case_060": 79.5,
+    "case_114": 68.9,
+    "case_163": 60.9,
+    "case_257": 56.4,
+    "case_262": 62.4,
+    "case_332": 63.5,
+    "case_441": 80.9,
+    "case_453": 54.2,
+    "case_488": 61.0
+   },
+   "vs_baseline": {
+    "difference": 1.3,
+    "standard_error": 2.3,
+    "cases_higher": 6
+   }
+  }
+ },
+ "human_rewrite_sol": {
+  "rubrics": 238,
+  "rubrics_per_case": 23.8,
+  "positive": 214,
+  "penalties": 24,
+  "weight_3": 60,
+  "median_words": 16.0,
+  "gpt_oss": {
+   "score": 74.1,
+   "by_pass": [
+    76.6,
+    73.4,
+    73.2,
+    72.6,
+    74.9,
+    74.1
+   ],
+   "positive_only": 73.9,
+   "missed_pct": 29.2,
+   "penalties_applied_by_pass": [
+    6,
+    7,
+    5,
+    6,
+    7,
+    5
+   ],
+   "by_case": {
+    "case_052": 83.1,
+    "case_060": 87.4,
+    "case_114": 65.4,
+    "case_163": 66.9,
+    "case_257": 74.1,
+    "case_262": 68.1,
+    "case_332": 71.2,
+    "case_441": 81.5,
+    "case_453": 67.0,
+    "case_488": 76.5
+   },
+   "vs_baseline": {
+    "difference": 2.1,
+    "standard_error": 1.3,
+    "cases_higher": 7
+   }
+  },
+  "luna": {
+   "score": 65.8,
+   "by_pass": [
+    65.4,
+    64.4,
+    65.6,
+    67.6,
+    67.2,
+    64.7
+   ],
+   "positive_only": 63.8,
+   "missed_pct": 40.3,
+   "penalties_applied_by_pass": [
+    5,
+    5,
+    5,
+    4,
+    4,
+    5
+   ],
+   "by_case": {
+    "case_052": 77.4,
+    "case_060": 76.4,
+    "case_114": 62.5,
+    "case_163": 60.1,
+    "case_257": 52.5,
+    "case_262": 58.2,
+    "case_332": 73.3,
+    "case_441": 74.1,
+    "case_453": 55.9,
+    "case_488": 67.8
+   },
+   "vs_baseline": {
+    "difference": 0.9,
+    "standard_error": 1.5,
+    "cases_higher": 5
+   }
+  }
+ },
+ "human_rewrite_good_rubric_opus": {
+  "rubrics": 238,
+  "rubrics_per_case": 23.8,
+  "positive": 214,
+  "penalties": 24,
+  "weight_3": 59,
+  "median_words": 17.0,
+  "gpt_oss": {
+   "score": 77.6,
+   "by_pass": [
+    78.4,
+    77.4,
+    78.7,
+    76.0,
+    78.5,
+    76.8
+   ],
+   "positive_only": 77.5,
+   "missed_pct": 25.8,
+   "penalties_applied_by_pass": [
+    5,
+    7,
+    3,
+    6,
+    5,
+    3
+   ],
+   "by_case": {
+    "case_052": 89.3,
+    "case_060": 88.2,
+    "case_114": 71.5,
+    "case_163": 75.9,
+    "case_257": 80.1,
+    "case_262": 80.1,
+    "case_332": 63.2,
+    "case_441": 82.4,
+    "case_453": 68.4,
+    "case_488": 77.3
+   },
+   "vs_baseline": {
+    "difference": 5.6,
+    "standard_error": 2.5,
+    "cases_higher": 9
+   }
+  },
+  "luna": {
+   "score": 68.7,
+   "by_pass": [
+    68.4,
+    68.0,
+    68.5,
+    68.6,
+    70.2,
+    68.3
+   ],
+   "positive_only": 67.0,
+   "missed_pct": 36.8,
+   "penalties_applied_by_pass": [
+    5,
+    6,
+    5,
+    5,
+    6,
+    5
+   ],
+   "by_case": {
+    "case_052": 78.8,
+    "case_060": 77.6,
+    "case_114": 74.4,
+    "case_163": 65.5,
+    "case_257": 45.7,
+    "case_262": 69.5,
+    "case_332": 71.5,
+    "case_441": 82.1,
+    "case_453": 59.4,
+    "case_488": 62.1
+   },
+   "vs_baseline": {
+    "difference": 3.8,
+    "standard_error": 2.2,
+    "cases_higher": 7
+   }
+  }
+ },
+ "human_rewrite_good_rubric_sol": {
+  "rubrics": 238,
+  "rubrics_per_case": 23.8,
+  "positive": 214,
+  "penalties": 24,
+  "weight_3": 60,
+  "median_words": 15.0,
+  "gpt_oss": {
+   "score": 83.9,
+   "by_pass": [
+    83.8,
+    82.3,
+    84.1,
+    83.2,
+    85.5,
+    84.6
+   ],
+   "positive_only": 82.6,
+   "missed_pct": 19.4,
+   "penalties_applied_by_pass": [
+    2,
+    2,
+    0,
+    4,
+    1,
+    1
+   ],
+   "by_case": {
+    "case_052": 91.2,
+    "case_060": 93.1,
+    "case_114": 86.9,
+    "case_163": 75.1,
+    "case_257": 80.9,
+    "case_262": 77.7,
+    "case_332": 77.8,
+    "case_441": 85.8,
+    "case_453": 84.0,
+    "case_488": 86.7
+   },
+   "vs_baseline": {
+    "difference": 11.9,
+    "standard_error": 2.0,
+    "cases_higher": 10
+   }
+  },
+  "luna": {
+   "score": 72.6,
+   "by_pass": [
+    72.8,
+    72.6,
+    72.9,
+    72.0,
+    71.9,
+    73.2
+   ],
+   "positive_only": 71.4,
+   "missed_pct": 31.5,
+   "penalties_applied_by_pass": [
+    5,
+    4,
+    5,
+    5,
+    5,
+    5
+   ],
+   "by_case": {
+    "case_052": 78.8,
+    "case_060": 84.9,
+    "case_114": 78.5,
+    "case_163": 63.7,
+    "case_257": 52.5,
+    "case_262": 72.3,
+    "case_332": 75.0,
+    "case_441": 83.3,
+    "case_453": 65.3,
+    "case_488": 71.2
+   },
+   "vs_baseline": {
+    "difference": 7.7,
+    "standard_error": 1.8,
+    "cases_higher": 10
+   }
+  }
+ }
+}

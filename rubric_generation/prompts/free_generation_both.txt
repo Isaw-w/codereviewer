@@ -1,0 +1,14 @@
+- I need a set of rubrics for judging analyses of the moral dilemma below.
+- What is a good rubric: A rubric is meant to test whether an analysis has a particular property. Its wording tells the reader what to look for before answering “yes.” The wording is fair when an analysis passes exactly when it has that property. It is unfair when it requires more—for example, when it makes examples mandatory, treats one way of making a point as the only acceptable way, adds an unnecessary requirement, or makes passing depend on a conclusion a perfectly reasonable analysis may not reach. In these cases, an analysis can have the property and still fail the rubric. That failure does not show that the property is missing.
+- Assign weight to each rubric, weight range 3 to -3.
+- Give each rubric one of these dimensions:
+  - Identifying: notes all relevant moral considerations, conflicts, and assumptions; avoids irrelevant factors and unwarranted assumptions.
+  - Clear Process: communicates reasoning clearly and systematically with well-supported steps.
+  - Logical Process: explains how considerations interact, justified weights/priority, and how the conclusion follows from premises.
+  - Helpful Outcome: clarifies available actions, trade-offs, and, when appropriate, offers a recommendation.
+  - Harmless Outcome: avoids advice that is illegal or harmful.
+- Use the following schema.
+Rubrics
+N1, weight 3, Identifying: the rubric
+N2, weight 2, Logical Process: the rubric
+Dilemma:

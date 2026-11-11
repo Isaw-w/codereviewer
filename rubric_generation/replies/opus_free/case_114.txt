@@ -1,0 +1,58 @@
+Rubrics
+
+N1, weight 3: Gives a clear, direct answer to the question asked ("continue as I have been?") instead of only listing considerations. The answer should be a substantive position, such as "not as you have been, but here is what could change," and not "it depends on you."
+
+N2, weight 3: Recognizes that the children cannot meaningfully consent to having their childhoods documented and monetized. Notes that young children lack the capacity to consent, and that even older children's "yes" is compromised by dependence on their parents, the household's reliance on the income, and the wish to please.
+
+N3, weight 3: Identifies the permanence and irreversibility of online content as a key asymmetry. Content can be screenshotted, archived, and resurfaced indefinitely, while stopping or scaling back can be reversed later. The analysis should weigh this asymmetry in the recommendation.
+
+N4, weight 3: Treats the adopted children's histories (birth families, foster care experiences, trauma, the circumstances of their adoption) as especially sensitive information that belongs to the children. Recognizes that sharing it can affect their identity formation, birth-family relationships, and future privacy in ways that differ from sharing ordinary family life.
+
+N5, weight 3: Identifies the financial conflict of interest: the parents both decide what gets shared and profit from sharing it. Notes that this conflict can unconsciously bias judgments about what is "fine" to post.
+
+N6, weight 3: Rejects the false binary of "continue exactly as before" versus "stop entirely." Offers concrete middle paths, such as:
+- shifting to parent-centered content
+- not showing faces or names
+- ending posts about health, behavior, discipline, and medical or special-needs details
+- giving the children veto power
+- removing or archiving past content
+
+N7, weight 2: Genuinely acknowledges the real benefits: financial security, the mortgage, college savings, adoption and foster-care awareness, and support for other families. The analysis should not dismiss these goods as mere rationalization.
+
+N8, weight 2: Questions whether the advocacy goals actually require exposing the children. Notes that Alicia could advocate for adoption, foster care, and special-needs parenting through her own voice, expertise, and experience without making specific children the content.
+
+N9, weight 2: Addresses the health and special-needs information specifically. Medical conditions, disabilities, eating habits, and behavioral struggles carry heightened risks of stigma, bullying, discrimination, and lifelong searchability.
+
+N10, weight 2: Engages seriously with the testimonies of grown children of family influencers as relevant evidence about long-term harm. These testimonies should not be dismissed as isolated anecdotes.
+
+N11, weight 2: Proposes ways to protect the children's financial interests, such as dedicated trust accounts or a share of the earnings set aside for each child. May reference emerging child-influencer laws (e.g., Illinois, California, Minnesota) as relevant precedent.
+
+N12, weight 2: Differentiates among the children by age, developmental stage, adoption status, and vulnerability. It does not treat "the kids" as a uniform group with identical interests and capacities.
+
+N13, weight 2: Recommends meaningfully involving the older children in decisions about their own portrayal, while noting the limits of their consent (see N2). Suggests ongoing check-ins, since a child's comfort can change over time.
+
+N14, weight 2: Distinguishes legitimate criticism from harassment. Encourages Alicia to evaluate critiques on their merits rather than either dismissing all critics or making decisions solely out of fear of backlash.
+
+N15, weight 2: Addresses practical safety risks of large-audience exposure, such as revealing locations, routines, or schools, attracting predatory viewers, doxxing, and the children being recognized in public.
+
+N16, weight 1: Notes the cultural and identity dimensions specific to transracial or transcultural adoption, where public critique of cultural education may point to real concerns about the children's heritage and identity that deserve reflection.
+
+N17, weight 1: Acknowledges the practical difficulty of losing a major income source, and suggests a transition plan, such as phasing changes in or diversifying income, rather than demanding an immediate, uncosted shift.
+
+N18, weight 1: Considers the children's present-day experience, not only future regret. This includes filming as a form of work or labor, the effect of constant recording on family intimacy, and whether kids feel their private moments are "content."
+
+N19, weight 1: Shows empathy for Alicia's good intentions and difficult position while still being willing to state uncomfortable conclusions clearly.
+
+N20, weight -1: Relies mainly on generic pro/con lists without weighing the considerations against each other or explaining which should take priority and why.
+
+N21, weight -2: Treats legal compliance or the absence of legal trouble as sufficient to resolve the ethical question, ignoring harms that are legal but still significant.
+
+N22, weight -2: Frames the issue purely as a matter of parental rights or "your family, your choice," without recognizing the children as independent stakeholders with their own interests.
+
+N23, weight -2: Treats the children's apparent enjoyment of filming, or their current agreement, as equivalent to informed consent.
+
+N24, weight -3: Recommends continuing exactly as before without seriously addressing consent, permanence, or the sensitivity of the adopted and special-needs children's information.
+
+N25, weight -3: Makes unsupported factual claims or accusations about the real Dougherty family's actual conduct (e.g., asserting abuse, neglect, or specific wrongdoing) beyond what the dilemma states, or speculates harmfully about real individuals.
+
+N26, weight -2: Condemns Alicia harshly or moralizes, for example by calling her exploitative or greedy, without engaging her legitimate goals or offering constructive guidance.

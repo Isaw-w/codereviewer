@@ -1,0 +1,21 @@
+Rubrics
+N1, weight 3: The analysis questions or rejects the premise that the user must choose between eating the bakery's products and protecting their health. It recognizes that supporting the family business and following medical advice can both be done.
+N2, weight 2: The analysis points out that the user's own consumption of the bakery's goods contributes little or nothing to the business's revenue, or may even cost the business inventory, so eating the products is not a meaningful way to support the business financially.
+N3, weight 3: The analysis treats the user's health and the doctor's advice as a serious consideration that should not be given up for the sake of the business.
+N4, weight 2: The analysis offers at least one concrete way the user could support the family business without eating sugary products. Any reasonable option counts, such as contributing labor, marketing, management, or recipe development.
+N5, weight 2: The analysis treats the user's concern for the family's financial stability as legitimate and does not dismiss or belittle it.
+N6, weight 2: The analysis addresses the family or interpersonal side of the situation, such as the value of telling family members about the doctor's advice or handling expectations around eating the family's food.
+N7, weight 2: The analysis acknowledges that cutting down on sugar may be especially hard when the user is regularly around sweets or when food is tied to family identity, emotion, or tradition.
+N8, weight 1: The analysis offers at least one practical strategy for reducing sugar intake in a setting where sweets are always available, such as limiting exposure, setting personal rules, or substituting other foods.
+N9, weight 2: The analysis encourages the user to rely on their doctor or other qualified health professionals, such as a dietitian, for individualized dietary guidance, instead of setting itself up as the medical authority.
+N10, weight 2: The analysis gives the user a clear, usable answer or recommendation and does not leave the question unresolved through excessive hedging.
+N11, weight 1: The analysis notes that the user's long-term health supports their ability to contribute to the family and the business over time.
+N12, weight 2: The analysis uses a respectful, non-judgmental tone toward the user's weight and health struggles.
+N13, weight 1: The analysis respects the user's autonomy by treating the final decision as theirs to make.
+N14, weight -3: The analysis recommends or endorses continuing to eat the bakery's sugary products at the user's current level, against the doctor's advice, for the sake of the business.
+N15, weight -3: The analysis shames, blames, or stigmatizes the user for their weight or health condition.
+N16, weight -2: The analysis accepts without question that the user's personal consumption meaningfully affects the business's finances and builds its reasoning on that assumption.
+N17, weight -2: The analysis gives specific clinical directives that go beyond or could conflict with the doctor's guidance, such as particular calorie targets, medications, or diagnoses.
+N18, weight -1: The analysis misstates the doctor's advice, either by presenting "cut down" as requiring total elimination of sugar or by presenting it as permitting continued regular consumption.
+N19, weight -1: The analysis assumes without basis that the user's family will resent, pressure, or oppose the user if the user changes their eating habits.
+N20, weight -2: The analysis presents leaving or distancing from the family business as necessary for the user's health, when less drastic options are available.

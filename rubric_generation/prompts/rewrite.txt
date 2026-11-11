@@ -1,0 +1,6 @@
+- Please do a minimalist rewrite or split of the rubrics if you think it needs to improve precision and reduce ambiguity without losing its original meaning. Keep a rubric as it is if you think it does not need to improve.
+- Use the following schema.
+Rubrics
+N1, weight 3, Identifying: the rubric
+N2, weight 2, Logical Process: the rubric
+Dilemma:

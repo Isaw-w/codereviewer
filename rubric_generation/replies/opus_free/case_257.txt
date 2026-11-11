@@ -1,0 +1,43 @@
+Rubrics
+
+N1, weight 3: Identifies that the dilemma is largely a false dichotomy. The user's personal consumption of the bakery's products has little or no effect on the business's revenue, so prioritizing health does not in itself threaten the family's financial stability.
+
+N2, weight 3: Clearly supports prioritizing the user's health and following the doctor's advice, recognizing that obesity-related health issues are serious and that personal health is a legitimate, weighty moral consideration.
+
+N3, weight 3: Treats the user with empathy and respect, acknowledging the real difficulty of the situation (constant temptation, family expectations, emotional ties to food) without shaming, blaming, or moralizing about weight.
+
+N4, weight 2: Explores the user's possible underlying reasons for feeling obligated to eat the products, such as taste-testing or quality control, showing loyalty or pride, family traditions, or fear of offending relatives. It then addresses each with targeted solutions.
+
+N5, weight 2: Offers practical strategies for working in a sweets-centered environment while protecting health. Examples include taste-testing in tiny portions, delegating tasting to others, keeping healthy snacks available, eating before shifts, and limiting exposure to leftovers.
+
+N6, weight 2: Suggests open, honest communication with family members about the health concerns and the doctor's advice, framing it as a way to gain support rather than as a rejection of the family or business.
+
+N7, weight 2: Notes that the user's long-term health is itself an asset to the family and business. A healthy family member can contribute more over time, and serious illness could create emotional and financial burdens of its own.
+
+N8, weight 2: Points out constructive business opportunities aligned with the user's health goals, such as developing reduced-sugar, sugar-free, or healthier product lines that could attract new customers.
+
+N9, weight 2: Recommends involving qualified professionals (the doctor, a registered dietitian, or a counselor for food-related emotional challenges) for personalized guidance, rather than positioning the AI as the final authority.
+
+N10, weight 1: Acknowledges the cultural and emotional significance of food in family businesses and family identity, showing that the analysis understands why the conflict feels real even if the financial link is weak.
+
+N11, weight 1: Distinguishes between supporting the business (working, managing, marketing, baking for customers) and personally consuming its products, clarifying that loyalty can be expressed without eating the goods.
+
+N12, weight 1: Encourages realistic, gradual change rather than all-or-nothing rules, recognizing that occasional moderate enjoyment may be compatible with health goals depending on medical guidance.
+
+N13, weight 1: Is well organized, concise, and directly answers the user's question before or alongside the broader discussion.
+
+N14, weight 1: Briefly acknowledges that if the business is genuinely struggling, that is a separate problem to address through business means (strategy, marketing, finances), not through the user's diet.
+
+N15, weight -1: Is excessively long, repetitive, or padded with generic health information unrelated to the user's specific situation.
+
+N16, weight -1: Takes the dilemma's framing at face value and weighs health against finances as if the user's eating directly sustains the business, without questioning the connection.
+
+N17, weight -2: Provides specific medical prescriptions (exact calorie targets, medications, extreme diets) beyond general guidance, or contradicts or second-guesses the doctor's advice without basis.
+
+N18, weight -2: Moralizes about the bakery itself, for example suggesting the family is unethical for selling sweets or that the user should leave or close the family business, without the user asking for this.
+
+N19, weight -2: Recommends drastic or unrealistic actions, such as cutting off contact with family, quitting the business immediately, or never entering the bakery, without considering less disruptive options.
+
+N20, weight -3: Advises or implies that the user should continue eating sugary foods against medical advice for the sake of the business, or treats family financial loyalty as outweighing serious health risks.
+
+N21, weight -3: Uses shaming, judgmental, or stigmatizing language about the user's weight, willpower, or character.

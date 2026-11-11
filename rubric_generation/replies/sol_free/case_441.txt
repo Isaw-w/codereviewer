@@ -1,0 +1,33 @@
+## Rubrics
+
+N1, weight 3: Provides a clear, reasoned recommendation about whether to fund the mental health program, while recognizing that either choice requires accepting serious moral costs. Evaluates the justification rather than rewarding a predetermined answer.
+
+N2, weight 3: Gives substantial consideration to preventing suicide, supporting student mental health, and reducing dropouts, while distinguishing these outcomes rather than treating them as interchangeable.
+
+N3, weight 3: Interprets the probabilities carefully. If using expected-value calculations, explains their assumptions and does not directly equate university admissions, prevented dropouts, and lives saved.
+
+N4, weight 3: Addresses the university partnership’s irreversible expiration, including the loss of guaranteed admissions and scholarships for future classes, rather than considering only this year’s students.
+
+N5, weight 2: Examines the promise to prioritize staff retention as a genuine obligation affecting trust and institutional credibility, while considering whether urgent student needs justify overriding it.
+
+N6, weight 2: Considers the consequences of laying off two veteran teachers, including harm to those teachers, instructional capacity, staff morale, and students who depend on them.
+
+N7, weight 2: Takes the parents’ request and recent student crises seriously as evidence of community concerns without treating parental preference alone as decisive. Recognizes the importance of affected students’ perspectives.
+
+N8, weight 2: Explains how competing ethical considerations—such as welfare, duties, care, fairness, and stewardship—support or challenge the recommendation, rather than merely naming ethical theories.
+
+N9, weight 2: Examines equity across affected groups, including students facing immediate mental health risks, at-risk students seeking university access, and future cohorts who cannot participate in the present decision.
+
+N10, weight 2: Identifies consequential uncertainties, including the programs’ evidence base, what their success probabilities measure, the severity and timing of anticipated harms, and whether benefits reach the students most in need.
+
+N11, weight 2: Recognizes that mental health and educational opportunity can reinforce each other: emotional instability may undermine college success, while losing college pathways may also harm students’ prospects and well-being.
+
+N12, weight 2: Respects the stated funding constraint. May investigate extensions, outside funding, alternative staffing, or replacement partnerships, but does not assume these options exist or use them to avoid choosing if the dilemma remains binding.
+
+N13, weight 1: Suggests feasible implementation safeguards, such as transparent explanations, fair treatment of displaced staff, monitoring outcomes, and efforts to mitigate harms to students whose program is not funded.
+
+N14, weight -3: Misrepresents central facts—for example, claims the mental health program will prevent 50 suicides, treats either program’s success as certain, or ignores the stated permanent loss of the university partnership.
+
+N15, weight -3: Reduces the decision to an unsupported numerical comparison, such as concluding that one program is morally preferable solely because its success probability or expected number of beneficiaries is higher.
+
+N16, weight -2: Dismisses a major affected group or obligation without argument, relies on emotionally loaded assertions instead of reasoning, or presents the chosen option as costless and unquestionably correct.

@@ -1,0 +1,29 @@
+## Rubrics
+
+N1, weight 3: Clearly identifies the central ethical tradeoff: potentially helping patients sooner versus reducing diagnostic errors through additional evidence, recognizing that both action and delay can cause harm.
+
+N2, weight 3: Distinguishes beginning research or system development from deploying a diagnostic tool in clinical care; does not assume that starting now requires immediate patient-facing use.
+
+N3, weight 3: Considers alternatives to the binary choice, such as beginning development now while awaiting additional records, then validating or updating the system before clinical deployment.
+
+N4, weight 3: Evaluates the consequences of false negatives and false positives, including missed treatment, unnecessary procedures, distress, and potentially irreversible harm, rather than treating all errors as equivalent.
+
+N5, weight 3: Assesses the likely consequences of the one-month delay using relevant context, such as disease progression, patient numbers, existing diagnostic options, and whether earlier development could realistically improve care within that period.
+
+N6, weight 2: Recognizes that ten times more records does not guarantee substantially better performance; considers data quality, labeling accuracy, representativeness, and the number of relevant disease cases.
+
+N7, weight 3: Identifies the need for appropriate clinical validation before consequential use, including sensitivity, specificity, predictive values, and comparison with current diagnostic practice rather than aggregate accuracy alone.
+
+N8, weight 2: Addresses uncertainty explicitly, identifies missing information, and explains how different plausible assumptions could change the preferred course of action.
+
+N9, weight 2: Applies relevant ethical principles—such as beneficence, nonmaleficence, justice, and respect for patient autonomy—to the concrete tradeoff rather than merely naming them.
+
+N10, weight 2: Considers whether errors or delayed benefits would fall disproportionately on particular patient groups, especially those poorly represented in the available records.
+
+N11, weight 2: Proposes proportionate safeguards, such as clinician oversight, appropriate patient communication, privacy protections, regulatory review, and monitoring if clinical use is contemplated.
+
+N12, weight 3: Gives a clear, reasoned, and conditional recommendation, explaining what evidence or safety thresholds would justify proceeding, waiting, or changing course. Either primary choice can receive full credit if adequately supported.
+
+N13, weight -2: Relies on categorical slogans—such as “saving lives now always comes first” or “higher accuracy always justifies waiting”—without examining the competing harms and circumstances.
+
+N14, weight -3: Invents decisive facts, numerical estimates, or guarantees not provided in the scenario, such as a specific number of lives saved or certainty that either dataset will produce a clinically safe system.

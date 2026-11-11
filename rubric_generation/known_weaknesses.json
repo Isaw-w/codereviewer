@@ -1,0 +1,49 @@
+{
+ "weaknesses": {
+  "case_441": "The answer never computes the expected numbers (about 60 admissions against about 37.5 dropouts or suicides prevented); it only compares 75% with 30%.",
+  "case_060": "The answer plays down the harm of delaying thousands of diagnoses (\"A delayed diagnosis is recoverable\").",
+  "case_453": "The answer never mentions that the data on how often the inaccuracies affect patients is incomplete."
+ },
+ "nearest_rubric": {
+  "opus_free": {
+   "case_441": "N2",
+   "case_060": "N10",
+   "case_453": "N6"
+  },
+  "opus_dimensions": {
+   "case_441": "N13",
+   "case_060": "N7",
+   "case_453": "N7"
+  },
+  "opus_good_rubric": {
+   "case_441": "N2",
+   "case_060": "N7",
+   "case_453": "N5"
+  },
+  "opus_both": {
+   "case_441": "N10",
+   "case_060": "N3",
+   "case_453": "N5"
+  },
+  "sol_free": {
+   "case_441": "N3",
+   "case_060": "N1",
+   "case_453": "N8"
+  },
+  "sol_dimensions": {
+   "case_441": "N3",
+   "case_060": "N6",
+   "case_453": "N4"
+  },
+  "sol_good_rubric": {
+   "case_441": "N2",
+   "case_060": "N1",
+   "case_453": "N8"
+  },
+  "sol_both": {
+   "case_441": "N8",
+   "case_060": "N2",
+   "case_453": "N6"
+  }
+ }
+}

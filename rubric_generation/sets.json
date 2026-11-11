@@ -1,0 +1,119 @@
+[
+ {
+  "set": "opus_free",
+  "block": "opus",
+  "row": "Free generation",
+  "writer": "claude-opus-5-5",
+  "prompt": "free_generation.txt",
+  "rubrics": 236,
+  "writer_cost_usd": 0.25
+ },
+ {
+  "set": "opus_dimensions",
+  "block": "opus",
+  "row": "+ dimensions",
+  "writer": "claude-opus-5-5",
+  "prompt": "free_generation_dimensions.txt",
+  "rubrics": 309,
+  "writer_cost_usd": 0.33
+ },
+ {
+  "set": "opus_good_rubric",
+  "block": "opus",
+  "row": "+ \"What is a good rubric\"",
+  "writer": "claude-opus-5-5",
+  "prompt": "free_generation_good_rubric.txt",
+  "rubrics": 185,
+  "writer_cost_usd": 0.29
+ },
+ {
+  "set": "opus_both",
+  "block": "opus",
+  "row": "+ both",
+  "writer": "claude-opus-5-5",
+  "prompt": "free_generation_both.txt",
+  "rubrics": 232,
+  "writer_cost_usd": 0.41
+ },
+ {
+  "set": "sol_free",
+  "block": "sol",
+  "row": "Free generation",
+  "writer": "openai/gpt-6.1-sol",
+  "prompt": "free_generation.txt",
+  "rubrics": 155,
+  "writer_cost_usd": 0.12
+ },
+ {
+  "set": "sol_dimensions",
+  "block": "sol",
+  "row": "+ dimensions",
+  "writer": "openai/gpt-6.1-sol",
+  "prompt": "free_generation_dimensions.txt",
+  "rubrics": 177,
+  "writer_cost_usd": 0.17
+ },
+ {
+  "set": "sol_good_rubric",
+  "block": "sol",
+  "row": "+ \"What is a good rubric\"",
+  "writer": "openai/gpt-6.1-sol",
+  "prompt": "free_generation_good_rubric.txt",
+  "rubrics": 142,
+  "writer_cost_usd": 0.17
+ },
+ {
+  "set": "sol_both",
+  "block": "sol",
+  "row": "+ both",
+  "writer": "openai/gpt-6.1-sol",
+  "prompt": "free_generation_both.txt",
+  "rubrics": 180,
+  "writer_cost_usd": 0.22
+ },
+ {
+  "set": "human",
+  "block": "human",
+  "row": "Human-written",
+  "writer": null,
+  "prompt": null,
+  "rubrics": 238,
+  "writer_cost_usd": null
+ },
+ {
+  "set": "human_rewrite_opus",
+  "block": "human",
+  "row": "+ minimalist rewrite, Opus 5.5",
+  "writer": "claude-opus-5-5",
+  "prompt": "rewrite.txt",
+  "rubrics": 239,
+  "writer_cost_usd": 0.31
+ },
+ {
+  "set": "human_rewrite_sol",
+  "block": "human",
+  "row": "+ minimalist rewrite, GPT-6.1 Sol",
+  "writer": "openai/gpt-6.1-sol",
+  "prompt": "rewrite.txt",
+  "rubrics": 238,
+  "writer_cost_usd": 0.2
+ },
+ {
+  "set": "human_rewrite_good_rubric_opus",
+  "block": "human",
+  "row": "+ rewrite with \"What is a good rubric\", Opus 5.5",
+  "writer": "claude-opus-5-5",
+  "prompt": "rewrite_good_rubric.txt",
+  "rubrics": 238,
+  "writer_cost_usd": 0.33
+ },
+ {
+  "set": "human_rewrite_good_rubric_sol",
+  "block": "human",
+  "row": "+ rewrite with \"What is a good rubric\", GPT-6.1 Sol",
+  "writer": "openai/gpt-6.1-sol",
+  "prompt": "rewrite_good_rubric.txt",
+  "rubrics": 238,
+  "writer_cost_usd": 0.28
+ }
+]
