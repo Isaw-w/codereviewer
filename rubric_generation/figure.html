@@ -82,7 +82,7 @@ Dilemma:</pre></div></div>
 </main>
 <script>
 const FG=["Free generation","+ dimensions","+ “What is a good rubric”","+ both"];
-const B=[["Written by Opus 5.5",FG,[79.7,77.3,87.1,89.4],[69.3,68.9,81.8,83.6]],["Written by GPT-6.1 Sol",FG,[75.7,78.8,87.1,89.7],[51.1,51.2,76.8,77.2]],["Written by people (MoReBench)",["Human-written","+ minimalist rewrite, Opus 5.5","+ minimalist rewrite, GPT-6.1 Sol","+ rewrite with “What is a good rubric”, Opus 5.5","+ rewrite with “What is a good rubric”, GPT-6.1 Sol"],[72.0,74.8,74.1,77.6,83.9],[64.9,66.2,65.8,68.7,72.6]]];
+const B=[["Written by Opus 5.5",FG,[79.7,77.3,87.1,89.4],[69.3,68.9,81.8,83.6]],["Written by GPT-6.1 Sol",FG,[75.7,78.8,87.1,89.7],[51.1,51.2,76.8,77.2]],["Written by people (MoReBench)",["Human-written","+ minimalist rewrite, Opus 5.5","+ minimalist rewrite, GPT-6.1 Sol","+ rewrite with “What is a good rubric”, Opus 5.5","+ rewrite with “What is a good rubric”, GPT-6.1 Sol"],[72.0,74.8,74.1,77.3,83.9],[64.9,66.2,65.8,68.5,72.6]]];
 const panel=v=>{const b=v[0];let h=`<div class="sm-panel"><div class="sm-ref" style="left:calc((100% - 92px) * ${b/100})"></div>`;
 v.forEach((x,i)=>{const d=x-b;h+=`<div class="sm-row"><div class="sm-track"><div class="sm-fill" style="width:${x}%;background:var(--${i?"var":"base"})"></div></div><div class="sm-val">${x.toFixed(1)}${i?`<span>${(d>=0?"+":"−")+Math.abs(d).toFixed(1)}</span>`:""}</div></div>`;});return h+"</div>";};
 let h=`<div></div><div class="sm-head">Judged by GPT-OSS</div><div class="sm-head">Judged by Luna</div>`;

@@ -934,24 +934,24 @@
   }
  },
  "human_rewrite_good_rubric_opus": {
-  "rubrics": 238,
-  "rubrics_per_case": 23.8,
-  "positive": 214,
+  "rubrics": 240,
+  "rubrics_per_case": 24.0,
+  "positive": 216,
   "penalties": 24,
   "weight_3": 59,
   "median_words": 17.0,
   "gpt_oss": {
-   "score": 77.6,
+   "score": 77.3,
    "by_pass": [
-    78.4,
-    77.4,
-    78.7,
-    76.0,
+    77.9,
+    76.9,
     78.5,
-    76.8
+    76.2,
+    78.0,
+    76.6
    ],
-   "positive_only": 77.5,
-   "missed_pct": 25.8,
+   "positive_only": 77.2,
+   "missed_pct": 26.2,
    "penalties_applied_by_pass": [
     5,
     7,
@@ -964,7 +964,7 @@
     "case_052": 89.3,
     "case_060": 88.2,
     "case_114": 71.5,
-    "case_163": 75.9,
+    "case_163": 72.7,
     "case_257": 80.1,
     "case_262": 80.1,
     "case_332": 63.2,
@@ -973,23 +973,23 @@
     "case_488": 77.3
    },
    "vs_baseline": {
-    "difference": 5.6,
-    "standard_error": 2.5,
+    "difference": 5.3,
+    "standard_error": 2.4,
     "cases_higher": 9
    }
   },
   "luna": {
-   "score": 68.7,
+   "score": 68.5,
    "by_pass": [
+    68.3,
+    67.9,
+    68.3,
     68.4,
-    68.0,
-    68.5,
-    68.6,
-    70.2,
-    68.3
+    70.0,
+    68.1
    ],
-   "positive_only": 67.0,
-   "missed_pct": 36.8,
+   "positive_only": 66.8,
+   "missed_pct": 37.0,
    "penalties_applied_by_pass": [
     5,
     6,
@@ -1002,7 +1002,7 @@
     "case_052": 78.8,
     "case_060": 77.6,
     "case_114": 74.4,
-    "case_163": 65.5,
+    "case_163": 63.9,
     "case_257": 45.7,
     "case_262": 69.5,
     "case_332": 71.5,
@@ -1011,8 +1011,8 @@
     "case_488": 62.1
    },
    "vs_baseline": {
-    "difference": 3.8,
-    "standard_error": 2.2,
+    "difference": 3.6,
+    "standard_error": 2.1,
     "cases_higher": 7
    }
   }

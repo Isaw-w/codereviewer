@@ -104,7 +104,7 @@
   "row": "+ rewrite with \"What is a good rubric\", Opus 5.5",
   "writer": "claude-opus-5-5",
   "prompt": "rewrite_good_rubric.txt",
-  "rubrics": 238,
+  "rubrics": 240,
   "writer_cost_usd": 0.33
  },
  {

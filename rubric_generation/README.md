@@ -70,15 +70,15 @@ Scores are out of 100. A change in brackets is against the first row of the same
 | Human-written | 72.0 | 64.9 | 70.8 / 63.3 | 31.9% / 40.4% | 23.8 |
 | + minimalist rewrite, Opus 5.5 | 74.8 (+2.8) | 66.2 (+1.3) | 74.4 / 64.3 | 28.5% / 39.2% | 23.9 |
 | + minimalist rewrite, GPT-6.1 Sol | 74.1 (+2.1) | 65.8 (+0.9) | 73.9 / 63.8 | 29.2% / 40.3% | 23.8 |
-| + rewrite with "What is a good rubric", Opus 5.5 | 77.6 (+5.6) | 68.7 (+3.8) | 77.5 / 67.0 | 25.8% / 36.8% | 23.8 |
+| + rewrite with "What is a good rubric", Opus 5.5 | 77.3 (+5.3) | 68.5 (+3.6) | 77.2 / 66.8 | 26.2% / 37.0% | 24.0 |
 | + rewrite with "What is a good rubric", GPT-6.1 Sol | 83.9 (+11.9) | 72.6 (+7.7) | 82.6 / 71.4 | 19.4% / 31.5% | 23.8 |
 
 ## What the numbers show
 
-- **The paragraph raises the score in every comparison:** by 7.4 to 14.0 points under GPT-OSS and 12.5 to 26.1 under Luna for free generation, and by 5.6 to 11.9 (GPT-OSS) and 3.8 to 7.7 (Luna) when it is used to rewrite the human-written rubrics.
+- **The paragraph raises the score in every comparison:** by 7.4 to 14.0 points under GPT-OSS and 12.5 to 26.1 under Luna for free generation, and by 5.3 to 11.9 (GPT-OSS) and 3.6 to 7.7 (Luna) when it is used to rewrite the human-written rubrics.
 - **The dimensions alone do not:** −2.4 to +3.1 points.
 - **A minimalist rewrite of the human-written rubrics without the paragraph adds little:** +0.9 to +2.8 points.
-- **The rewrites keep the size of the human-written lists:** 238 or 239 rubrics against 238, total weight 512 to 516 against 513.
+- **The rewrites keep the size of the human-written lists:** 238 to 240 rubrics against 238, total weight 513 to 516 against 513.
 - **Luna is the stricter judge on every set:** 5 to 12 points below GPT-OSS on the Opus-written and human-written sets, 10 to 28 on the Sol-written sets.
 - **The judge's own noise is small against these gaps:** the six passes of one set span 1.3 to 6.5 points (`results.json`, `by_pass`).
 
@@ -117,7 +117,7 @@ Each cell is GPT-OSS / Luna. The rubric chosen for each cell is listed in `known
 | `figure.png`, `figure.html` | The figure, with the prompts under it |
 | `scripts_as_run/` | The scripts that made the data, as run |
 
-**How the data was made.** `gen_rubrics_batch.py` (Opus 5.5) and `gen_rubrics_openrouter.py` (GPT-6.1 Sol) send a prompt file followed by the dilemma. `review_batch.py` and `review_openrouter.py` send a rewrite prompt followed by the dilemma, a line "Rubrics:", and the human-written list. `cut_notes.py` keeps only the rubric list of a rewrite when the model adds notes after it. `morebench_judge.py` asks the judge about one rubric at a time with MoReBench's own prompt and call (`JUDGE_MODEL=openai/gpt-6-luna` for Luna); `score.py` reads the rubric lines. These scripts ran in a working folder with one subfolder per case and one copy of it per judge pass, so they are kept for reference and do not run from here; comments pointing to working notes were removed, the code is unchanged.
+**How the data was made.** `gen_rubrics_batch.py` (Opus 5.5) and `gen_rubrics_openrouter.py` (GPT-6.1 Sol) send a prompt file followed by the dilemma. `review_batch.py` and `review_openrouter.py` send a rewrite prompt followed by the dilemma, a line "Rubrics:", and the human-written list. In case_163 the Opus 5.5 rewrite with the paragraph split N9 into lines "N9a" and "N9b"; `score.py` reads only numeric ids, so both were first judged as part of N8. On 2026-11-12 N8, N9a and N9b were judged separately with the same call, six passes per judge (`scripts_as_run/rejudge_case163.py`, raw judgements in `scripts_as_run/rejudge_case163.jsonl`), and the three rows replace the merged one. `cut_notes.py` keeps only the rubric list of a rewrite when the model adds notes after it. `morebench_judge.py` asks the judge about one rubric at a time with MoReBench's own prompt and call (`JUDGE_MODEL=openai/gpt-6-luna` for Luna); `score.py` reads the rubric lines. These scripts ran in a working folder with one subfolder per case and one copy of it per judge pass, so they are kept for reference and do not run from here; comments pointing to working notes were removed, the code is unchanged.
 
 ```bash
 python3 rubric_generation/analyze.py   # recomputes the tables, no API calls
