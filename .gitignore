@@ -37,3 +37,5 @@ check/reports/
 /rubric_checks/7_relation_scoring/
 finding3/audit_and_rewrites/results/
 finding4/weighing/results/
+figures/*.pdf
+figures/*.png

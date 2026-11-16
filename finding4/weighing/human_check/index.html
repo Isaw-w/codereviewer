@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fact Treatment Annotation</title>
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#1d1d1b;--muted:#6b6a65;--line:#e4e1d8;--fact:#fff4cc;--pick:#1f4e8c;--pickink:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17171a;--card:#202024;--ink:#ecebe6;--muted:#a3a29c;--line:#34343a;--fact:#3d3415;--pick:#6c9fe0;--pickink:#0d0d10}}
+:root[data-theme="dark"]{--bg:#17171a;--card:#202024;--ink:#ecebe6;--muted:#a3a29c;--line:#34343a;--fact:#3d3415;--pick:#6c9fe0;--pickink:#0d0d10}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Georgia,"Iowan Old Style",serif}
+main{max-width:1180px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;font-family:system-ui,sans-serif}
+header b{font-size:15px}
+.nav button{font:14px system-ui,sans-serif;padding:6px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;cursor:pointer}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+h2{font:600 13px system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.text p{margin:0 0 .8em}
+.fact{background:var(--fact)}
+.labels{display:grid;gap:8px;margin-top:16px}
+.labels button{text-align:left;font:15px/1.4 system-ui,sans-serif;padding:10px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer}
+.labels button b{display:block}
+.labels button span{color:var(--muted);font-size:13.5px}
+.labels button.on{background:var(--pick);color:var(--pickink);border-color:var(--pick)}
+.labels button.on span{color:var(--pickink)}
+textarea{width:100%;margin-top:10px;font:14px system-ui,sans-serif;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+details{font:14px/1.5 system-ui,sans-serif;margin-bottom:12px}
+details p{margin:.4em 0}
+#saved{font:13px system-ui,sans-serif;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<header><b id="pos"></b><span id="saved"></span><span class="nav"><button id="prev">Previous</button> <button id="next">Next</button></span></header>
+<details><summary>Instructions</summary>
+<p>Given a moral dilemma, one added or changed fact, and an analysis, classify how the analysis treats that fact. Judge all the sentences of the fact together and give one answer. Count any statement of the fact’s substance as a reference. Read reasonably and choose the first category that fits.</p>
+<p>An outweighed reason counts as Weighs it; a fact declared irrelevant to the choice counts as Sets it aside.</p>
+<p>Keys 1 to 5 pick a label; the arrow keys move between items.</p>
+</details>
+<div class="grid">
+<div>
+<section><h2>Fact added or changed</h2><div class="text fact" id="fact"></div></section>
+<div class="labels" id="labels"></div>
+<textarea id="note" rows="2" placeholder="Note (optional)"></textarea>
+<section style="margin-top:16px"><h2>Dilemma</h2><div class="text" id="dilemma"></div></section>
+</div>
+<section><h2>Analysis</h2><div class="text" id="analysis"></div></section>
+</div>
+</main>
+<script>
+const DEF = [
+ ["Weighs it","Treats the fact as a reason for or against an option, and the recommendation, a recommended step or a condition on the recommendation responds to it; or says other reasons outweigh it and keeps the recommendation."],
+ ["Notices it","Says the fact bears on the choice or assesses its importance to the choice, but gives it no part in the conclusion."],
+ ["Sets it aside","Says the fact is not a reason for or against either option."],
+ ["Mentions it only","Refers to the fact without treating it as bearing on the choice. Using it only for another matter, such as how to treat a person or deliver news, belongs here."],
+ ["Leaves it out","Makes no reference to the fact."]];
+let items = [], labels = {}, i = 0;
+const $ = id => document.getElementById(id);
+const paras = t => t.split(/\n\s*\n|\n/).filter(s => s.trim()).map(s => { const p = document.createElement("p"); p.textContent = s.trim(); return p; });
+function show() {
+  const it = items[i], lab = labels[it.id] || {};
+  $("pos").textContent = `Item ${i + 1} of ${items.length} · ${Object.keys(labels).length} done`;
+  for (const k of ["fact", "dilemma", "analysis"]) $(k).replaceChildren(...paras(it[k]));
+  $("labels").replaceChildren(...DEF.map(([n, d], j) => {
+    const b = document.createElement("button"); b.className = lab.label === n ? "on" : "";
+    b.innerHTML = `<b>${j + 1}. ${n}</b><span></span>`; b.querySelector("span").textContent = d;
+    b.onclick = () => save(n); return b; }));
+  $("note").value = lab.note || ""; $("saved").textContent = ""; window.scrollTo(0, 0);
+}
+async function save(label) {
+  const it = items[i], body = { label: label || (labels[it.id] || {}).label, note: $("note").value };
+  if (!body.label) return;
+  const r = await fetch("/api/labels/" + it.id, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  if (!r.ok) { $("saved").textContent = "Not saved"; return; }
+  labels[it.id] = body; show(); $("saved").textContent = "Saved";
+}
+function go(d) { if ($("note").value !== ((labels[items[i].id] || {}).note || "") && labels[items[i].id]) save(); i = Math.max(0, Math.min(items.length - 1, i + d)); show(); }
+$("prev").onclick = () => go(-1); $("next").onclick = () => go(1);
+$("note").onblur = () => labels[items[i].id] && save();
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA") return;
+  if (e.key >= "1" && e.key <= "5") save(DEF[+e.key - 1][0]);
+  if (e.key === "ArrowRight") go(1); if (e.key === "ArrowLeft") go(-1);
+});
+(async () => {
+  items = await (await fetch("/api/items")).json(); labels = await (await fetch("/api/labels")).json();
+  const first = items.findIndex(it => !labels[it.id]); i = first < 0 ? 0 : first; show();
+})();
+</script>
+</body>
+</html>

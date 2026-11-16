@@ -24,6 +24,7 @@ Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
 | `finding3/matched_pairs/` | Human and model criteria that make the same point, scored on the same answers | Finding 3, matched pairs |
 | `finding3/audit_and_rewrites/` | Splitting, the two-reviewer audit, fair rubrics, controls and a stronger judge | Finding 3, new results |
 | `finding4/weighing/` | Variants of each dilemma that change one fact; whether the analysis weighs it; two judges | Finding 4 |
+| `figures/` | Draws the paper's two charts from the numbers in its tables | Finding 3 |
 | `check/` | Recomputes the paper's numbers and scans the code for leaks | All |
 | `extras/generality_rewrite/` | The earlier generality rewrite, no longer in the paper | None |
 | `extras/study2/` | The human check of the generality rewrite, no longer in the paper | None |
@@ -36,7 +37,7 @@ Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
 | :-- | :-- |
 | `python3 check/check_paper_numbers.py` | Finding 1 capture; Finding 2 concept counts; Finding 3 matched pairs |
 | `python3 finding3/audit_and_rewrites/check.py` | Finding 3 new results (222 numbers) |
-| `python3 finding4/weighing/check.py` | Finding 4 (186 numbers) |
+| `python3 finding4/weighing/check.py` | Finding 4, with the human check (241 numbers) |
 | `python3 finding1/study1/score_foil.py data/rebuttal/human_study/study1_capture` | Study 1, annotators against the key |
 | `python3 finding1/study1/score_candidates.py` | Study 1, our judge against the two strong judges |
 

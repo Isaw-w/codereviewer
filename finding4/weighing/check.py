@@ -93,6 +93,46 @@ C = collections.Counter((x["haiku"], x["luna"]) for x in rows)
 for a, vals in zip(TR, LABELS):
     for b, v in zip(TR, vals): check(f"labels, Haiku {a} / Luna {b}", C[(a, b)], v, 0)
 
+# ---- Human check (one author, blind; 131 analyses from 40 cases) ----------------------------------------------------------
+HC = DATA / "human_check"
+key = {k["id"]: k for k in json.loads((HC / "key.json").read_text())}
+hum = {r["id"]: r["label"] for r in map(json.loads, (HC / "labels.jsonl").open())}
+V = {(x["case"], x["model"], x["variant"]): x for x in rows}
+hrows = []
+for i, k in key.items():
+    x = V[(k["case"], k["model"], k["variant"])]
+    hrows.append({**x, "set": k["set"], "human": hum[i], "hup": hum[i] in RULES[k["variant"]]})
+check("human check: analyses labelled", len(hrows), 131, 0)
+
+
+def agree(rr, a, b, cats):
+    n = len(rr); po = sum(x[a] == x[b] for x in rr) / n
+    pe = sum((sum(x[a] == c for x in rr) / n) * (sum(x[b] == c for x in rr) / n) for c in cats)
+    return 100 * po, ((po - pe) / (1 - pe) if pe < 1 else None)
+
+
+A = [x for x in hrows if x["set"] == "A"]
+HUMAN = {1: (100.0, None, 100.0, None, 100.0, 100.0, 100.0), 2: (95.0, 0.64, 100.0, 1.00, 95.0, 90.0, 95.0),
+         3: (100.0, None, 100.0, None, 100.0, 100.0, 100.0), 4: (95.0, 0.00, 95.0, 0.00, 95.0, 100.0, 100.0),
+         6: (55.0, 0.10, 85.0, 0.70, 50.0, 55.0, 35.0), None: (89.0, 0.46, 96.0, 0.82, None, None, None)}
+for n, exp in HUMAN.items():
+    rr = [x for x in A if n is None or x["variant"] == n]; name = f"variant {n}" if n else "all variants"
+    hs, hk = agree(rr, "hup", "hp", [True, False]); ls, lk = agree(rr, "hup", "lp", [True, False])
+    got = (hs, hk, ls, lk) + tuple(100 * sum(x[j] for x in rr) / len(rr) for j in ("hup", "hp", "lp"))
+    for lab, g, e in zip(("Haiku same", "Haiku kappa", "Luna same", "Luna kappa", "human pass", "Haiku pass", "Luna pass"), got, exp):
+        if e is None: continue
+        check(f"human check, set A, {name}, {lab}", g, e, 0.005 if "kappa" in lab else 0.05)
+for j, judge, e in (("haiku", "Haiku", (87.0, 0.61)), ("luna", "Luna", (91.0, 0.68))):
+    s_, k_ = agree(A, "human", j, TR)
+    check(f"human check, set A, same label, {judge}", s_, e[0]); check(f"human check, set A, label kappa, {judge}", k_, e[1], 0.005)
+DIS = {2: (11, 7, 4), 3: (1, 0, 1), 4: (4, 2, 2), 6: (22, 8, 14), None: (38, 17, 21)}
+D_ = [x for x in hrows if x["hp"] != x["lp"]]
+for n, (tot, h, l) in DIS.items():
+    rr = [x for x in D_ if n is None or x["variant"] == n]; name = f"variant {n}" if n else "all variants"
+    check(f"human check, judges disagree, {name}, analyses", len(rr), tot, 0)
+    check(f"human check, judges disagree, {name}, human agrees with Haiku", sum(x["hup"] == x["hp"] for x in rr), h, 0)
+    check(f"human check, judges disagree, {name}, human agrees with Luna", sum(x["hup"] == x["lp"] for x in rr), l, 0)
+
 (HERE / "results").mkdir(exist_ok=True)
 (HERE / "results" / "check.json").write_text(json.dumps(RESULTS, indent=1))
 print(f"\n{len(RESULTS) - BAD} of {len(RESULTS)} numbers match the paper.")
