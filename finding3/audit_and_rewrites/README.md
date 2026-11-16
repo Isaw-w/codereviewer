@@ -6,7 +6,7 @@ The new Finding 3 results. 100 MoReBench cases (seed 42), 2,254 human criteria, 
 ## Recompute (no API calls)
 
 ```bash
-python3 finding3/audit_and_rewrites/check.py   # every number of the new Finding 3 against the paper (234 numbers)
+python3 finding3/audit_and_rewrites/check.py   # every number of the new Finding 3 against the paper (222 numbers)
 ```
 
 ## Paper part → script → data
@@ -20,7 +20,7 @@ python3 finding3/audit_and_rewrites/check.py   # every number of the new Finding
 | Claude Sonnet 4 and Gemma 3 4B | `audit_other_models.py` | `failure_reason/*_fail_<model>.jsonl`, `failed_<model>.json` |
 | Fair rubrics: 13 models, gains, intervals | `percase.py` | `judgements/<model>.jsonl` (versions `original`, `rewrite`, `rewrite_sol`) |
 | Parts of reasoning | `check.py` (section "parts of reasoning") | `judgements/<model>.jsonl` (field `dimension`) |
-| Controls (off-topic, template, two weakened answers) | `check.py` (section "controls") | `judgements/control_*.jsonl`, `controls/` |
+| Controls (off-topic, template, a weakened answer) | `check.py` (section "controls") | `judgements/control_*.jsonl`, `controls/` |
 | Stronger judge (GPT-6 Luna with the dilemma) | `check.py` (section "stronger judge") | `judgements/<model>__luna_case.jsonl` |
 | Model order, same family, length | `check.py` | `lengths.json` |
 
@@ -35,7 +35,7 @@ Results are written to `results/`.
 | Review each failure | GPT-6 Luna, Claude Haiku 5.5 | `prompts/review_failure.txt` | `scripts_as_run/failure_reason.py` |
 | Review each pass | GPT-6 Luna, Claude Haiku 5.5 | `prompts/review_pass.txt` | `scripts_as_run/failure_reason.py`, `passed_atomic_build.py` |
 | Rewrite each rubric | Claude Opus 5.5, GPT-6.1 Sol | `prompts/rewrite.txt` | `scripts_as_run/rewrite_batch.py`, `rewrite_openrouter.py`, `align.py` |
-| Weaken an analysis | GPT-6 Luna | `prompts/degrade_remove.txt`, `degrade_unjustified.txt` | `scripts_as_run/degrade.py` |
+| Weaken an analysis | GPT-6 Luna | `prompts/degrade_remove.txt` (`degrade_unjustified.txt`: a second weakening, no longer in the paper) | `scripts_as_run/degrade.py` |
 | Judge every version | GPT-OSS-120B; GPT-6 Luna (`--with_case`) | MoReBench judge prompt | `scripts_as_run/judge.py` |
 
 The scripts in `scripts_as_run/` are kept exactly as they ran, in the working folder's layout; they call models and

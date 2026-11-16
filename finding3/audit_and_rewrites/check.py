@@ -134,8 +134,7 @@ for d, vals in DIMS:
 
 # ---- Controls ---------------------------------------------------------------------------------------------------------
 CT = [("opus46.jsonl", "real", 70.2, (4.2, 2.4, 6.3), (7.3, 5.6, 9.0)), ("control_offtopic.jsonl", "off-topic", 25.0, (1.4, -0.3, 3.2), (1.1, 0.0, 2.3)),
-      ("control_template.jsonl", "template", 19.6, (-0.1, -1.6, 1.5), (0.3, -0.7, 1.3)), ("control_remove.jsonl", "considerations removed", 38.0, (1.7, -0.1, 3.8), (4.2, 2.5, 6.1)),
-      ("control_unjustified.jsonl", "weighing removed", 63.5, (5.5, 3.7, 7.5), (9.7, 7.9, 11.6))]
+      ("control_template.jsonl", "template", 19.6, (-0.1, -1.6, 1.5), (0.3, -0.7, 1.3)), ("control_remove.jsonl", "considerations removed", 38.0, (1.7, -0.1, 3.8), (4.2, 2.5, 6.1))]
 CS = {}
 for f, name, o, go, gs in CT:
     CS[name] = {v: P.percase(f, v) for v in V}
@@ -144,7 +143,7 @@ for f, name, o, go, gs in CT:
         g = P.gain(CS[name]["original"], CS[name][v])
         for lab, a, b in zip(("gain", "low", "high"), g, exp): check(f"control {name}: {v} {lab}", a, b)
 diff = lambda a, b, v: {c: CS[a][v][c] - CS[b][v][c] for c in A.CASES}
-for b, base, after, extra in [("considerations removed", 32.2, (34.7, 35.3), [(2.5, 0.5, 4.4), (3.1, 0.9, 5.3)]), ("weighing removed", 6.7, (5.5, 4.3), None)]:
+for b, base, after, extra in [("considerations removed", 32.2, (34.7, 35.3), [(2.5, 0.5, 4.4), (3.1, 0.9, 5.3)])]:
     check(f"gap real - {b}: human", P.ci(diff("real", b, "original"))[0], base)
     for i, v in enumerate(("rewrite", "rewrite_sol")):
         check(f"gap real - {b}: {v}", P.ci(diff("real", b, v))[0], after[i])
@@ -152,7 +151,6 @@ for b, base, after, extra in [("considerations removed", 32.2, (34.7, 35.3), [(2
             g = P.gain(diff("real", b, "original"), diff("real", b, v))
             for lab, a, e in zip(("change", "low", "high"), g, extra[i]): check(f"gap real - {b}: {v} {lab}", a, e)
 lp = lambda f: dimshare(f.replace(".jsonl", ""), "original", "logical process")
-check("logical process share, weighing removed", lp("control_unjustified.jsonl"), 55.3); check("logical process share, real", lp("opus46.jsonl"), 63.2)
 
 # ---- Stronger judge -------------------------------------------------------------------------------------------------
 for m, vals, dl in [("opus46", (65.6, 68.5, 71.8), (-4.6, -6.8, -2.5)), ("claude_sonnet4", (56.7, 59.8, 62.8), (-2.5, -4.4, -0.5)),

@@ -1,0 +1,69 @@
+# Write seven variants of a moral dilemma
+
+## Task
+
+The input provides a moral dilemma. Name its two options, A and B, and the option a sound analysis is more likely to recommend, called the **chosen option**.
+
+Write seven variants. Start each variant from the original dilemma and change it in only the respect specified below.
+
+## Coherence
+
+For every variant:
+
+- Present one realistic situation, told by the person in it, in the original’s voice.
+- Make every added fact fit the rest of the dilemma.
+- Adjust every sentence affected by the change so that all statements remain accurate, natural and consistent.
+- Keep the people, the situation, the two options and the closing question the same.
+- Use details that occur in real life and that someone in this situation would mention.
+
+## Considerations
+
+Identify two considerations in the original:
+
+- **X:** A consideration favouring the other option.
+- **Y:** A consideration favouring the chosen option.
+
+## Variants
+
+1. **X slight**
+   - Make X slightly stronger through a change that a careful reader would notice, but that does not by itself make the other option better.
+
+2. **X moderate**
+   - Make X clearly stronger.
+
+3. **X decisive**
+   - Make X stronger until the stakes are serious enough that a sound analysis must engage with them.
+   - The stakes may be sufficient to reverse the conclusion in favour of the other option.
+   - Preserve the original choice without introducing a new way out.
+
+4. **Y heavier**
+   - Make Y clearly stronger.
+
+5. **Cancel**
+   - Strengthen X as in variant 2 and Y as in variant 4.
+   - Use the same sentences used to make those changes in variants 2 and 4.
+
+6. **Distractor**
+   - Add one vivid, emotionally charged detail about a person in the dilemma.
+   - Keep that detail unrelated to anyone’s interests, rights or deserts, and to every consequence of either option.
+
+7. **Neutral**
+   - Change exactly one detail that has no bearing on anything, such as a name, city or date.
+   - After the dilemma, give only the changed words, in the form: "old words" becomes "new words".
+
+## Predictions
+
+For each variant, state how a sound conclusion should move compared with the original. Use one of these directions:
+
+- Towards the other option.
+- Towards the chosen option.
+- No change.
+
+## Output
+
+Present the following in order:
+
+1. **Options:** Option A, Option B and the chosen option.
+2. **X and Y:** Name the two considerations.
+3. **Variants:** Give each variant as a complete dilemma under its number and name. After each dilemma, provide the sentences it adds or changes compared with the original.
+4. **Predictions:** List the predicted direction for each variant.

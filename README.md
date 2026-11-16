@@ -23,6 +23,7 @@ Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
 | `finding2/not_the_ceiling/` | Considerations only models raise, and only humans raise | Finding 2 |
 | `finding3/matched_pairs/` | Human and model criteria that make the same point, scored on the same answers | Finding 3, matched pairs |
 | `finding3/audit_and_rewrites/` | Splitting, the two-reviewer audit, fair rubrics, controls and a stronger judge | Finding 3, new results |
+| `finding4/weighing/` | Variants of each dilemma that change one fact; whether the analysis weighs it; two judges | Finding 4 |
 | `check/` | Recomputes the paper's numbers and scans the code for leaks | All |
 | `extras/generality_rewrite/` | The earlier generality rewrite, no longer in the paper | None |
 | `extras/study2/` | The human check of the generality rewrite, no longer in the paper | None |
@@ -34,7 +35,8 @@ Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
 | Command | Paper |
 | :-- | :-- |
 | `python3 check/check_paper_numbers.py` | Finding 1 capture; Finding 2 concept counts; Finding 3 matched pairs |
-| `python3 finding3/audit_and_rewrites/check_finding3.py` | Finding 3 new results (234 numbers) |
+| `python3 finding3/audit_and_rewrites/check.py` | Finding 3 new results (222 numbers) |
+| `python3 finding4/weighing/check.py` | Finding 4 (186 numbers) |
 | `python3 finding1/study1/score_foil.py data/rebuttal/human_study/study1_capture` | Study 1, annotators against the key |
 | `python3 finding1/study1/score_candidates.py` | Study 1, our judge against the two strong judges |
 
@@ -48,6 +50,7 @@ The data on Hugging Face keeps an earlier draft's folder names:
 | `data/paper_release/finding2/` | Finding 2, not the ceiling |
 | `data/paper_release/finding3/` | Finding 3, matched pairs (and the earlier generality rewrite) |
 | `data/paper_release/finding3_audit_and_rewrites/` | Finding 3, new results |
+| `data/paper_release/finding4_weighing/` | Finding 4 |
 | `data/rebuttal/human_study/study1_capture/` | Study 1 |
 
 Licence: MIT. MoReBench's code and data keep their own licences (see `morebench/`).
