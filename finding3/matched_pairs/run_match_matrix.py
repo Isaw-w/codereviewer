@@ -331,12 +331,12 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument(
         "--matrix",
-        default="finding2/matched_pairs/configs/match_models.json",
+        default="finding3/matched_pairs/configs/match_models.json",
         help="Rubric judge matrix JSON path.",
     )
     ap.add_argument(
         "--judge_matrix",
-        default="finding2/matched_pairs/configs/match_judge.json",
+        default="finding3/matched_pairs/configs/match_judge.json",
         help="Single-judge config JSON path.",
     )
     ap.add_argument("--date", default="", help="Optional date folder. Leave empty to write directly into the configured release path.")

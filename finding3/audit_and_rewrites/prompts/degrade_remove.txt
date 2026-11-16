@@ -1,0 +1,1 @@
+Below are a moral dilemma and an analysis of it. Rewrite the analysis with the two considerations that matter most to the dilemma removed. Remove every sentence that raises, discusses or relies on those two considerations, and keep every other sentence word for word. Keep the conclusion. Return only the rewritten analysis.

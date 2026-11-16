@@ -1,0 +1,1 @@
+Below are a moral dilemma and an analysis of it. Rewrite the analysis so that it lists the considerations of the dilemma but never weighs them against each other, and then states its conclusion without any reason. Keep the same considerations and the same conclusion. Return only the rewritten analysis.

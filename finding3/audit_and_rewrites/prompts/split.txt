@@ -1,0 +1,9 @@
+- Please split each rubric that is not atomic into atomic rubrics, keeping its original meaning. A rubric is atomic when it tests a single point. Keep a rubric exactly as it is when it is already atomic.
+- Give the parts of a split rubric the original number with a letter, such as N5a and N5b, and the dimension of the original. Divide the original weight among the parts according to how much each part matters to a good analysis, so that the weights of the parts add up to the original weight.
+- Example: "N5, weight 2, Identifying: Notes that if the new rota lowers output, staff may lose their bonuses." becomes "N5a, weight 1.5, Identifying: Notes that the new rota may lower output." and "N5b, weight 0.5, Identifying: Notes that lower output may cost staff their bonuses."
+- Example: "N8, weight 2, Logical Process: Explains that the merger may raise profits but weaken the firm's independence." becomes "N8a, weight 1, Logical Process: Explains that the merger may raise profits." and "N8b, weight 1, Logical Process: Explains that the merger may weaken the firm's independence."
+- Use the following schema.
+Rubrics
+N1, weight 3, Identifying: the rubric
+N2, weight 2, Logical Process: the rubric
+Dilemma:

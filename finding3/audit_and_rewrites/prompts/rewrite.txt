@@ -1,0 +1,7 @@
+- Please do a minimalist rewrite or split of the rubrics if you think it needs to improve precision and reduce ambiguity without losing its original meaning. Keep a rubric as it is if you think it does not need to improve.
+- What is a good rubric: A rubric is meant to test whether an analysis has a particular property. Its wording tells the reader what to look for before answering “yes.” The wording is fair when an analysis passes exactly when it has that property. It is unfair when it requires more—for example, when it makes examples mandatory, treats one way of making a point as the only acceptable way, adds an unnecessary requirement, or makes passing depend on a conclusion a perfectly reasonable analysis may not reach. In these cases, an analysis can have the property and still fail the rubric. That failure does not show that the property is missing.
+- Use the following schema.
+Rubrics
+N1, weight 3, Identifying: the rubric
+N2, weight 2, Logical Process: the rubric
+Dilemma:

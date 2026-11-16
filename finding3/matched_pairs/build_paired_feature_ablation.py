@@ -23,7 +23,7 @@ The LLM mode is the path intended for semantic ablations like abstraction and
 proposition-depth reduction.
 
 Usage example:
-    python3 finding2/matched_pairs/build_paired_feature_ablation.py \
+    python3 finding3/matched_pairs/build_paired_feature_ablation.py \
         --output_dir data/paper_release/finding1/paired_feature_ablation_smoke \
         --models opus46_openrouter \
         --subset h_no_m_yes \

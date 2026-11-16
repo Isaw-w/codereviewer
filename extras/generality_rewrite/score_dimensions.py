@@ -8,7 +8,7 @@ then averaged over cases and models, under the original and the rewritten human 
 by the paper's capabilities: identify (identifying), organise (clear and logical process), conclude (helpful and
 harmless outcome).
 
-    python3 finding2/rewrite/score_dimensions.py
+    python3 extras/generality_rewrite/score_dimensions.py
 
 Writes data/rebuttal/outputs/dimensions/results.txt.
 """

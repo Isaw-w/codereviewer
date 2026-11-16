@@ -7,7 +7,7 @@ figure for the paper's 13 models (GPT-OSS-120B, the judge, is left out, as in th
 own weighting applied per case and then averaged over cases and models. The same method reproduces the rewrite table's
 overall means (70.90 and 89.27), which is printed as a check.
 
-    python3 finding2/rewrite/score_logical_process.py
+    python3 extras/generality_rewrite/score_logical_process.py
 
 Writes data/rebuttal/outputs/logical_process/results.txt.
 """

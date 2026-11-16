@@ -30,3 +30,9 @@ check/reports/
 
 # Other projects' code kept locally, not part of this release
 /external/
+
+# Working folders kept locally, not part of this release
+/rubric_generation/hundred_cases/
+/rubric_checks/6_new_rubrics/
+/rubric_checks/7_relation_scoring/
+finding3/audit_and_rewrites/results/
