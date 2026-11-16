@@ -6,7 +6,7 @@ DATA_DIR="$RELEASE_ROOT/data"
 # Downloads the paper's data from Hugging Face into ./data/.
 # Optional: HF_DATASET_REPO (dataset id) and HF_REVISION (default: the verified commit below).
 
-DEFAULT_HF_REVISION="2fe1a256b1bf205b838bc554a6401023c007c9bf"
+DEFAULT_HF_REVISION="24973493fc0d03b4bbc84ece07941d6e033885ab"
 
 HF_DATASET_REPO="${HF_DATASET_REPO:-forreview43/ai-vs-human-rubric-companion-data}"
 HF_REVISION="${HF_REVISION:-$DEFAULT_HF_REVISION}"
