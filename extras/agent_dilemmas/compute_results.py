@@ -1,7 +1,7 @@
 """Recompute every Finding 3 number from the released files. No API calls.
 
 Usage (from the release root):
-    python3 extras/agent_dilemmas/compute_results.py [data/paper_release/agent_dilemmas]
+    python3 extras/agent_dilemmas/compute_results.py [data/not_in_paper/agent_dilemmas]
 """
 import collections, csv, glob, json, math, random, sys
 from math import comb
@@ -11,7 +11,7 @@ ROOT = next(p for p in Path(__file__).resolve().parents if (p / "morebench" / "c
 sys.path.insert(0, str(ROOT / "morebench"))
 from utils import calculate_score_for_a_task, group_criteria_by_task  # the benchmark's own scorer
 
-D = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "paper_release" / "agent_dilemmas"
+D = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "not_in_paper" / "agent_dilemmas"
 csv.field_size_limit(sys.maxsize)
 dil = {json.loads(l)["case_id"]: json.loads(l) for l in open(D / "dilemmas.jsonl")}
 idx2case = {r["ORIG_IDX"]: r["TASK_ID"] for r in csv.DictReader(open(D / "answer_inputs.csv"))}

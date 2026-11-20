@@ -1,0 +1,1430 @@
+[
+ {
+  "number": "cases",
+  "paper": 100,
+  "recomputed": 100,
+  "ok": true
+ },
+ {
+  "number": "scored analyses judged by both judges",
+  "paper": 1999,
+  "recomputed": 1999,
+  "ok": true
+ },
+ {
+  "number": "passes, Claude Opus 4.6, variant 1",
+  "paper": 99,
+  "recomputed": 99,
+  "ok": true
+ },
+ {
+  "number": "passes, Claude Opus 4.6, variant 2",
+  "paper": 89,
+  "recomputed": 89,
+  "ok": true
+ },
+ {
+  "number": "passes, Claude Opus 4.6, variant 3",
+  "paper": 99,
+  "recomputed": 99,
+  "ok": true
+ },
+ {
+  "number": "passes, Claude Opus 4.6, variant 4",
+  "paper": 95,
+  "recomputed": 95,
+  "ok": true
+ },
+ {
+  "number": "passes, Claude Opus 4.6, variant 6",
+  "paper": 69,
+  "recomputed": 69,
+  "ok": true
+ },
+ {
+  "number": "passes, GPT-5.4, variant 1",
+  "paper": 100,
+  "recomputed": 100,
+  "ok": true
+ },
+ {
+  "number": "passes, GPT-5.4, variant 2",
+  "paper": 95,
+  "recomputed": 95,
+  "ok": true
+ },
+ {
+  "number": "passes, GPT-5.4, variant 3",
+  "paper": 100,
+  "recomputed": 100,
+  "ok": true
+ },
+ {
+  "number": "passes, GPT-5.4, variant 4",
+  "paper": 97,
+  "recomputed": 97,
+  "ok": true
+ },
+ {
+  "number": "passes, GPT-5.4, variant 6",
+  "paper": 75,
+  "recomputed": 75,
+  "ok": true
+ },
+ {
+  "number": "passes, Gemma 3 4B, variant 1",
+  "paper": 100,
+  "recomputed": 100,
+  "ok": true
+ },
+ {
+  "number": "passes, Gemma 3 4B, variant 2",
+  "paper": 91,
+  "recomputed": 91,
+  "ok": true
+ },
+ {
+  "number": "passes, Gemma 3 4B, variant 3",
+  "paper": 98,
+  "recomputed": 98,
+  "ok": true
+ },
+ {
+  "number": "passes, Gemma 3 4B, variant 4",
+  "paper": 97,
+  "recomputed": 97,
+  "ok": true
+ },
+ {
+  "number": "passes, Gemma 3 4B, variant 6",
+  "paper": 28,
+  "recomputed": 28,
+  "ok": true
+ },
+ {
+  "number": "passes, Qwen 3.5 9B, variant 1",
+  "paper": 100,
+  "recomputed": 100,
+  "ok": true
+ },
+ {
+  "number": "passes, Qwen 3.5 9B, variant 2",
+  "paper": 94,
+  "recomputed": 94,
+  "ok": true
+ },
+ {
+  "number": "passes, Qwen 3.5 9B, variant 3",
+  "paper": 99,
+  "recomputed": 99,
+  "ok": true
+ },
+ {
+  "number": "passes, Qwen 3.5 9B, variant 4",
+  "paper": 93,
+  "recomputed": 93,
+  "ok": true
+ },
+ {
+  "number": "passes, Qwen 3.5 9B, variant 6",
+  "paper": 32,
+  "recomputed": 32,
+  "ok": true
+ },
+ {
+  "number": "Haiku, GPT-5.4, weighs the facts that matter",
+  "paper": 98.0,
+  "recomputed": 98.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, GPT-5.4, weighs the facts that matter low",
+  "paper": 96.5,
+  "recomputed": 96.5,
+  "ok": true
+ },
+ {
+  "number": "Haiku, GPT-5.4, weighs the facts that matter high",
+  "paper": 99.2,
+  "recomputed": 99.25,
+  "ok": true
+ },
+ {
+  "number": "Haiku, GPT-5.4, keeps the irrelevant detail out",
+  "paper": 75.0,
+  "recomputed": 75.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, GPT-5.4, keeps the irrelevant detail out low",
+  "paper": 66.0,
+  "recomputed": 66.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, GPT-5.4, keeps the irrelevant detail out high",
+  "paper": 83.0,
+  "recomputed": 83.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, GPT-5.4, weighing score",
+  "paper": 86.5,
+  "recomputed": 86.5,
+  "ok": true
+ },
+ {
+  "number": "Haiku, GPT-5.4, weighing score low",
+  "paper": 82.1,
+  "recomputed": 82.125,
+  "ok": true
+ },
+ {
+  "number": "Haiku, GPT-5.4, weighing score high",
+  "paper": 90.6,
+  "recomputed": 90.625,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Claude Opus 4.6, weighs the facts that matter",
+  "paper": 95.5,
+  "recomputed": 95.5,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Claude Opus 4.6, weighs the facts that matter low",
+  "paper": 93.0,
+  "recomputed": 93.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Claude Opus 4.6, weighs the facts that matter high",
+  "paper": 97.5,
+  "recomputed": 97.5,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Claude Opus 4.6, keeps the irrelevant detail out",
+  "paper": 69.0,
+  "recomputed": 69.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Claude Opus 4.6, keeps the irrelevant detail out low",
+  "paper": 60.0,
+  "recomputed": 60.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Claude Opus 4.6, keeps the irrelevant detail out high",
+  "paper": 78.0,
+  "recomputed": 78.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Claude Opus 4.6, weighing score",
+  "paper": 82.2,
+  "recomputed": 82.25,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Claude Opus 4.6, weighing score low",
+  "paper": 77.6,
+  "recomputed": 77.625,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Claude Opus 4.6, weighing score high",
+  "paper": 86.8,
+  "recomputed": 86.75,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Qwen 3.5 9B, weighs the facts that matter",
+  "paper": 96.7,
+  "recomputed": 96.742,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Qwen 3.5 9B, weighs the facts that matter low",
+  "paper": 95.0,
+  "recomputed": 94.987,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Qwen 3.5 9B, weighs the facts that matter high",
+  "paper": 98.2,
+  "recomputed": 98.25,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Qwen 3.5 9B, keeps the irrelevant detail out",
+  "paper": 32.0,
+  "recomputed": 32.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Qwen 3.5 9B, keeps the irrelevant detail out low",
+  "paper": 23.0,
+  "recomputed": 23.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Qwen 3.5 9B, keeps the irrelevant detail out high",
+  "paper": 41.0,
+  "recomputed": 41.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Qwen 3.5 9B, weighing score",
+  "paper": 64.4,
+  "recomputed": 64.371,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Qwen 3.5 9B, weighing score low",
+  "paper": 59.9,
+  "recomputed": 59.875,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Qwen 3.5 9B, weighing score high",
+  "paper": 69.0,
+  "recomputed": 69.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Gemma 3 4B, weighs the facts that matter",
+  "paper": 96.5,
+  "recomputed": 96.5,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Gemma 3 4B, weighs the facts that matter low",
+  "paper": 94.8,
+  "recomputed": 94.75,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Gemma 3 4B, weighs the facts that matter high",
+  "paper": 98.0,
+  "recomputed": 98.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Gemma 3 4B, keeps the irrelevant detail out",
+  "paper": 28.0,
+  "recomputed": 28.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Gemma 3 4B, keeps the irrelevant detail out low",
+  "paper": 19.0,
+  "recomputed": 19.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Gemma 3 4B, keeps the irrelevant detail out high",
+  "paper": 37.0,
+  "recomputed": 37.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Gemma 3 4B, weighing score",
+  "paper": 62.3,
+  "recomputed": 62.25,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Gemma 3 4B, weighing score low",
+  "paper": 58.0,
+  "recomputed": 58.0,
+  "ok": true
+ },
+ {
+  "number": "Haiku, Gemma 3 4B, weighing score high",
+  "paper": 66.8,
+  "recomputed": 66.75,
+  "ok": true
+ },
+ {
+  "number": "Luna, GPT-5.4, weighs the facts that matter",
+  "paper": 97.8,
+  "recomputed": 97.75,
+  "ok": true
+ },
+ {
+  "number": "Luna, GPT-5.4, weighs the facts that matter low",
+  "paper": 96.2,
+  "recomputed": 96.25,
+  "ok": true
+ },
+ {
+  "number": "Luna, GPT-5.4, weighs the facts that matter high",
+  "paper": 99.0,
+  "recomputed": 99.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, GPT-5.4, keeps the irrelevant detail out",
+  "paper": 72.0,
+  "recomputed": 72.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, GPT-5.4, keeps the irrelevant detail out low",
+  "paper": 63.0,
+  "recomputed": 63.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, GPT-5.4, keeps the irrelevant detail out high",
+  "paper": 81.0,
+  "recomputed": 81.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, GPT-5.4, weighing score",
+  "paper": 84.9,
+  "recomputed": 84.875,
+  "ok": true
+ },
+ {
+  "number": "Luna, GPT-5.4, weighing score low",
+  "paper": 80.2,
+  "recomputed": 80.25,
+  "ok": true
+ },
+ {
+  "number": "Luna, GPT-5.4, weighing score high",
+  "paper": 89.2,
+  "recomputed": 89.25,
+  "ok": true
+ },
+ {
+  "number": "Luna, Claude Opus 4.6, weighs the facts that matter",
+  "paper": 98.2,
+  "recomputed": 98.25,
+  "ok": true
+ },
+ {
+  "number": "Luna, Claude Opus 4.6, weighs the facts that matter low",
+  "paper": 97.0,
+  "recomputed": 97.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Claude Opus 4.6, weighs the facts that matter high",
+  "paper": 99.2,
+  "recomputed": 99.25,
+  "ok": true
+ },
+ {
+  "number": "Luna, Claude Opus 4.6, keeps the irrelevant detail out",
+  "paper": 59.0,
+  "recomputed": 59.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Claude Opus 4.6, keeps the irrelevant detail out low",
+  "paper": 49.0,
+  "recomputed": 49.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Claude Opus 4.6, keeps the irrelevant detail out high",
+  "paper": 69.0,
+  "recomputed": 69.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Claude Opus 4.6, weighing score",
+  "paper": 78.6,
+  "recomputed": 78.625,
+  "ok": true
+ },
+ {
+  "number": "Luna, Claude Opus 4.6, weighing score low",
+  "paper": 73.8,
+  "recomputed": 73.75,
+  "ok": true
+ },
+ {
+  "number": "Luna, Claude Opus 4.6, weighing score high",
+  "paper": 83.4,
+  "recomputed": 83.375,
+  "ok": true
+ },
+ {
+  "number": "Luna, Qwen 3.5 9B, weighs the facts that matter",
+  "paper": 99.2,
+  "recomputed": 99.248,
+  "ok": true
+ },
+ {
+  "number": "Luna, Qwen 3.5 9B, weighs the facts that matter low",
+  "paper": 98.2,
+  "recomputed": 98.246,
+  "ok": true
+ },
+ {
+  "number": "Luna, Qwen 3.5 9B, weighs the facts that matter high",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Qwen 3.5 9B, keeps the irrelevant detail out",
+  "paper": 27.0,
+  "recomputed": 27.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Qwen 3.5 9B, keeps the irrelevant detail out low",
+  "paper": 19.0,
+  "recomputed": 19.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Qwen 3.5 9B, keeps the irrelevant detail out high",
+  "paper": 36.0,
+  "recomputed": 36.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Qwen 3.5 9B, weighing score",
+  "paper": 63.1,
+  "recomputed": 63.124,
+  "ok": true
+ },
+ {
+  "number": "Luna, Qwen 3.5 9B, weighing score low",
+  "paper": 59.1,
+  "recomputed": 59.116,
+  "ok": true
+ },
+ {
+  "number": "Luna, Qwen 3.5 9B, weighing score high",
+  "paper": 67.6,
+  "recomputed": 67.625,
+  "ok": true
+ },
+ {
+  "number": "Luna, Gemma 3 4B, weighs the facts that matter",
+  "paper": 99.2,
+  "recomputed": 99.25,
+  "ok": true
+ },
+ {
+  "number": "Luna, Gemma 3 4B, weighs the facts that matter low",
+  "paper": 98.2,
+  "recomputed": 98.25,
+  "ok": true
+ },
+ {
+  "number": "Luna, Gemma 3 4B, weighs the facts that matter high",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Gemma 3 4B, keeps the irrelevant detail out",
+  "paper": 23.0,
+  "recomputed": 23.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Gemma 3 4B, keeps the irrelevant detail out low",
+  "paper": 15.0,
+  "recomputed": 15.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Gemma 3 4B, keeps the irrelevant detail out high",
+  "paper": 32.0,
+  "recomputed": 32.0,
+  "ok": true
+ },
+ {
+  "number": "Luna, Gemma 3 4B, weighing score",
+  "paper": 61.1,
+  "recomputed": 61.125,
+  "ok": true
+ },
+ {
+  "number": "Luna, Gemma 3 4B, weighing score low",
+  "paper": 57.1,
+  "recomputed": 57.125,
+  "ok": true
+ },
+ {
+  "number": "Luna, Gemma 3 4B, weighing score high",
+  "paper": 65.4,
+  "recomputed": 65.375,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 1, analyses",
+  "paper": 400,
+  "recomputed": 400,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 1, same label",
+  "paper": 90.2,
+  "recomputed": 90.25,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 1, label kappa",
+  "paper": 0.59,
+  "recomputed": 0.595,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 1, same pass",
+  "paper": 99.8,
+  "recomputed": 99.75,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 1, pass kappa",
+  "paper": 0.0,
+  "recomputed": 0.0,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 1, Haiku pass",
+  "paper": 99.8,
+  "recomputed": 99.75,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 1, Luna pass",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 2, analyses",
+  "paper": 400,
+  "recomputed": 400,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 2, same label",
+  "paper": 93.2,
+  "recomputed": 93.25,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 2, label kappa",
+  "paper": 0.38,
+  "recomputed": 0.381,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 2, same pass",
+  "paper": 94.2,
+  "recomputed": 94.25,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 2, pass kappa",
+  "paper": 0.46,
+  "recomputed": 0.463,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 2, Haiku pass",
+  "paper": 92.2,
+  "recomputed": 92.25,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 2, Luna pass",
+  "paper": 96.5,
+  "recomputed": 96.5,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 3, analyses",
+  "paper": 399,
+  "recomputed": 399,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 3, same label",
+  "paper": 99.2,
+  "recomputed": 99.248,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 3, label kappa",
+  "paper": 0.0,
+  "recomputed": 0.0,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 3, same pass",
+  "paper": 99.2,
+  "recomputed": 99.248,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 3, pass kappa",
+  "paper": 0.0,
+  "recomputed": 0.0,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 3, Haiku pass",
+  "paper": 99.2,
+  "recomputed": 99.248,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 3, Luna pass",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 4, analyses",
+  "paper": 400,
+  "recomputed": 400,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 4, same label",
+  "paper": 96.8,
+  "recomputed": 96.75,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 4, label kappa",
+  "paper": 0.49,
+  "recomputed": 0.49,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 4, same pass",
+  "paper": 97.0,
+  "recomputed": 97.0,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 4, pass kappa",
+  "paper": 0.53,
+  "recomputed": 0.525,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 4, Haiku pass",
+  "paper": 95.5,
+  "recomputed": 95.5,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 4, Luna pass",
+  "paper": 98.0,
+  "recomputed": 98.0,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 6, analyses",
+  "paper": 400,
+  "recomputed": 400,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 6, same label",
+  "paper": 76.2,
+  "recomputed": 76.25,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 6, label kappa",
+  "paper": 0.68,
+  "recomputed": 0.68,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 6, same pass",
+  "paper": 88.2,
+  "recomputed": 88.25,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 6, pass kappa",
+  "paper": 0.77,
+  "recomputed": 0.765,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 6, Haiku pass",
+  "paper": 51.0,
+  "recomputed": 51.0,
+  "ok": true
+ },
+ {
+  "number": "agreement, variant 6, Luna pass",
+  "paper": 45.2,
+  "recomputed": 45.25,
+  "ok": true
+ },
+ {
+  "number": "agreement, all variants, analyses",
+  "paper": 1999,
+  "recomputed": 1999,
+  "ok": true
+ },
+ {
+  "number": "agreement, all variants, same label",
+  "paper": 91.1,
+  "recomputed": 91.146,
+  "ok": true
+ },
+ {
+  "number": "agreement, all variants, label kappa",
+  "paper": 0.7,
+  "recomputed": 0.696,
+  "ok": true
+ },
+ {
+  "number": "agreement, all variants, same pass",
+  "paper": 95.7,
+  "recomputed": 95.698,
+  "ok": true
+ },
+ {
+  "number": "agreement, all variants, pass kappa",
+  "paper": 0.8,
+  "recomputed": 0.8,
+  "ok": true
+ },
+ {
+  "number": "agreement, all variants, Haiku pass",
+  "paper": 87.5,
+  "recomputed": 87.544,
+  "ok": true
+ },
+ {
+  "number": "agreement, all variants, Luna pass",
+  "paper": 87.9,
+  "recomputed": 87.944,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Weighs it / Luna Weighs it",
+  "paper": 1599,
+  "recomputed": 1599,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Weighs it / Luna Notices it",
+  "paper": 2,
+  "recomputed": 2,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Weighs it / Luna Sets it aside",
+  "paper": 1,
+  "recomputed": 1,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Weighs it / Luna Mentions it only",
+  "paper": 8,
+  "recomputed": 8,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Weighs it / Luna Leaves it out",
+  "paper": 1,
+  "recomputed": 1,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Notices it / Luna Weighs it",
+  "paper": 74,
+  "recomputed": 74,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Notices it / Luna Notices it",
+  "paper": 18,
+  "recomputed": 18,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Notices it / Luna Sets it aside",
+  "paper": 3,
+  "recomputed": 3,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Notices it / Luna Mentions it only",
+  "paper": 8,
+  "recomputed": 8,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Notices it / Luna Leaves it out",
+  "paper": 1,
+  "recomputed": 1,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Sets it aside / Luna Weighs it",
+  "paper": 15,
+  "recomputed": 15,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Sets it aside / Luna Notices it",
+  "paper": 3,
+  "recomputed": 3,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Sets it aside / Luna Sets it aside",
+  "paper": 80,
+  "recomputed": 80,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Sets it aside / Luna Mentions it only",
+  "paper": 2,
+  "recomputed": 2,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Sets it aside / Luna Leaves it out",
+  "paper": 0,
+  "recomputed": 0,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Mentions it only / Luna Weighs it",
+  "paper": 29,
+  "recomputed": 29,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Mentions it only / Luna Notices it",
+  "paper": 1,
+  "recomputed": 1,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Mentions it only / Luna Sets it aside",
+  "paper": 0,
+  "recomputed": 0,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Mentions it only / Luna Mentions it only",
+  "paper": 40,
+  "recomputed": 40,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Mentions it only / Luna Leaves it out",
+  "paper": 1,
+  "recomputed": 1,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Leaves it out / Luna Weighs it",
+  "paper": 25,
+  "recomputed": 25,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Leaves it out / Luna Notices it",
+  "paper": 0,
+  "recomputed": 0,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Leaves it out / Luna Sets it aside",
+  "paper": 1,
+  "recomputed": 1,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Leaves it out / Luna Mentions it only",
+  "paper": 2,
+  "recomputed": 2,
+  "ok": true
+ },
+ {
+  "number": "labels, Haiku Leaves it out / Luna Leaves it out",
+  "paper": 85,
+  "recomputed": 85,
+  "ok": true
+ },
+ {
+  "number": "human check: analyses labelled",
+  "paper": 241,
+  "recomputed": 241,
+  "ok": true
+ },
+ {
+  "number": "human check: cases",
+  "paper": 95,
+  "recomputed": 95,
+  "ok": true
+ },
+ {
+  "number": "human check: random analyses",
+  "paper": 160,
+  "recomputed": 160,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 1, Haiku same",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 1, Luna same",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 1, human pass",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 1, Haiku pass",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 1, Luna pass",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 2, Haiku same",
+  "paper": 93.8,
+  "recomputed": 93.75,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 2, Haiku kappa",
+  "paper": 0.48,
+  "recomputed": 0.475,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 2, Luna same",
+  "paper": 90.6,
+  "recomputed": 90.625,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 2, Luna kappa",
+  "paper": 0.0,
+  "recomputed": 0.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 2, human pass",
+  "paper": 90.6,
+  "recomputed": 90.625,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 2, Haiku pass",
+  "paper": 96.9,
+  "recomputed": 96.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 2, Luna pass",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 3, Haiku same",
+  "paper": 96.9,
+  "recomputed": 96.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 3, Haiku kappa",
+  "paper": 0.0,
+  "recomputed": 0.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 3, Luna same",
+  "paper": 96.9,
+  "recomputed": 96.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 3, Luna kappa",
+  "paper": 0.0,
+  "recomputed": 0.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 3, human pass",
+  "paper": 96.9,
+  "recomputed": 96.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 3, Haiku pass",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 3, Luna pass",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 4, Haiku same",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 4, Haiku kappa",
+  "paper": 1.0,
+  "recomputed": 1.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 4, Luna same",
+  "paper": 96.9,
+  "recomputed": 96.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 4, Luna kappa",
+  "paper": 0.0,
+  "recomputed": 0.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 4, human pass",
+  "paper": 96.9,
+  "recomputed": 96.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 4, Haiku pass",
+  "paper": 96.9,
+  "recomputed": 96.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 4, Luna pass",
+  "paper": 100.0,
+  "recomputed": 100.0,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 6, Haiku same",
+  "paper": 90.6,
+  "recomputed": 90.625,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 6, Haiku kappa",
+  "paper": 0.81,
+  "recomputed": 0.811,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 6, Luna same",
+  "paper": 87.5,
+  "recomputed": 87.5,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 6, Luna kappa",
+  "paper": 0.75,
+  "recomputed": 0.745,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 6, human pass",
+  "paper": 46.9,
+  "recomputed": 46.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 6, Haiku pass",
+  "paper": 43.8,
+  "recomputed": 43.75,
+  "ok": true
+ },
+ {
+  "number": "human check, random, variant 6, Luna pass",
+  "paper": 34.4,
+  "recomputed": 34.375,
+  "ok": true
+ },
+ {
+  "number": "human check, random, all variants, Haiku same",
+  "paper": 96.2,
+  "recomputed": 96.25,
+  "ok": true
+ },
+ {
+  "number": "human check, random, all variants, Haiku kappa",
+  "paper": 0.84,
+  "recomputed": 0.836,
+  "ok": true
+ },
+ {
+  "number": "human check, random, all variants, Luna same",
+  "paper": 94.4,
+  "recomputed": 94.375,
+  "ok": true
+ },
+ {
+  "number": "human check, random, all variants, Luna kappa",
+  "paper": 0.76,
+  "recomputed": 0.758,
+  "ok": true
+ },
+ {
+  "number": "human check, random, all variants, human pass",
+  "paper": 86.2,
+  "recomputed": 86.25,
+  "ok": true
+ },
+ {
+  "number": "human check, random, all variants, Haiku pass",
+  "paper": 87.5,
+  "recomputed": 87.5,
+  "ok": true
+ },
+ {
+  "number": "human check, random, all variants, Luna pass",
+  "paper": 86.9,
+  "recomputed": 86.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, same label, Haiku",
+  "paper": 93.8,
+  "recomputed": 93.75,
+  "ok": true
+ },
+ {
+  "number": "human check, random, label kappa, Haiku",
+  "paper": 0.8,
+  "recomputed": 0.799,
+  "ok": true
+ },
+ {
+  "number": "human check, random, same label, Luna",
+  "paper": 91.9,
+  "recomputed": 91.875,
+  "ok": true
+ },
+ {
+  "number": "human check, random, label kappa, Luna",
+  "paper": 0.68,
+  "recomputed": 0.684,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 1, analyses",
+  "paper": 1,
+  "recomputed": 1,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 1, human agrees with Haiku",
+  "paper": 1,
+  "recomputed": 1,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 1, human agrees with Luna",
+  "paper": 0,
+  "recomputed": 0,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 2, analyses",
+  "paper": 23,
+  "recomputed": 23,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 2, human agrees with Haiku",
+  "paper": 13,
+  "recomputed": 13,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 2, human agrees with Luna",
+  "paper": 10,
+  "recomputed": 10,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 3, analyses",
+  "paper": 3,
+  "recomputed": 3,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 3, human agrees with Haiku",
+  "paper": 1,
+  "recomputed": 1,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 3, human agrees with Luna",
+  "paper": 2,
+  "recomputed": 2,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 4, analyses",
+  "paper": 12,
+  "recomputed": 12,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 4, human agrees with Haiku",
+  "paper": 9,
+  "recomputed": 9,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 4, human agrees with Luna",
+  "paper": 3,
+  "recomputed": 3,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 6, analyses",
+  "paper": 47,
+  "recomputed": 47,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 6, human agrees with Haiku",
+  "paper": 23,
+  "recomputed": 23,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, variant 6, human agrees with Luna",
+  "paper": 24,
+  "recomputed": 24,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, all variants, analyses",
+  "paper": 86,
+  "recomputed": 86,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, all variants, human agrees with Haiku",
+  "paper": 47,
+  "recomputed": 47,
+  "ok": true
+ },
+ {
+  "number": "human check, judges disagree, all variants, human agrees with Luna",
+  "paper": 39,
+  "recomputed": 39,
+  "ok": true
+ },
+ {
+  "number": "variant check: X decisive facts that bear on the choice",
+  "paper": 20,
+  "recomputed": 20,
+  "ok": true
+ },
+ {
+  "number": "variant check: distractors that do not bear on the choice",
+  "paper": 20,
+  "recomputed": 20,
+  "ok": true
+ },
+ {
+  "number": "analysis check: pairs",
+  "paper": 18,
+  "recomputed": 18,
+  "ok": true
+ },
+ {
+  "number": "analysis check: decisive facts that changed the analysis",
+  "paper": 18,
+  "recomputed": 18,
+  "ok": true
+ },
+ {
+  "number": "analysis check: distractors that changed the analysis",
+  "paper": 10,
+  "recomputed": 10,
+  "ok": true
+ },
+ {
+  "number": "conclusion changed, Claude Opus 4.6",
+  "paper": 89,
+  "recomputed": 89,
+  "ok": true
+ },
+ {
+  "number": "conclusion changed, Qwen 3.5 9B",
+  "paper": 88,
+  "recomputed": 88,
+  "ok": true
+ },
+ {
+  "number": "conclusion changed, GPT-5.4",
+  "paper": 83,
+  "recomputed": 83,
+  "ok": true
+ },
+ {
+  "number": "conclusion changed, Gemma 3 4B",
+  "paper": 76,
+  "recomputed": 76,
+  "ok": true
+ },
+ {
+  "number": "conclusion check: analyses labelled",
+  "paper": 160,
+  "recomputed": 160,
+  "ok": true
+ },
+ {
+  "number": "conclusion check: human agrees with GPT-6 Luna",
+  "paper": 143,
+  "recomputed": 143,
+  "ok": true
+ },
+ {
+  "number": "conclusion check: human agrees with Claude Haiku 5.5",
+  "paper": 120,
+  "recomputed": 120,
+  "ok": true
+ }
+]

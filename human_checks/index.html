@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human Checks</title>
+<style>
+:root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6b66; --line: #dedbd2; --accent: #2f5d50; }
+@media (prefers-color-scheme: dark) { :root { --bg: #171716; --fg: #ecebe6; --muted: #a3a29b; --line: #34332f; --accent: #8cc4b2; color-scheme: dark; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 Georgia, "Iowan Old Style", serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px max(16px, env(safe-area-inset-left)) 80px; }
+header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+select, input, textarea, button { font: inherit; color: inherit; background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; }
+.status { color: var(--muted); font-size: 14px; margin-left: auto; }
+h2 { font-size: 14px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin: 24px 0 4px; }
+.text { white-space: pre-wrap; }
+.q { font-weight: bold; margin-top: 28px; }
+.choices { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+.choices button[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+textarea { width: 100%; box-sizing: border-box; min-height: 60px; }
+nav { display: flex; gap: 8px; margin-top: 16px; }
+</style></head>
+<body><main>
+<header>
+  <select id="pkg" aria-label="Package"></select>
+  <input id="who" placeholder="Your name" aria-label="Your name" size="12">
+  <span class="status" id="status"></span>
+</header>
+<section id="item"></section>
+<p class="q" id="q"></p>
+<details id="guide" hidden><summary>How to label</summary><div class="text" id="guidetext"></div></details>
+<div class="choices" id="choices"></div>
+<textarea id="note" placeholder="Note (optional)"></textarea>
+<nav><button id="prev">Previous</button><button id="next">Next</button><button id="skip">Next unlabelled</button></nav>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+let P = null, labels = {}, i = 0;
+const store = { get: (k) => { try { return localStorage.getItem(k) } catch (e) { return null } }, set: (k, v) => { try { localStorage.setItem(k, v) } catch (e) {} } };
+$("who").value = store.get("who") || ""; $("who").onchange = () => { store.set("who", $("who").value.trim()); if (P) load(P.name); };
+async function load(name) {
+  P = await (await fetch(`/api/${name}/items`)).json(); labels = await (await fetch(`/api/${name}/labels?who=${encodeURIComponent($("who").value.trim())}`)).json();
+  P.name = name; $("guidetext").textContent = P.guide || ""; $("guide").hidden = !P.guide;
+  i = P.items.findIndex((it) => !labels[it.id]); if (i < 0) i = 0; show();
+}
+function show() {
+  const it = P.items[i], lab = labels[it.id];
+  $("item").innerHTML = ""; for (const [k, v] of it.fields) { const h = document.createElement("h2"); h.textContent = k; const d = document.createElement("div"); d.className = "text"; d.textContent = v; $("item").append(h, d); }
+  $("q").textContent = P.question; $("choices").innerHTML = "";
+  for (const c of P.choices) { const b = document.createElement("button"); b.textContent = c; b.setAttribute("aria-pressed", lab && lab.choice === c ? "true" : "false"); b.onclick = () => save(c); $("choices").append(b); }
+  $("note").value = lab ? lab.note : "";
+  $("status").textContent = `${it.id} · ${i + 1} of ${P.items.length} · ${Object.keys(labels).length} labelled`;
+  window.scrollTo(0, 0);
+}
+async function save(choice) {
+  const who = $("who").value.trim(); if (!who) { $("status").textContent = "Please enter your name first."; $("who").focus(); return; }
+  const it = P.items[i];
+  const r = await fetch(`/api/${P.name}/labels/${it.id}`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ choice, note: $("note").value, labeller: who }) });
+  if (!r.ok) { $("status").textContent = "Could not save. Try again."; return; }
+  labels[it.id] = await r.json(); if (i < P.items.length - 1) i++; show();
+}
+$("prev").onclick = () => { if (i > 0) { i--; show(); } };
+$("next").onclick = () => { if (i < P.items.length - 1) { i++; show(); } };
+$("skip").onclick = () => { const j = P.items.findIndex((it, n) => n > i && !labels[it.id]); if (j >= 0) { i = j; show(); } };
+(async () => { const ps = await (await fetch("/api/packages")).json(); for (const p of ps) { const o = document.createElement("option"); o.value = p.name; o.textContent = p.title; $("pkg").append(o); } $("pkg").onchange = () => load($("pkg").value); load(ps[0].name); })();
+</script>
+</body></html>

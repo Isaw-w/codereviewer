@@ -8,7 +8,7 @@ if [[ "${1:-}" == "--run-round1" ]]; then
   : "${LAB_OPENROUTER_KEY:?LAB_OPENROUTER_KEY must be set for --run-round1}"
   python3 "$HERE/run_generality_check.py" \
     --rubric_file "$ROOT/data/paper_release/rubrics/original/human_rubric_500cases.jsonl" \
-    --output "$ROOT/data/paper_release/finding3/generality_round1_gpt54" \
+    --output "$ROOT/data/paper_release/finding2/matched_pairs/generality_round1_gpt54" \
     --model openai/gpt-5.4 \
     --ak "$LAB_OPENROUTER_KEY" \
     --max-tokens 1024 \

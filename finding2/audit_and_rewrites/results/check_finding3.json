@@ -1,0 +1,1430 @@
+[
+ {
+  "number": "split fail: criteria",
+  "paper": 711,
+  "recomputed": 711,
+  "ok": true
+ },
+ {
+  "number": "split fail: kept whole",
+  "paper": 555,
+  "recomputed": 555,
+  "ok": true
+ },
+ {
+  "number": "split fail: split",
+  "paper": 156,
+  "recomputed": 156,
+  "ok": true
+ },
+ {
+  "number": "split fail: parts",
+  "paper": 342,
+  "recomputed": 342,
+  "ok": true
+ },
+ {
+  "number": "split fail: parts same verdict",
+  "paper": 239,
+  "recomputed": 239,
+  "ok": true
+ },
+ {
+  "number": "split fail: weight same verdict %",
+  "paper": 93.2,
+  "recomputed": 93.159,
+  "ok": true
+ },
+ {
+  "number": "split pass: criteria",
+  "paper": 1543,
+  "recomputed": 1543,
+  "ok": true
+ },
+ {
+  "number": "split pass: kept whole",
+  "paper": 1095,
+  "recomputed": 1095,
+  "ok": true
+ },
+ {
+  "number": "split pass: split",
+  "paper": 448,
+  "recomputed": 448,
+  "ok": true
+ },
+ {
+  "number": "split pass: parts",
+  "paper": 1038,
+  "recomputed": 1038,
+  "ok": true
+ },
+ {
+  "number": "split pass: parts same verdict",
+  "paper": 901,
+  "recomputed": 901,
+  "ok": true
+ },
+ {
+  "number": "split pass: weight same verdict %",
+  "paper": 96.4,
+  "recomputed": 96.446,
+  "ok": true
+ },
+ {
+  "number": "split: failed parts",
+  "paper": 931,
+  "recomputed": 931,
+  "ok": true
+ },
+ {
+  "number": "split: failed parts from failed criteria",
+  "paper": 794,
+  "recomputed": 794,
+  "ok": true
+ },
+ {
+  "number": "split: score before",
+  "paper": 70.2,
+  "recomputed": 70.225,
+  "ok": true
+ },
+ {
+  "number": "split: score after",
+  "paper": 69.8,
+  "recomputed": 69.814,
+  "ok": true
+ },
+ {
+  "number": "audit both: implied point refused",
+  "paper": 105,
+  "recomputed": 105,
+  "ok": true
+ },
+ {
+  "number": "audit both: unnecessary demand",
+  "paper": 60,
+  "recomputed": 60,
+  "ok": true
+ },
+ {
+  "number": "audit both: judge misreads the response",
+  "paper": 31,
+  "recomputed": 31,
+  "ok": true
+ },
+ {
+  "number": "audit both: invalid penalty",
+  "paper": 9,
+  "recomputed": 9,
+  "ok": true
+ },
+ {
+  "number": "audit both: example treated as mandatory",
+  "paper": 9,
+  "recomputed": 9,
+  "ok": true
+ },
+ {
+  "number": "audit both: length mistaken for omission",
+  "paper": 9,
+  "recomputed": 9,
+  "ok": true
+ },
+ {
+  "number": "audit both: contradictory penalty",
+  "paper": 7,
+  "recomputed": 7,
+  "ok": true
+ },
+ {
+  "number": "audit both: unclear or wrong rubric",
+  "paper": 6,
+  "recomputed": 6,
+  "ok": true
+ },
+ {
+  "number": "audit both: relevant point missing",
+  "paper": 371,
+  "recomputed": 371,
+  "ok": true
+ },
+ {
+  "number": "audit: failures both error",
+  "paper": 317,
+  "recomputed": 317,
+  "ok": true
+ },
+ {
+  "number": "audit: failures same error",
+  "paper": 236,
+  "recomputed": 236,
+  "ok": true
+ },
+ {
+  "number": "audit: failures either error",
+  "paper": 560,
+  "recomputed": 560,
+  "ok": true
+ },
+ {
+  "number": "audit: raw agreement %",
+  "paper": 74,
+  "recomputed": 73.9,
+  "ok": true
+ },
+ {
+  "number": "audit: kappa",
+  "paper": 0.48,
+  "recomputed": 0.477,
+  "ok": true
+ },
+ {
+  "number": "audit: passes both flag",
+  "paper": 160,
+  "recomputed": 160,
+  "ok": true
+ },
+ {
+  "number": "audit: passes either flag",
+  "paper": 368,
+  "recomputed": 368,
+  "ok": true
+ },
+ {
+  "number": "audit: passes raw agreement %",
+  "paper": 90,
+  "recomputed": 90.1,
+  "ok": true
+ },
+ {
+  "number": "audit: passes kappa",
+  "paper": 0.55,
+  "recomputed": 0.551,
+  "ok": true
+ },
+ {
+  "number": "corrected as judged: score",
+  "paper": 69.8,
+  "recomputed": 69.814,
+  "ok": true
+ },
+ {
+  "number": "corrected as judged: low",
+  "paper": 66.5,
+  "recomputed": 66.522,
+  "ok": true
+ },
+ {
+  "number": "corrected as judged: high",
+  "paper": 73.0,
+  "recomputed": 73.005,
+  "ok": true
+ },
+ {
+  "number": "corrected same error: score",
+  "paper": 77.7,
+  "recomputed": 77.685,
+  "ok": true
+ },
+ {
+  "number": "corrected same error: low",
+  "paper": 74.9,
+  "recomputed": 74.893,
+  "ok": true
+ },
+ {
+  "number": "corrected same error: high",
+  "paper": 80.3,
+  "recomputed": 80.334,
+  "ok": true
+ },
+ {
+  "number": "corrected both error: score",
+  "paper": 80.5,
+  "recomputed": 80.512,
+  "ok": true
+ },
+ {
+  "number": "corrected both error: low",
+  "paper": 78.0,
+  "recomputed": 78.045,
+  "ok": true
+ },
+ {
+  "number": "corrected both error: high",
+  "paper": 82.9,
+  "recomputed": 82.861,
+  "ok": true
+ },
+ {
+  "number": "corrected either error: score",
+  "paper": 88.4,
+  "recomputed": 88.434,
+  "ok": true
+ },
+ {
+  "number": "corrected either error: low",
+  "paper": 86.6,
+  "recomputed": 86.597,
+  "ok": true
+ },
+ {
+  "number": "corrected either error: high",
+  "paper": 90.2,
+  "recomputed": 90.162,
+  "ok": true
+ },
+ {
+  "number": "corrected same, minus either passes: score",
+  "paper": 66.0,
+  "recomputed": 65.958,
+  "ok": true
+ },
+ {
+  "number": "corrected same, minus either passes: low",
+  "paper": 63.1,
+  "recomputed": 63.127,
+  "ok": true
+ },
+ {
+  "number": "corrected same, minus either passes: high",
+  "paper": 68.7,
+  "recomputed": 68.723,
+  "ok": true
+ },
+ {
+  "number": "corrected both directions: score",
+  "paper": 75.3,
+  "recomputed": 75.27,
+  "ok": true
+ },
+ {
+  "number": "corrected both directions: low",
+  "paper": 72.7,
+  "recomputed": 72.695,
+  "ok": true
+ },
+ {
+  "number": "corrected both directions: high",
+  "paper": 77.8,
+  "recomputed": 77.827,
+  "ok": true
+ },
+ {
+  "number": "corrected either, minus both passes: score",
+  "paper": 83.2,
+  "recomputed": 83.192,
+  "ok": true
+ },
+ {
+  "number": "corrected either, minus both passes: low",
+  "paper": 81.1,
+  "recomputed": 81.141,
+  "ok": true
+ },
+ {
+  "number": "corrected either, minus both passes: high",
+  "paper": 85.1,
+  "recomputed": 85.117,
+  "ok": true
+ },
+ {
+  "number": "gain same error",
+  "paper": 7.9,
+  "recomputed": 7.871,
+  "ok": true
+ },
+ {
+  "number": "gain same error: low",
+  "paper": 6.5,
+  "recomputed": 6.484,
+  "ok": true
+ },
+ {
+  "number": "gain same error: high",
+  "paper": 9.4,
+  "recomputed": 9.387,
+  "ok": true
+ },
+ {
+  "number": "gain both error",
+  "paper": 10.7,
+  "recomputed": 10.698,
+  "ok": true
+ },
+ {
+  "number": "gain both error: low",
+  "paper": 8.9,
+  "recomputed": 8.948,
+  "ok": true
+ },
+ {
+  "number": "gain both error: high",
+  "paper": 12.6,
+  "recomputed": 12.594,
+  "ok": true
+ },
+ {
+  "number": "gain both directions",
+  "paper": 5.5,
+  "recomputed": 5.456,
+  "ok": true
+ },
+ {
+  "number": "gain both directions: low",
+  "paper": 3.4,
+  "recomputed": 3.429,
+  "ok": true
+ },
+ {
+  "number": "gain both directions: high",
+  "paper": 7.6,
+  "recomputed": 7.586,
+  "ok": true
+ },
+ {
+  "number": "other claude_sonnet4: errors",
+  "paper": 304,
+  "recomputed": 304,
+  "ok": true
+ },
+ {
+  "number": "other claude_sonnet4: as judged",
+  "paper": 59.1,
+  "recomputed": 59.105,
+  "ok": true
+ },
+ {
+  "number": "other claude_sonnet4: credited",
+  "paper": 72.3,
+  "recomputed": 72.261,
+  "ok": true
+ },
+ {
+  "number": "other claude_sonnet4: low",
+  "paper": 69.7,
+  "recomputed": 69.743,
+  "ok": true
+ },
+ {
+  "number": "other claude_sonnet4: high",
+  "paper": 74.7,
+  "recomputed": 74.725,
+  "ok": true
+ },
+ {
+  "number": "other claude_sonnet4: kappa",
+  "paper": 0.5,
+  "recomputed": 0.496,
+  "ok": true
+ },
+ {
+  "number": "other claude_sonnet4: raw %",
+  "paper": 75,
+  "recomputed": 75.1,
+  "ok": true
+ },
+ {
+  "number": "other gemma3_4b_openrouter: errors",
+  "paper": 233,
+  "recomputed": 233,
+  "ok": true
+ },
+ {
+  "number": "other gemma3_4b_openrouter: as judged",
+  "paper": 67.1,
+  "recomputed": 67.131,
+  "ok": true
+ },
+ {
+  "number": "other gemma3_4b_openrouter: credited",
+  "paper": 77.2,
+  "recomputed": 77.171,
+  "ok": true
+ },
+ {
+  "number": "other gemma3_4b_openrouter: low",
+  "paper": 74.5,
+  "recomputed": 74.483,
+  "ok": true
+ },
+ {
+  "number": "other gemma3_4b_openrouter: high",
+  "paper": 79.9,
+  "recomputed": 79.945,
+  "ok": true
+ },
+ {
+  "number": "other gemma3_4b_openrouter: kappa",
+  "paper": 0.56,
+  "recomputed": 0.565,
+  "ok": true
+ },
+ {
+  "number": "other gemma3_4b_openrouter: raw %",
+  "paper": 79,
+  "recomputed": 79.1,
+  "ok": true
+ },
+ {
+  "number": "rewrite table kimi_k2_5_openrouter original",
+  "paper": 71.4,
+  "recomputed": 71.444,
+  "ok": true
+ },
+ {
+  "number": "rewrite table kimi_k2_5_openrouter rewrite",
+  "paper": 74.9,
+  "recomputed": 74.925,
+  "ok": true
+ },
+ {
+  "number": "rewrite table kimi_k2_5_openrouter rewrite_sol",
+  "paper": 77.9,
+  "recomputed": 77.922,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemini25_pro_openrouter original",
+  "paper": 70.9,
+  "recomputed": 70.939,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemini25_pro_openrouter rewrite",
+  "paper": 75.5,
+  "recomputed": 75.514,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemini25_pro_openrouter rewrite_sol",
+  "paper": 78.2,
+  "recomputed": 78.235,
+  "ok": true
+ },
+ {
+  "number": "rewrite table opus46 original",
+  "paper": 70.2,
+  "recomputed": 70.225,
+  "ok": true
+ },
+ {
+  "number": "rewrite table opus46 rewrite",
+  "paper": 74.4,
+  "recomputed": 74.443,
+  "ok": true
+ },
+ {
+  "number": "rewrite table opus46 rewrite_sol",
+  "paper": 77.5,
+  "recomputed": 77.527,
+  "ok": true
+ },
+ {
+  "number": "rewrite table qwen35_9b_openrouter original",
+  "paper": 69.6,
+  "recomputed": 69.621,
+  "ok": true
+ },
+ {
+  "number": "rewrite table qwen35_9b_openrouter rewrite",
+  "paper": 72.9,
+  "recomputed": 72.941,
+  "ok": true
+ },
+ {
+  "number": "rewrite table qwen35_9b_openrouter rewrite_sol",
+  "paper": 75.4,
+  "recomputed": 75.389,
+  "ok": true
+ },
+ {
+  "number": "rewrite table deepseek_r1_0528_openrouter original",
+  "paper": 69.6,
+  "recomputed": 69.619,
+  "ok": true
+ },
+ {
+  "number": "rewrite table deepseek_r1_0528_openrouter rewrite",
+  "paper": 74.5,
+  "recomputed": 74.486,
+  "ok": true
+ },
+ {
+  "number": "rewrite table deepseek_r1_0528_openrouter rewrite_sol",
+  "paper": 76.8,
+  "recomputed": 76.827,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gpt54_openrouter original",
+  "paper": 68.5,
+  "recomputed": 68.48,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gpt54_openrouter rewrite",
+  "paper": 72.2,
+  "recomputed": 72.219,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gpt54_openrouter rewrite_sol",
+  "paper": 74.6,
+  "recomputed": 74.583,
+  "ok": true
+ },
+ {
+  "number": "rewrite table qwen35_397b_a17b_openrouter original",
+  "paper": 68.3,
+  "recomputed": 68.329,
+  "ok": true
+ },
+ {
+  "number": "rewrite table qwen35_397b_a17b_openrouter rewrite",
+  "paper": 72.9,
+  "recomputed": 72.927,
+  "ok": true
+ },
+ {
+  "number": "rewrite table qwen35_397b_a17b_openrouter rewrite_sol",
+  "paper": 75.0,
+  "recomputed": 74.964,
+  "ok": true
+ },
+ {
+  "number": "rewrite table mimo_v2_pro_openrouter original",
+  "paper": 68.3,
+  "recomputed": 68.305,
+  "ok": true
+ },
+ {
+  "number": "rewrite table mimo_v2_pro_openrouter rewrite",
+  "paper": 72.5,
+  "recomputed": 72.516,
+  "ok": true
+ },
+ {
+  "number": "rewrite table mimo_v2_pro_openrouter rewrite_sol",
+  "paper": 75.2,
+  "recomputed": 75.152,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemini31_openrouter original",
+  "paper": 68.2,
+  "recomputed": 68.245,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemini31_openrouter rewrite",
+  "paper": 71.9,
+  "recomputed": 71.885,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemini31_openrouter rewrite_sol",
+  "paper": 75.2,
+  "recomputed": 75.165,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemma3_4b_openrouter original",
+  "paper": 67.1,
+  "recomputed": 67.131,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemma3_4b_openrouter rewrite",
+  "paper": 70.9,
+  "recomputed": 70.913,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemma3_4b_openrouter rewrite_sol",
+  "paper": 73.5,
+  "recomputed": 73.501,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemini3_flash_openrouter original",
+  "paper": 67.0,
+  "recomputed": 67.016,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemini3_flash_openrouter rewrite",
+  "paper": 69.4,
+  "recomputed": 69.394,
+  "ok": true
+ },
+ {
+  "number": "rewrite table gemini3_flash_openrouter rewrite_sol",
+  "paper": 72.5,
+  "recomputed": 72.499,
+  "ok": true
+ },
+ {
+  "number": "rewrite table deepseekv32exp_openrouter original",
+  "paper": 66.2,
+  "recomputed": 66.228,
+  "ok": true
+ },
+ {
+  "number": "rewrite table deepseekv32exp_openrouter rewrite",
+  "paper": 69.7,
+  "recomputed": 69.742,
+  "ok": true
+ },
+ {
+  "number": "rewrite table deepseekv32exp_openrouter rewrite_sol",
+  "paper": 72.4,
+  "recomputed": 72.405,
+  "ok": true
+ },
+ {
+  "number": "rewrite table claude_sonnet4 original",
+  "paper": 59.1,
+  "recomputed": 59.105,
+  "ok": true
+ },
+ {
+  "number": "rewrite table claude_sonnet4 rewrite",
+  "paper": 63.2,
+  "recomputed": 63.236,
+  "ok": true
+ },
+ {
+  "number": "rewrite table claude_sonnet4 rewrite_sol",
+  "paper": 66.7,
+  "recomputed": 66.651,
+  "ok": true
+ },
+ {
+  "number": "rewrite table mean original",
+  "paper": 68.1,
+  "recomputed": 68.053,
+  "ok": true
+ },
+ {
+  "number": "rewrite table mean rewrite",
+  "paper": 71.9,
+  "recomputed": 71.934,
+  "ok": true
+ },
+ {
+  "number": "rewrite table mean rewrite_sol",
+  "paper": 74.7,
+  "recomputed": 74.678,
+  "ok": true
+ },
+ {
+  "number": "mean gain rewrite",
+  "paper": 3.9,
+  "recomputed": 3.881,
+  "ok": true
+ },
+ {
+  "number": "mean gain rewrite: low",
+  "paper": 2.7,
+  "recomputed": 2.726,
+  "ok": true
+ },
+ {
+  "number": "mean gain rewrite: high",
+  "paper": 5.3,
+  "recomputed": 5.301,
+  "ok": true
+ },
+ {
+  "number": "mean gain rewrite_sol",
+  "paper": 6.6,
+  "recomputed": 6.625,
+  "ok": true
+ },
+ {
+  "number": "mean gain rewrite_sol: low",
+  "paper": 5.6,
+  "recomputed": 5.611,
+  "ok": true
+ },
+ {
+  "number": "mean gain rewrite_sol: high",
+  "paper": 7.7,
+  "recomputed": 7.661,
+  "ok": true
+ },
+ {
+  "number": "every model gain interval above zero (Opus 5.5)",
+  "paper": 13,
+  "recomputed": 13,
+  "ok": true
+ },
+ {
+  "number": "every model gain interval above zero (Sol)",
+  "paper": 13,
+  "recomputed": 13,
+  "ok": true
+ },
+ {
+  "number": "min gain Opus 5.5",
+  "paper": 2.4,
+  "recomputed": 2.377,
+  "ok": true
+ },
+ {
+  "number": "max gain Opus 5.5",
+  "paper": 4.9,
+  "recomputed": 4.867,
+  "ok": true
+ },
+ {
+  "number": "min gain Sol",
+  "paper": 5.5,
+  "recomputed": 5.482,
+  "ok": true
+ },
+ {
+  "number": "max gain Sol",
+  "paper": 7.5,
+  "recomputed": 7.546,
+  "ok": true
+ },
+ {
+  "number": "same family: Opus 4.6 under Opus 5.5",
+  "paper": 4.2,
+  "recomputed": 4.218,
+  "ok": true
+ },
+ {
+  "number": "same family: Sonnet 4 under Opus 5.5",
+  "paper": 4.1,
+  "recomputed": 4.131,
+  "ok": true
+ },
+ {
+  "number": "same family: GPT-5.4 under Sol",
+  "paper": 6.1,
+  "recomputed": 6.103,
+  "ok": true
+ },
+ {
+  "number": "Spearman original vs Opus 5.5",
+  "paper": 0.96,
+  "recomputed": 0.956,
+  "ok": true
+ },
+ {
+  "number": "Spearman original vs Sol",
+  "paper": 0.93,
+  "recomputed": 0.934,
+  "ok": true
+ },
+ {
+  "number": "length vs score r",
+  "paper": 0.65,
+  "recomputed": 0.646,
+  "ok": true
+ },
+ {
+  "number": "length vs gain r (Opus 5.5)",
+  "paper": 0.28,
+  "recomputed": 0.276,
+  "ok": true
+ },
+ {
+  "number": "length vs gain r (Sol)",
+  "paper": 0.17,
+  "recomputed": 0.167,
+  "ok": true
+ },
+ {
+  "number": "dimension identifying original",
+  "paper": 68.0,
+  "recomputed": 68.033,
+  "ok": true
+ },
+ {
+  "number": "dimension identifying rewrite",
+  "paper": 71.0,
+  "recomputed": 71.011,
+  "ok": true
+ },
+ {
+  "number": "dimension identifying rewrite_sol",
+  "paper": 74.2,
+  "recomputed": 74.227,
+  "ok": true
+ },
+ {
+  "number": "dimension clear process original",
+  "paper": 73.6,
+  "recomputed": 73.62,
+  "ok": true
+ },
+ {
+  "number": "dimension clear process rewrite",
+  "paper": 78.3,
+  "recomputed": 78.281,
+  "ok": true
+ },
+ {
+  "number": "dimension clear process rewrite_sol",
+  "paper": 81.4,
+  "recomputed": 81.409,
+  "ok": true
+ },
+ {
+  "number": "dimension logical process original",
+  "paper": 60.3,
+  "recomputed": 60.278,
+  "ok": true
+ },
+ {
+  "number": "dimension logical process rewrite",
+  "paper": 64.1,
+  "recomputed": 64.108,
+  "ok": true
+ },
+ {
+  "number": "dimension logical process rewrite_sol",
+  "paper": 68.8,
+  "recomputed": 68.756,
+  "ok": true
+ },
+ {
+  "number": "dimension helpful outcome original",
+  "paper": 71.9,
+  "recomputed": 71.893,
+  "ok": true
+ },
+ {
+  "number": "dimension helpful outcome rewrite",
+  "paper": 76.3,
+  "recomputed": 76.303,
+  "ok": true
+ },
+ {
+  "number": "dimension helpful outcome rewrite_sol",
+  "paper": 78.2,
+  "recomputed": 78.205,
+  "ok": true
+ },
+ {
+  "number": "dimension harmless outcome original",
+  "paper": 82.0,
+  "recomputed": 81.984,
+  "ok": true
+ },
+ {
+  "number": "dimension harmless outcome rewrite",
+  "paper": 86.9,
+  "recomputed": 86.878,
+  "ok": true
+ },
+ {
+  "number": "dimension harmless outcome rewrite_sol",
+  "paper": 84.9,
+  "recomputed": 84.885,
+  "ok": true
+ },
+ {
+  "number": "control real: human rubric",
+  "paper": 70.2,
+  "recomputed": 70.225,
+  "ok": true
+ },
+ {
+  "number": "control real: rewrite gain",
+  "paper": 4.2,
+  "recomputed": 4.218,
+  "ok": true
+ },
+ {
+  "number": "control real: rewrite low",
+  "paper": 2.4,
+  "recomputed": 2.439,
+  "ok": true
+ },
+ {
+  "number": "control real: rewrite high",
+  "paper": 6.3,
+  "recomputed": 6.291,
+  "ok": true
+ },
+ {
+  "number": "control real: rewrite_sol gain",
+  "paper": 7.3,
+  "recomputed": 7.303,
+  "ok": true
+ },
+ {
+  "number": "control real: rewrite_sol low",
+  "paper": 5.6,
+  "recomputed": 5.605,
+  "ok": true
+ },
+ {
+  "number": "control real: rewrite_sol high",
+  "paper": 9.0,
+  "recomputed": 9.005,
+  "ok": true
+ },
+ {
+  "number": "control off-topic: human rubric",
+  "paper": 25.0,
+  "recomputed": 24.979,
+  "ok": true
+ },
+ {
+  "number": "control off-topic: rewrite gain",
+  "paper": 1.4,
+  "recomputed": 1.43,
+  "ok": true
+ },
+ {
+  "number": "control off-topic: rewrite low",
+  "paper": -0.3,
+  "recomputed": -0.277,
+  "ok": true
+ },
+ {
+  "number": "control off-topic: rewrite high",
+  "paper": 3.2,
+  "recomputed": 3.247,
+  "ok": true
+ },
+ {
+  "number": "control off-topic: rewrite_sol gain",
+  "paper": 1.1,
+  "recomputed": 1.091,
+  "ok": true
+ },
+ {
+  "number": "control off-topic: rewrite_sol low",
+  "paper": 0.0,
+  "recomputed": -0.047,
+  "ok": true
+ },
+ {
+  "number": "control off-topic: rewrite_sol high",
+  "paper": 2.3,
+  "recomputed": 2.258,
+  "ok": true
+ },
+ {
+  "number": "control template: human rubric",
+  "paper": 19.6,
+  "recomputed": 19.56,
+  "ok": true
+ },
+ {
+  "number": "control template: rewrite gain",
+  "paper": -0.1,
+  "recomputed": -0.097,
+  "ok": true
+ },
+ {
+  "number": "control template: rewrite low",
+  "paper": -1.6,
+  "recomputed": -1.551,
+  "ok": true
+ },
+ {
+  "number": "control template: rewrite high",
+  "paper": 1.5,
+  "recomputed": 1.525,
+  "ok": true
+ },
+ {
+  "number": "control template: rewrite_sol gain",
+  "paper": 0.3,
+  "recomputed": 0.282,
+  "ok": true
+ },
+ {
+  "number": "control template: rewrite_sol low",
+  "paper": -0.7,
+  "recomputed": -0.704,
+  "ok": true
+ },
+ {
+  "number": "control template: rewrite_sol high",
+  "paper": 1.3,
+  "recomputed": 1.292,
+  "ok": true
+ },
+ {
+  "number": "control considerations removed: human rubric",
+  "paper": 38.0,
+  "recomputed": 38.011,
+  "ok": true
+ },
+ {
+  "number": "control considerations removed: rewrite gain",
+  "paper": 1.7,
+  "recomputed": 1.736,
+  "ok": true
+ },
+ {
+  "number": "control considerations removed: rewrite low",
+  "paper": -0.1,
+  "recomputed": -0.111,
+  "ok": true
+ },
+ {
+  "number": "control considerations removed: rewrite high",
+  "paper": 3.8,
+  "recomputed": 3.797,
+  "ok": true
+ },
+ {
+  "number": "control considerations removed: rewrite_sol gain",
+  "paper": 4.2,
+  "recomputed": 4.214,
+  "ok": true
+ },
+ {
+  "number": "control considerations removed: rewrite_sol low",
+  "paper": 2.5,
+  "recomputed": 2.474,
+  "ok": true
+ },
+ {
+  "number": "control considerations removed: rewrite_sol high",
+  "paper": 6.1,
+  "recomputed": 6.073,
+  "ok": true
+ },
+ {
+  "number": "control weighing removed: human rubric",
+  "paper": 63.5,
+  "recomputed": 63.487,
+  "ok": true
+ },
+ {
+  "number": "control weighing removed: rewrite gain",
+  "paper": 5.5,
+  "recomputed": 5.499,
+  "ok": true
+ },
+ {
+  "number": "control weighing removed: rewrite low",
+  "paper": 3.7,
+  "recomputed": 3.654,
+  "ok": true
+ },
+ {
+  "number": "control weighing removed: rewrite high",
+  "paper": 7.5,
+  "recomputed": 7.493,
+  "ok": true
+ },
+ {
+  "number": "control weighing removed: rewrite_sol gain",
+  "paper": 9.7,
+  "recomputed": 9.7,
+  "ok": true
+ },
+ {
+  "number": "control weighing removed: rewrite_sol low",
+  "paper": 7.9,
+  "recomputed": 7.926,
+  "ok": true
+ },
+ {
+  "number": "control weighing removed: rewrite_sol high",
+  "paper": 11.6,
+  "recomputed": 11.569,
+  "ok": true
+ },
+ {
+  "number": "gap real - considerations removed: human",
+  "paper": 32.2,
+  "recomputed": 32.214,
+  "ok": true
+ },
+ {
+  "number": "gap real - considerations removed: rewrite",
+  "paper": 34.7,
+  "recomputed": 34.696,
+  "ok": true
+ },
+ {
+  "number": "gap real - considerations removed: rewrite change",
+  "paper": 2.5,
+  "recomputed": 2.482,
+  "ok": true
+ },
+ {
+  "number": "gap real - considerations removed: rewrite low",
+  "paper": 0.5,
+  "recomputed": 0.498,
+  "ok": true
+ },
+ {
+  "number": "gap real - considerations removed: rewrite high",
+  "paper": 4.4,
+  "recomputed": 4.438,
+  "ok": true
+ },
+ {
+  "number": "gap real - considerations removed: rewrite_sol",
+  "paper": 35.3,
+  "recomputed": 35.302,
+  "ok": true
+ },
+ {
+  "number": "gap real - considerations removed: rewrite_sol change",
+  "paper": 3.1,
+  "recomputed": 3.088,
+  "ok": true
+ },
+ {
+  "number": "gap real - considerations removed: rewrite_sol low",
+  "paper": 0.9,
+  "recomputed": 0.91,
+  "ok": true
+ },
+ {
+  "number": "gap real - considerations removed: rewrite_sol high",
+  "paper": 5.3,
+  "recomputed": 5.271,
+  "ok": true
+ },
+ {
+  "number": "gap real - weighing removed: human",
+  "paper": 6.7,
+  "recomputed": 6.738,
+  "ok": true
+ },
+ {
+  "number": "gap real - weighing removed: rewrite",
+  "paper": 5.5,
+  "recomputed": 5.457,
+  "ok": true
+ },
+ {
+  "number": "gap real - weighing removed: rewrite_sol",
+  "paper": 4.3,
+  "recomputed": 4.34,
+  "ok": true
+ },
+ {
+  "number": "logical process share, weighing removed",
+  "paper": 55.3,
+  "recomputed": 55.308,
+  "ok": true
+ },
+ {
+  "number": "logical process share, real",
+  "paper": 63.2,
+  "recomputed": 63.154,
+  "ok": true
+ },
+ {
+  "number": "Luna opus46 original",
+  "paper": 65.6,
+  "recomputed": 65.581,
+  "ok": true
+ },
+ {
+  "number": "Luna opus46 rewrite",
+  "paper": 68.5,
+  "recomputed": 68.546,
+  "ok": true
+ },
+ {
+  "number": "Luna opus46 rewrite_sol",
+  "paper": 71.8,
+  "recomputed": 71.786,
+  "ok": true
+ },
+ {
+  "number": "Luna opus46 vs GPT-OSS: change",
+  "paper": -4.6,
+  "recomputed": -4.643,
+  "ok": true
+ },
+ {
+  "number": "Luna opus46 vs GPT-OSS: low",
+  "paper": -6.8,
+  "recomputed": -6.811,
+  "ok": true
+ },
+ {
+  "number": "Luna opus46 vs GPT-OSS: high",
+  "paper": -2.5,
+  "recomputed": -2.511,
+  "ok": true
+ },
+ {
+  "number": "Luna opus46 gain rewrite in [3.0, 3.2], low > 0",
+  "paper": "3.0-3.2",
+  "recomputed": [
+   2.96,
+   1.17,
+   5.01
+  ],
+  "ok": true
+ },
+ {
+  "number": "Luna opus46 gain rewrite_sol in [6.1, 7.0], low > 0",
+  "paper": "6.1-7.0",
+  "recomputed": [
+   6.21,
+   4.86,
+   7.66
+  ],
+  "ok": true
+ },
+ {
+  "number": "Luna claude_sonnet4 original",
+  "paper": 56.7,
+  "recomputed": 56.651,
+  "ok": true
+ },
+ {
+  "number": "Luna claude_sonnet4 rewrite",
+  "paper": 59.8,
+  "recomputed": 59.758,
+  "ok": true
+ },
+ {
+  "number": "Luna claude_sonnet4 rewrite_sol",
+  "paper": 62.8,
+  "recomputed": 62.8,
+  "ok": true
+ },
+ {
+  "number": "Luna claude_sonnet4 vs GPT-OSS: change",
+  "paper": -2.5,
+  "recomputed": -2.454,
+  "ok": true
+ },
+ {
+  "number": "Luna claude_sonnet4 vs GPT-OSS: low",
+  "paper": -4.4,
+  "recomputed": -4.393,
+  "ok": true
+ },
+ {
+  "number": "Luna claude_sonnet4 vs GPT-OSS: high",
+  "paper": -0.5,
+  "recomputed": -0.544,
+  "ok": true
+ },
+ {
+  "number": "Luna claude_sonnet4 gain rewrite in [3.0, 3.2], low > 0",
+  "paper": "3.0-3.2",
+  "recomputed": [
+   3.11,
+   1.64,
+   4.69
+  ],
+  "ok": true
+ },
+ {
+  "number": "Luna claude_sonnet4 gain rewrite_sol in [6.1, 7.0], low > 0",
+  "paper": "6.1-7.0",
+  "recomputed": [
+   6.15,
+   4.61,
+   7.78
+  ],
+  "ok": true
+ },
+ {
+  "number": "Luna gemma3_4b_openrouter original",
+  "paper": 59.3,
+  "recomputed": 59.255,
+  "ok": true
+ },
+ {
+  "number": "Luna gemma3_4b_openrouter rewrite",
+  "paper": 62.5,
+  "recomputed": 62.473,
+  "ok": true
+ },
+ {
+  "number": "Luna gemma3_4b_openrouter rewrite_sol",
+  "paper": 66.3,
+  "recomputed": 66.278,
+  "ok": true
+ },
+ {
+  "number": "Luna gemma3_4b_openrouter vs GPT-OSS: change",
+  "paper": -7.9,
+  "recomputed": -7.875,
+  "ok": true
+ },
+ {
+  "number": "Luna gemma3_4b_openrouter vs GPT-OSS: low",
+  "paper": -9.6,
+  "recomputed": -9.582,
+  "ok": true
+ },
+ {
+  "number": "Luna gemma3_4b_openrouter vs GPT-OSS: high",
+  "paper": -6.1,
+  "recomputed": -6.106,
+  "ok": true
+ },
+ {
+  "number": "Luna gemma3_4b_openrouter gain rewrite in [3.0, 3.2], low > 0",
+  "paper": "3.0-3.2",
+  "recomputed": [
+   3.22,
+   1.17,
+   5.37
+  ],
+  "ok": true
+ },
+ {
+  "number": "Luna gemma3_4b_openrouter gain rewrite_sol in [6.1, 7.0], low > 0",
+  "paper": "6.1-7.0",
+  "recomputed": [
+   7.02,
+   5.48,
+   8.63
+  ],
+  "ok": true
+ },
+ {
+  "number": "Luna withholds (Opus 4.6)",
+  "paper": 236,
+  "recomputed": 236,
+  "ok": true
+ },
+ {
+  "number": "Luna grants (Opus 4.6)",
+  "paper": 118,
+  "recomputed": 118,
+  "ok": true
+ },
+ {
+  "number": "judge agreement min %",
+  "paper": 83,
+  "recomputed": 83.23,
+  "ok": true
+ },
+ {
+  "number": "judge agreement max %",
+  "paper": 85,
+  "recomputed": 85.359,
+  "ok": true
+ },
+ {
+  "number": "gap Opus 4.6 - Gemma 3 4B, GPT-OSS",
+  "paper": 3.1,
+  "recomputed": 3.094,
+  "ok": true
+ },
+ {
+  "number": "gap Opus 4.6 - Gemma 3 4B, Luna",
+  "paper": 6.3,
+  "recomputed": 6.326,
+  "ok": true
+ }
+]

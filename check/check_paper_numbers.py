@@ -261,7 +261,7 @@ def compute_finding1_rubric_capture() -> dict:
 
 
 def compute_finding3_matched_pairs() -> dict:
-    obj = json.loads((PAPER / "finding3" / "criterion_pairs" / "finding1_confirmed_pairs.json").read_text())
+    obj = json.loads((PAPER / "finding2" / "matched_pairs" / "criterion_pairs" / "finding1_confirmed_pairs.json").read_text())
     pairs = obj["pairs"]
     human_yes = sum(1 for p in pairs if p["hj"] == "YES")
     model_yes = sum(1 for p in pairs if p["mj"] == "YES")
@@ -372,7 +372,7 @@ def compute_finding3() -> dict:
 
 
 def compute_generality_validation() -> dict:
-    base = PAPER / "finding3" / "generality_validation" / "rubric_d1_check"
+    base = PAPER / "finding2" / "matched_pairs" / "generality_validation" / "rubric_d1_check"
     rows_by_judge_source = {}
     source_table = []
     for source_key, display in FINDING3_GENERALITY_SOURCES:
@@ -635,7 +635,6 @@ def compute_finding2() -> dict:
 def build_metrics() -> dict:
     return {
         "finding1_capture": compute_finding1(),
-        "finding1_not_the_ceiling": compute_finding2(),
         "finding2_pairs_and_rewrite": compute_finding3(),
     }
 

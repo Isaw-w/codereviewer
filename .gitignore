@@ -39,3 +39,9 @@ finding3/audit_and_rewrites/results/
 finding4/weighing/results/
 figures/*.pdf
 figures/*.png
+
+# working-copy link for scripts outside the repo (the folder itself is in extras/)
+/rubric_generation
+/extras/rubric_checks/6_new_rubrics/
+/extras/rubric_checks/7_relation_scoring/
+/extras/rubric_generation/hundred_cases/

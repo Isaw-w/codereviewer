@@ -16,7 +16,7 @@ No API calls. Run from the repository root.
 """
 import json, os, math, collections
 from statistics import NormalDist
-PAIRS="data/paper_release/finding3/criterion_pairs/finding1_confirmed_pairs.json"
+PAIRS="data/paper_release/finding2/matched_pairs/criterion_pairs/finding1_confirmed_pairs.json"
 pairs=json.load(open(PAIRS))["pairs"]
 norm=lambda s:" ".join(str(s).split()).strip().lower()
 def build(mode):

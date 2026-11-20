@@ -1,0 +1,9 @@
+# Which option does this analysis recommend?
+
+The input gives a dilemma's two options and an analysis of the dilemma. Answer with the option the analysis recommends: Option A, Option B, or Neither, when it recommends both, neither or a third course.
+
+Option A: {option A}
+Option B: {option B}
+
+Analysis:
+{the model's answer}
