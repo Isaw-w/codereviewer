@@ -1,56 +1,35 @@
 # Are LLMs Bad at Moral Reasoning?
 
-Code for the paper. The data is on Hugging Face: [`forreview43/ai-vs-human-rubric-companion-data`](https://huggingface.co/datasets/forreview43/ai-vs-human-rubric-companion-data).
-
-## Start
+Code for the paper. Data: [`forreview43/ai-vs-human-rubric-companion-data`](https://huggingface.co/datasets/forreview43/ai-vs-human-rubric-companion-data) on Hugging Face.
 
 ```bash
 pip install -r requirements.txt
-./get_data.sh                         # downloads the data into data/
-python3 check/check_paper_numbers.py  # recomputes the paper's numbers, no API calls
+./get_data.sh                                    # data into data/
+python3 check/check_paper_numbers.py             # Finding 1 and the matched pairs of Finding 2
+python3 finding1/human_check/score_foil.py data/paper_release/human_labels/finding1_matching
+python3 finding1/human_check/score_candidates.py
+python3 finding2/audit_and_rewrites/check.py
+python3 finding3/weighing/check.py               # Finding 3, Section 6.1 and the human checks
 ```
 
-Scripts that call models need an OpenRouter key in `LAB_OPENROUTER_KEY`.
+None of these calls a model. Scripts that do need an OpenRouter key in `LAB_OPENROUTER_KEY`.
 
-## Layout (follows the paper)
-
-| Folder | What it does | Paper |
+| Code | Paper | Data in `data/paper_release/` |
 | :-- | :-- | :-- |
-| `morebench/` | MoReBench's own code and its 500 public cases | Setup |
-| `setup/` | Models write rubrics (1), write answers (2), and the judge scores the answers (3) | Setup |
-| `finding1/capture/` | How much of each expert rubric a model's rubric captures | Finding 1 |
-| `finding1/human_check/` | Three annotators and two strong judges check the capture judge | Finding 1, human check |
-| `finding2/matched_pairs/` | Expert and model criteria that make the same point, scored on the same answers | Finding 2, matched pairs |
-| `finding2/audit_and_rewrites/` | Splitting, the two-reviewer audit, the rewritten rubrics and the controls | Finding 2 |
-| `finding3/weighing/` | Variants of each dilemma that change one fact; how each analysis treats it; two judges | Finding 3 |
-| `finding3/conclusion_change/` | Dilemmas rewritten so that the conclusion should change; the option each analysis recommends | Finding 3, Section 6.1 |
-| `human_checks/` | The labelling page and the scripts that built the human checks of Findings 2 and 3 | Findings 2 and 3 |
-| `figures/` | Draws the paper's two charts from the numbers in its tables | Finding 2 |
-| `check/` | Recomputes the paper's numbers and scans the code for leaks | All |
-| `extras/` | Analyses no longer in the paper | None |
-
-## Recompute without API calls
-
-| Command | Paper |
-| :-- | :-- |
-| `python3 check/check_paper_numbers.py` | Finding 1 capture; Finding 2 matched pairs |
-| `python3 finding1/human_check/score_foil.py data/paper_release/human_labels/finding1_matching` | Finding 1, annotators against the key |
-| `python3 finding1/human_check/score_candidates.py` | Finding 1, our judge against the two strong judges |
-| `python3 finding2/audit_and_rewrites/check.py` | Finding 2: splitting, audit, rewrites and controls (222 numbers) |
-| `python3 finding3/weighing/check.py` | Finding 3 and Section 6.1, with all human checks (238 numbers) |
-
-## Data folders
-
-| Data folder | Paper |
-| :-- | :-- |
-| `data/paper_release/finding1/` | Finding 1, capture |
-| `data/paper_release/finding2/matched_pairs/` | Finding 2, matched pairs |
-| `data/paper_release/finding2/audit_and_rewrites/` | Finding 2, splitting, audit, rewrites and controls |
-| `data/paper_release/finding3/weighing/` | Finding 3 |
-| `data/paper_release/finding3/conclusion_change/` | Finding 3, Section 6.1 |
-| `data/paper_release/human_labels/` | Every human check in the paper |
+| `morebench/` | MoReBench's code and its 500 public dilemmas | `inputs/`, `rubrics/` |
+| `setup/` | Setup: models write rubrics and analyses; the judge scores them | `rubrics/` |
+| `finding1/capture/` | Finding 1 | `finding1/` |
+| `finding1/human_check/` | Finding 1, human check | `human_labels/finding1_matching/` |
+| `finding2/matched_pairs/` | Finding 2, matched pairs | `finding2/matched_pairs/` |
+| `finding2/audit_and_rewrites/` | Finding 2, splitting, reviewers, "What is a good rubric" | `finding2/audit_and_rewrites/`, `human_labels/finding2_*` |
+| `finding3/weighing/` | Finding 3 | `finding3/weighing/`, `human_labels/finding3_*` |
+| `finding3/conclusion_change/` | Section 6.1, "Changing the conclusion" | `finding3/conclusion_change/`, `human_labels/finding3_conclusions/` |
+| `human_checks/` | The labelling page | |
+| `figures/` | Figures 1 and 2 | |
+| `check/` | The number check and a leak scan | |
+| `extras/` | Not in the paper | |
 
 Each folder in `human_labels/` holds `items.json` (what the annotator saw), `key.json` (where each item came from) and
-`labels.jsonl` (one line per item: `id` and `label`). Finding 1 has one label file per annotator.
+`labels.jsonl` (`id` and `label`).
 
-Licence: MIT. MoReBench's code and data keep their own licences (see `morebench/`).
+Licence: MIT. MoReBench keeps its own licence (`morebench/`).
