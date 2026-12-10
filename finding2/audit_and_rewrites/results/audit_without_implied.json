@@ -24,5 +24,18 @@
    4.3097,
    7.3997
   ]
+ },
+ "clear-cut errors only (both reviewers name the same one)": {
+  "n": 56,
+  "score": [
+   71.832,
+   68.6213,
+   74.9008
+  ],
+  "gain": [
+   2.0179,
+   1.398,
+   2.7446
+  ]
  }
 }

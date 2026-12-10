@@ -33,3 +33,5 @@ Each folder in `human_labels/` holds `items.json` (what the annotator saw), `key
 `labels.jsonl` (`id` and `label`).
 
 Licence: MIT. MoReBench keeps its own licence (`morebench/`).
+
+New rubric scoring experiments: see `extras/rubric_generation/hundred_cases/README.md`.

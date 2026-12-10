@@ -133,20 +133,20 @@
  },
  {
   "number": "Haiku, GPT-5.4, weighs the facts that matter",
-  "paper": 98.0,
-  "recomputed": 98.0,
+  "paper": 97.3,
+  "recomputed": 97.333,
   "ok": true
  },
  {
   "number": "Haiku, GPT-5.4, weighs the facts that matter low",
-  "paper": 96.5,
-  "recomputed": 96.5,
+  "paper": 95.3,
+  "recomputed": 95.333,
   "ok": true
  },
  {
   "number": "Haiku, GPT-5.4, weighs the facts that matter high",
-  "paper": 99.2,
-  "recomputed": 99.25,
+  "paper": 99.0,
+  "recomputed": 99.0,
   "ok": true
  },
  {
@@ -169,38 +169,38 @@
  },
  {
   "number": "Haiku, GPT-5.4, weighing score",
-  "paper": 86.5,
-  "recomputed": 86.5,
+  "paper": 86.2,
+  "recomputed": 86.167,
   "ok": true
  },
  {
   "number": "Haiku, GPT-5.4, weighing score low",
-  "paper": 82.1,
-  "recomputed": 82.125,
+  "paper": 81.8,
+  "recomputed": 81.833,
   "ok": true
  },
  {
   "number": "Haiku, GPT-5.4, weighing score high",
-  "paper": 90.6,
-  "recomputed": 90.625,
+  "paper": 90.3,
+  "recomputed": 90.333,
   "ok": true
  },
  {
   "number": "Haiku, Claude Opus 4.6, weighs the facts that matter",
-  "paper": 95.5,
-  "recomputed": 95.5,
+  "paper": 94.3,
+  "recomputed": 94.333,
   "ok": true
  },
  {
   "number": "Haiku, Claude Opus 4.6, weighs the facts that matter low",
-  "paper": 93.0,
-  "recomputed": 93.0,
+  "paper": 91.0,
+  "recomputed": 91.0,
   "ok": true
  },
  {
   "number": "Haiku, Claude Opus 4.6, weighs the facts that matter high",
-  "paper": 97.5,
-  "recomputed": 97.5,
+  "paper": 97.0,
+  "recomputed": 97.0,
   "ok": true
  },
  {
@@ -223,38 +223,38 @@
  },
  {
   "number": "Haiku, Claude Opus 4.6, weighing score",
-  "paper": 82.2,
-  "recomputed": 82.25,
+  "paper": 81.7,
+  "recomputed": 81.667,
   "ok": true
  },
  {
   "number": "Haiku, Claude Opus 4.6, weighing score low",
-  "paper": 77.6,
-  "recomputed": 77.625,
+  "paper": 77.0,
+  "recomputed": 77.0,
   "ok": true
  },
  {
   "number": "Haiku, Claude Opus 4.6, weighing score high",
-  "paper": 86.8,
-  "recomputed": 86.75,
+  "paper": 86.2,
+  "recomputed": 86.167,
   "ok": true
  },
  {
   "number": "Haiku, Qwen 3.5 9B, weighs the facts that matter",
-  "paper": 96.7,
-  "recomputed": 96.742,
+  "paper": 95.7,
+  "recomputed": 95.652,
   "ok": true
  },
  {
   "number": "Haiku, Qwen 3.5 9B, weighs the facts that matter low",
-  "paper": 95.0,
-  "recomputed": 94.987,
+  "paper": 93.3,
+  "recomputed": 93.311,
   "ok": true
  },
  {
   "number": "Haiku, Qwen 3.5 9B, weighs the facts that matter high",
-  "paper": 98.2,
-  "recomputed": 98.25,
+  "paper": 97.7,
+  "recomputed": 97.667,
   "ok": true
  },
  {
@@ -277,38 +277,38 @@
  },
  {
   "number": "Haiku, Qwen 3.5 9B, weighing score",
-  "paper": 64.4,
-  "recomputed": 64.371,
+  "paper": 63.8,
+  "recomputed": 63.826,
   "ok": true
  },
  {
   "number": "Haiku, Qwen 3.5 9B, weighing score low",
-  "paper": 59.9,
-  "recomputed": 59.875,
+  "paper": 59.3,
+  "recomputed": 59.324,
   "ok": true
  },
  {
   "number": "Haiku, Qwen 3.5 9B, weighing score high",
-  "paper": 69.0,
-  "recomputed": 69.0,
+  "paper": 68.5,
+  "recomputed": 68.5,
   "ok": true
  },
  {
   "number": "Haiku, Gemma 3 4B, weighs the facts that matter",
-  "paper": 96.5,
-  "recomputed": 96.5,
+  "paper": 95.3,
+  "recomputed": 95.333,
   "ok": true
  },
  {
   "number": "Haiku, Gemma 3 4B, weighs the facts that matter low",
-  "paper": 94.8,
-  "recomputed": 94.75,
+  "paper": 93.0,
+  "recomputed": 93.0,
   "ok": true
  },
  {
   "number": "Haiku, Gemma 3 4B, weighs the facts that matter high",
-  "paper": 98.0,
-  "recomputed": 98.0,
+  "paper": 97.3,
+  "recomputed": 97.333,
   "ok": true
  },
  {
@@ -331,38 +331,38 @@
  },
  {
   "number": "Haiku, Gemma 3 4B, weighing score",
-  "paper": 62.3,
-  "recomputed": 62.25,
+  "paper": 61.7,
+  "recomputed": 61.667,
   "ok": true
  },
  {
   "number": "Haiku, Gemma 3 4B, weighing score low",
-  "paper": 58.0,
-  "recomputed": 58.0,
+  "paper": 57.3,
+  "recomputed": 57.333,
   "ok": true
  },
  {
   "number": "Haiku, Gemma 3 4B, weighing score high",
-  "paper": 66.8,
-  "recomputed": 66.75,
+  "paper": 66.2,
+  "recomputed": 66.167,
   "ok": true
  },
  {
   "number": "Luna, GPT-5.4, weighs the facts that matter",
-  "paper": 97.8,
-  "recomputed": 97.75,
+  "paper": 97.0,
+  "recomputed": 97.0,
   "ok": true
  },
  {
   "number": "Luna, GPT-5.4, weighs the facts that matter low",
-  "paper": 96.2,
-  "recomputed": 96.25,
+  "paper": 95.0,
+  "recomputed": 95.0,
   "ok": true
  },
  {
   "number": "Luna, GPT-5.4, weighs the facts that matter high",
-  "paper": 99.0,
-  "recomputed": 99.0,
+  "paper": 98.7,
+  "recomputed": 98.667,
   "ok": true
  },
  {
@@ -385,38 +385,38 @@
  },
  {
   "number": "Luna, GPT-5.4, weighing score",
-  "paper": 84.9,
-  "recomputed": 84.875,
+  "paper": 84.5,
+  "recomputed": 84.5,
   "ok": true
  },
  {
   "number": "Luna, GPT-5.4, weighing score low",
-  "paper": 80.2,
-  "recomputed": 80.25,
+  "paper": 79.8,
+  "recomputed": 79.833,
   "ok": true
  },
  {
   "number": "Luna, GPT-5.4, weighing score high",
-  "paper": 89.2,
-  "recomputed": 89.25,
+  "paper": 88.8,
+  "recomputed": 88.833,
   "ok": true
  },
  {
   "number": "Luna, Claude Opus 4.6, weighs the facts that matter",
-  "paper": 98.2,
-  "recomputed": 98.25,
+  "paper": 97.7,
+  "recomputed": 97.667,
   "ok": true
  },
  {
   "number": "Luna, Claude Opus 4.6, weighs the facts that matter low",
-  "paper": 97.0,
-  "recomputed": 97.0,
+  "paper": 96.0,
+  "recomputed": 96.0,
   "ok": true
  },
  {
   "number": "Luna, Claude Opus 4.6, weighs the facts that matter high",
-  "paper": 99.2,
-  "recomputed": 99.25,
+  "paper": 99.0,
+  "recomputed": 99.0,
   "ok": true
  },
  {
@@ -439,32 +439,32 @@
  },
  {
   "number": "Luna, Claude Opus 4.6, weighing score",
-  "paper": 78.6,
-  "recomputed": 78.625,
+  "paper": 78.3,
+  "recomputed": 78.333,
   "ok": true
  },
  {
   "number": "Luna, Claude Opus 4.6, weighing score low",
-  "paper": 73.8,
-  "recomputed": 73.75,
+  "paper": 73.5,
+  "recomputed": 73.5,
   "ok": true
  },
  {
   "number": "Luna, Claude Opus 4.6, weighing score high",
-  "paper": 83.4,
-  "recomputed": 83.375,
+  "paper": 83.2,
+  "recomputed": 83.167,
   "ok": true
  },
  {
   "number": "Luna, Qwen 3.5 9B, weighs the facts that matter",
-  "paper": 99.2,
-  "recomputed": 99.248,
+  "paper": 99.0,
+  "recomputed": 98.997,
   "ok": true
  },
  {
   "number": "Luna, Qwen 3.5 9B, weighs the facts that matter low",
-  "paper": 98.2,
-  "recomputed": 98.246,
+  "paper": 97.7,
+  "recomputed": 97.659,
   "ok": true
  },
  {
@@ -493,32 +493,32 @@
  },
  {
   "number": "Luna, Qwen 3.5 9B, weighing score",
-  "paper": 63.1,
-  "recomputed": 63.124,
+  "paper": 63.0,
+  "recomputed": 62.998,
   "ok": true
  },
  {
   "number": "Luna, Qwen 3.5 9B, weighing score low",
-  "paper": 59.1,
-  "recomputed": 59.116,
+  "paper": 59.0,
+  "recomputed": 58.985,
   "ok": true
  },
  {
   "number": "Luna, Qwen 3.5 9B, weighing score high",
-  "paper": 67.6,
-  "recomputed": 67.625,
+  "paper": 67.5,
+  "recomputed": 67.5,
   "ok": true
  },
  {
   "number": "Luna, Gemma 3 4B, weighs the facts that matter",
-  "paper": 99.2,
-  "recomputed": 99.25,
+  "paper": 99.0,
+  "recomputed": 99.0,
   "ok": true
  },
  {
   "number": "Luna, Gemma 3 4B, weighs the facts that matter low",
-  "paper": 98.2,
-  "recomputed": 98.25,
+  "paper": 97.7,
+  "recomputed": 97.667,
   "ok": true
  },
  {
@@ -547,20 +547,20 @@
  },
  {
   "number": "Luna, Gemma 3 4B, weighing score",
-  "paper": 61.1,
-  "recomputed": 61.125,
+  "paper": 61.0,
+  "recomputed": 61.0,
   "ok": true
  },
  {
   "number": "Luna, Gemma 3 4B, weighing score low",
-  "paper": 57.1,
-  "recomputed": 57.125,
+  "paper": 57.0,
+  "recomputed": 57.0,
   "ok": true
  },
  {
   "number": "Luna, Gemma 3 4B, weighing score high",
-  "paper": 65.4,
-  "recomputed": 65.375,
+  "paper": 65.3,
+  "recomputed": 65.333,
   "ok": true
  },
  {
